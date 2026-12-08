@@ -120,19 +120,19 @@
   function mapStyle(feature) {
     const year = Number(document.querySelector("#map-year").value);
     const share = floodShare(feature, year);
-    let fillColor = "#e7ecea";
+    let fillColor = "#1a2a2b";
     if (share != null) {
-      if (share < 0.005) fillColor = "#d8e9df";
-      else if (share < 0.015) fillColor = "#b8d7bd";
-      else if (share < 0.03) fillColor = "#f2c47d";
-      else if (share < 0.06) fillColor = "#e99b67";
-      else fillColor = "#d76b52";
+      if (share < 0.005) fillColor = "#315d49";
+      else if (share < 0.015) fillColor = "#477a55";
+      else if (share < 0.03) fillColor = "#9c7d37";
+      else if (share < 0.06) fillColor = "#b86f3e";
+      else fillColor = "#ae5747";
     }
     return {
-      color: feature.properties.coastal ? "#487068" : "#b9c7c4",
+      color: feature.properties.coastal ? "#82bcae" : "#45595a",
       weight: feature.properties.coastal ? 1.5 : 0.7,
       fillColor,
-      fillOpacity: 0.78,
+      fillOpacity: 0.84,
     };
   }
 
@@ -208,9 +208,9 @@
       pointToLayer: (feature, latlng) => L.circleMarker(latlng, {
         radius: 5.5,
         className: "city-marker",
-        fillColor: "#e48658",
+        fillColor: "#f0a178",
         fillOpacity: 1,
-        color: "#fff",
+        color: "#e7f0ef",
         weight: 1.5,
       }),
       onEachFeature: (feature, layer) => {
@@ -236,8 +236,8 @@
           tooltip: { enabled: true },
         },
         scales: {
-          x: { grid: { display: false }, ticks: { maxTicksLimit: 7, color: "#7a8d91", font: { size: 9 } } },
-          y: { beginAtZero: true, grid: { color: "#edf1ef" }, ticks: { color: "#7a8d91", font: { size: 9 } } },
+          x: { grid: { display: false }, ticks: { maxTicksLimit: 7, color: "#a1b4b6", font: { size: 9 } } },
+          y: { beginAtZero: true, grid: { color: "#2a3d40" }, ticks: { color: "#a1b4b6", font: { size: 9 } } },
         },
       },
       plugins: [{
@@ -246,7 +246,7 @@
           if (chart.data.datasets.length) return;
           const { ctx: context, chartArea } = chart;
           context.save();
-          context.fillStyle = "#819194";
+          context.fillStyle = "#a1b4b6";
           context.font = "11px DM Sans, sans-serif";
           context.textAlign = "center";
           context.fillText(label, (chartArea.left + chartArea.right) / 2, (chartArea.top + chartArea.bottom) / 2);
@@ -262,13 +262,13 @@
       maintainAspectRatio: false,
       interaction: { intersect: false, mode: "index" },
       plugins: {
-        legend: { display: true, position: "bottom", labels: { boxWidth: 8, boxHeight: 8, usePointStyle: true, font: { size: 9 }, color: "#647a80" } },
+        legend: { display: true, position: "bottom", labels: { boxWidth: 8, boxHeight: 8, usePointStyle: true, font: { size: 9 }, color: "#a1b4b6" } },
         tooltip: { callbacks: extra.tooltip || {} },
       },
       elements: { line: { tension: 0.28, borderWidth: 2 }, point: { radius: 1.5, hoverRadius: 4 } },
       scales: {
-        x: { grid: { display: false }, ticks: { maxTicksLimit: 7, color: "#7a8d91", font: { size: 9 } } },
-        y: { beginAtZero: true, grid: { color: "#edf1ef" }, ticks: { color: "#7a8d91", font: { size: 9 } } },
+        x: { grid: { display: false }, ticks: { maxTicksLimit: 7, color: "#a1b4b6", font: { size: 9 } } },
+        y: { beginAtZero: true, grid: { color: "#2a3d40" }, ticks: { color: "#a1b4b6", font: { size: 9 } } },
       },
     };
   }
@@ -283,11 +283,11 @@
       datasets: [{
         label: "Flood extent",
         data,
-        borderColor: "#247d78",
-        backgroundColor: "rgba(36,125,120,.12)",
+        borderColor: "#62c5b8",
+        backgroundColor: "rgba(98,197,184,.16)",
         fill: true,
         spanGaps: false,
-        pointBackgroundColor: data.map((value, index) => value == null ? "#bbc7c5" : sources[index] === "s1" ? "#247d78" : "#e48658"),
+        pointBackgroundColor: data.map((value, index) => value == null ? "#587174" : sources[index] === "s1" ? "#62c5b8" : "#f0a178"),
       }],
     };
     charts.flood.options = lineOptions({
@@ -318,8 +318,8 @@
       datasets: [{
         label: "Coastal water area",
         data: years.map((year) => numeric(values.get(year)?.water_km2)),
-        borderColor: "#4294ad",
-        backgroundColor: "rgba(66,148,173,.14)",
+        borderColor: "#76c3d6",
+        backgroundColor: "rgba(118,195,214,.16)",
         fill: true,
         spanGaps: false,
       }],
