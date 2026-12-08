@@ -18,12 +18,11 @@ Open `http://localhost:8000`. Serve the directory over HTTP rather than opening
 ## Publish on GitHub Pages
 
 The workflow in `.github/workflows/deploy-dashboard.yml` publishes only this
-directory. Push it to the repository's `main` branch, then in repository
-Settings → Pages select **GitHub Actions** as the build and deployment source.
-The workflow requests Pages enablement automatically; the repository owner
-may still need to approve or configure Pages in repository settings. The
-workflow can also be started manually from the Actions tab. The public site
-URL is shown in the workflow deployment output.
+directory. Before the first deployment, the repository owner must open
+Settings → Pages and select **GitHub Actions** as the build and deployment
+source. Push to `main` to deploy; the workflow can also be started manually
+from the Actions tab. The public site URL is shown in the workflow deployment
+output.
 
 The shared page is static and public. It uses OpenStreetMap tiles and loads
 Leaflet, Chart.js, and fonts from public CDNs, so those services must be
