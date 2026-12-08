@@ -1,0 +1,529 @@
+year,id,kind,flood_km2,nodata_km2,total_km2,n_images,method
+2000,Akwa Ibom,state,0.196,6760.048,6782.674,5,jrc_monthly_slope5_v1
+2000,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2000,Cross River,state,3.085,20449.964,20977.991,5,jrc_monthly_slope5_v1
+2000,Delta,state,0.009,16979.368,16989.423,5,jrc_monthly_slope5_v1
+2000,Lagos,state,0.337,3609.054,3625.939,5,jrc_monthly_slope5_v1
+2000,Ogun,state,0,16318.082,16651.147,5,jrc_monthly_slope5_v1
+2000,Ondo,state,0,14261.997,15043.173,5,jrc_monthly_slope5_v1
+2000,Rivers,state,0.265,10164.037,10169.445,5,jrc_monthly_slope5_v1
+2000,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2000,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2000,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2000,Epe,city,0.042,299.179,309.071,5,jrc_monthly_slope5_v1
+2000,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2000,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2000,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2000,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2000,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2000,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2000,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2000,Bonny,city,0,308.629,309.041,5,jrc_monthly_slope5_v1
+2000,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2000,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2000,Oron,city,0.184,253.304,309.046,5,jrc_monthly_slope5_v1
+2000,Calabar,city,0.281,278.386,309.047,5,jrc_monthly_slope5_v1
+2001,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2001,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2001,Cross River,state,0.001,20504.635,20977.991,5,jrc_monthly_slope5_v1
+2001,Delta,state,0.665,16895.498,16989.423,5,jrc_monthly_slope5_v1
+2001,Lagos,state,0,3625.901,3625.939,5,jrc_monthly_slope5_v1
+2001,Ogun,state,0,16624.222,16651.147,5,jrc_monthly_slope5_v1
+2001,Ondo,state,0.003,14955.768,15043.173,5,jrc_monthly_slope5_v1
+2001,Rivers,state,0,10169.445,10169.445,5,jrc_monthly_slope5_v1
+2001,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2001,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2001,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2001,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2001,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2001,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2001,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2001,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2001,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2001,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2001,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2001,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2001,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2001,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2001,Oron,city,0,308.939,309.046,5,jrc_monthly_slope5_v1
+2001,Calabar,city,0,308.459,309.047,5,jrc_monthly_slope5_v1
+2002,Akwa Ibom,state,0.017,6781.107,6782.674,5,jrc_monthly_slope5_v1
+2002,Bayelsa,state,0.415,9389.99,9402.376,5,jrc_monthly_slope5_v1
+2002,Cross River,state,0.067,20647.962,20977.991,5,jrc_monthly_slope5_v1
+2002,Delta,state,27.505,15490.087,16989.423,5,jrc_monthly_slope5_v1
+2002,Lagos,state,0.925,3624.156,3625.939,5,jrc_monthly_slope5_v1
+2002,Ogun,state,0,16650.954,16651.147,5,jrc_monthly_slope5_v1
+2002,Ondo,state,0.007,12164.179,15043.173,5,jrc_monthly_slope5_v1
+2002,Rivers,state,2.202,10097.732,10169.445,5,jrc_monthly_slope5_v1
+2002,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2002,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2002,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2002,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2002,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2002,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2002,Warri,city,0.27,268.404,309.055,5,jrc_monthly_slope5_v1
+2002,Burutu,city,0.644,235.554,309.052,5,jrc_monthly_slope5_v1
+2002,Yenagoa,city,0.004,308.982,309.047,5,jrc_monthly_slope5_v1
+2002,Brass,city,0,307.026,309.04,5,jrc_monthly_slope5_v1
+2002,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2002,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2002,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2002,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2002,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2002,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2003,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2003,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2003,Cross River,state,0,20977.981,20977.991,5,jrc_monthly_slope5_v1
+2003,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2003,Lagos,state,0.018,3625.921,3625.939,5,jrc_monthly_slope5_v1
+2003,Ogun,state,0.869,16569.155,16651.147,5,jrc_monthly_slope5_v1
+2003,Ondo,state,0,15043.173,15043.173,5,jrc_monthly_slope5_v1
+2003,Rivers,state,0,10169.445,10169.445,5,jrc_monthly_slope5_v1
+2003,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2003,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2003,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2003,Epe,city,0.018,309.053,309.071,5,jrc_monthly_slope5_v1
+2003,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2003,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2003,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2003,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2003,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2003,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2003,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2003,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2003,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2003,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2003,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2003,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2004,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2004,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2004,Cross River,state,0,20977.991,20977.991,5,jrc_monthly_slope5_v1
+2004,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2004,Lagos,state,0,3625.939,3625.939,5,jrc_monthly_slope5_v1
+2004,Ogun,state,0,16651.147,16651.147,5,jrc_monthly_slope5_v1
+2004,Ondo,state,0,15015.019,15043.173,5,jrc_monthly_slope5_v1
+2004,Rivers,state,0,10169.445,10169.445,5,jrc_monthly_slope5_v1
+2004,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2004,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2004,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2004,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2004,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2004,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2004,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2004,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2004,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2004,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2004,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2004,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2004,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2004,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2004,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2004,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2005,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2005,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2005,Cross River,state,0,20977.991,20977.991,5,jrc_monthly_slope5_v1
+2005,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2005,Lagos,state,0,3625.939,3625.939,5,jrc_monthly_slope5_v1
+2005,Ogun,state,0,16651.147,16651.147,5,jrc_monthly_slope5_v1
+2005,Ondo,state,0,15043.173,15043.173,5,jrc_monthly_slope5_v1
+2005,Rivers,state,0,10168.705,10169.445,5,jrc_monthly_slope5_v1
+2005,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2005,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2005,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2005,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2005,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2005,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2005,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2005,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2005,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2005,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2005,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2005,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2005,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2005,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2005,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2005,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2006,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2006,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2006,Cross River,state,0,20977.991,20977.991,5,jrc_monthly_slope5_v1
+2006,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2006,Lagos,state,0,3625.937,3625.939,5,jrc_monthly_slope5_v1
+2006,Ogun,state,0,16651.065,16651.147,5,jrc_monthly_slope5_v1
+2006,Ondo,state,0,14993.577,15043.173,5,jrc_monthly_slope5_v1
+2006,Rivers,state,0,10169.445,10169.445,5,jrc_monthly_slope5_v1
+2006,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2006,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2006,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2006,Epe,city,0,309.069,309.071,5,jrc_monthly_slope5_v1
+2006,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2006,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2006,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2006,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2006,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2006,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2006,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2006,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2006,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2006,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2006,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2006,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2007,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2007,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2007,Cross River,state,0,20977.991,20977.991,5,jrc_monthly_slope5_v1
+2007,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2007,Lagos,state,0.624,3622.774,3625.939,5,jrc_monthly_slope5_v1
+2007,Ogun,state,0,16624.109,16651.147,5,jrc_monthly_slope5_v1
+2007,Ondo,state,0,14943.524,15043.173,5,jrc_monthly_slope5_v1
+2007,Rivers,state,0,10169.43,10169.445,5,jrc_monthly_slope5_v1
+2007,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2007,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2007,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2007,Epe,city,0,308.021,309.071,5,jrc_monthly_slope5_v1
+2007,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2007,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2007,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2007,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2007,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2007,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2007,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2007,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2007,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2007,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2007,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2007,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2008,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2008,Bayelsa,state,4.177,9356.937,9402.376,5,jrc_monthly_slope5_v1
+2008,Cross River,state,0,20977.979,20977.991,5,jrc_monthly_slope5_v1
+2008,Delta,state,19.003,16550.273,16989.423,5,jrc_monthly_slope5_v1
+2008,Lagos,state,0,3625.939,3625.939,5,jrc_monthly_slope5_v1
+2008,Ogun,state,0,16651.147,16651.147,5,jrc_monthly_slope5_v1
+2008,Ondo,state,0,15043.173,15043.173,5,jrc_monthly_slope5_v1
+2008,Rivers,state,5.186,10105.377,10169.445,5,jrc_monthly_slope5_v1
+2008,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2008,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2008,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2008,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2008,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2008,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2008,Warri,city,0.022,296.871,309.055,5,jrc_monthly_slope5_v1
+2008,Burutu,city,0.086,288.049,309.052,5,jrc_monthly_slope5_v1
+2008,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2008,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2008,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2008,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2008,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2008,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2008,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2008,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2009,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2009,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2009,Cross River,state,0,20977.991,20977.991,5,jrc_monthly_slope5_v1
+2009,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2009,Lagos,state,0,3625.939,3625.939,5,jrc_monthly_slope5_v1
+2009,Ogun,state,0,16651.147,16651.147,5,jrc_monthly_slope5_v1
+2009,Ondo,state,0,15043.173,15043.173,5,jrc_monthly_slope5_v1
+2009,Rivers,state,0,10169.445,10169.445,5,jrc_monthly_slope5_v1
+2009,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2009,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2009,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2009,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2009,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2009,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2009,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2009,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2009,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2009,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2009,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2009,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2009,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2009,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2009,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2009,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2010,Akwa Ibom,state,0,6782.023,6782.674,5,jrc_monthly_slope5_v1
+2010,Bayelsa,state,0.002,9402.367,9402.376,5,jrc_monthly_slope5_v1
+2010,Cross River,state,0.001,20975.614,20977.991,5,jrc_monthly_slope5_v1
+2010,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2010,Lagos,state,0,3625.939,3625.939,5,jrc_monthly_slope5_v1
+2010,Ogun,state,0,16651.147,16651.147,5,jrc_monthly_slope5_v1
+2010,Ondo,state,0,15043.173,15043.173,5,jrc_monthly_slope5_v1
+2010,Rivers,state,0.081,10142.502,10169.445,5,jrc_monthly_slope5_v1
+2010,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2010,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2010,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2010,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2010,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2010,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2010,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2010,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2010,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2010,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2010,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2010,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2010,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2010,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2010,Oron,city,0,304.069,309.046,5,jrc_monthly_slope5_v1
+2010,Calabar,city,0,309.044,309.047,5,jrc_monthly_slope5_v1
+2011,Akwa Ibom,state,0.031,6781.126,6782.674,5,jrc_monthly_slope5_v1
+2011,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2011,Cross River,state,0.843,20825.52,20977.991,5,jrc_monthly_slope5_v1
+2011,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2011,Lagos,state,0.334,3624.912,3625.939,5,jrc_monthly_slope5_v1
+2011,Ogun,state,0,16647.087,16651.147,5,jrc_monthly_slope5_v1
+2011,Ondo,state,0,14767.105,15043.173,5,jrc_monthly_slope5_v1
+2011,Rivers,state,0,10169.445,10169.445,5,jrc_monthly_slope5_v1
+2011,Lagos Island,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2011,Lekki,city,0,309.069,309.069,5,jrc_monthly_slope5_v1
+2011,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2011,Epe,city,0,308.407,309.071,5,jrc_monthly_slope5_v1
+2011,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2011,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2011,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2011,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2011,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2011,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2011,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2011,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2011,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2011,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2011,Oron,city,0.115,299.303,309.046,5,jrc_monthly_slope5_v1
+2011,Calabar,city,0.147,296.637,309.047,5,jrc_monthly_slope5_v1
+2012,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2012,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2012,Cross River,state,0.026,20971.035,20977.991,5,jrc_monthly_slope5_v1
+2012,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2012,Lagos,state,1.306,3474.821,3625.939,5,jrc_monthly_slope5_v1
+2012,Ogun,state,6.478,13945.616,16651.147,5,jrc_monthly_slope5_v1
+2012,Ondo,state,0,15043.173,15043.173,5,jrc_monthly_slope5_v1
+2012,Rivers,state,0.094,10162.273,10169.445,5,jrc_monthly_slope5_v1
+2012,Lagos Island,city,0.158,283.07,309.069,5,jrc_monthly_slope5_v1
+2012,Lekki,city,0.584,263.564,309.069,5,jrc_monthly_slope5_v1
+2012,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2012,Epe,city,0.004,301.9,309.071,5,jrc_monthly_slope5_v1
+2012,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2012,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2012,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2012,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2012,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2012,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2012,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2012,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2012,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2012,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2012,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2012,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2013,Akwa Ibom,state,0,6782.674,6782.674,5,jrc_monthly_slope5_v1
+2013,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2013,Cross River,state,0.067,20058.296,20977.991,5,jrc_monthly_slope5_v1
+2013,Delta,state,0.702,16968.798,16989.423,5,jrc_monthly_slope5_v1
+2013,Lagos,state,3.533,3468.089,3625.939,5,jrc_monthly_slope5_v1
+2013,Ogun,state,0.252,15033.926,16651.147,5,jrc_monthly_slope5_v1
+2013,Ondo,state,0,14978.557,15043.173,5,jrc_monthly_slope5_v1
+2013,Rivers,state,0,10169.437,10169.445,5,jrc_monthly_slope5_v1
+2013,Lagos Island,city,0.035,298.584,309.069,5,jrc_monthly_slope5_v1
+2013,Lekki,city,0.331,257.695,309.069,5,jrc_monthly_slope5_v1
+2013,Badagry,city,0.194,308.199,309.068,5,jrc_monthly_slope5_v1
+2013,Epe,city,0.89,299.784,309.071,5,jrc_monthly_slope5_v1
+2013,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2013,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2013,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2013,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2013,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2013,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2013,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2013,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2013,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2013,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2013,Oron,city,0,309.046,309.046,5,jrc_monthly_slope5_v1
+2013,Calabar,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2014,Akwa Ibom,state,1.215,6560.855,6782.674,5,jrc_monthly_slope5_v1
+2014,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2014,Cross River,state,20.077,19784.684,20977.991,5,jrc_monthly_slope5_v1
+2014,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2014,Lagos,state,6.097,3418.221,3625.939,5,jrc_monthly_slope5_v1
+2014,Ogun,state,1.728,16466.813,16651.147,5,jrc_monthly_slope5_v1
+2014,Ondo,state,0,14884.519,15043.173,5,jrc_monthly_slope5_v1
+2014,Rivers,state,0.056,9971.493,10169.445,5,jrc_monthly_slope5_v1
+2014,Lagos Island,city,0,307.49,309.069,5,jrc_monthly_slope5_v1
+2014,Lekki,city,0.008,302.165,309.069,5,jrc_monthly_slope5_v1
+2014,Badagry,city,4.551,93.03,309.068,5,jrc_monthly_slope5_v1
+2014,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2014,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2014,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2014,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2014,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2014,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2014,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2014,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2014,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2014,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2014,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2014,Oron,city,0.175,263.555,309.046,5,jrc_monthly_slope5_v1
+2014,Calabar,city,0.196,293.956,309.047,5,jrc_monthly_slope5_v1
+2015,Akwa Ibom,state,0.851,6558.133,6782.674,5,jrc_monthly_slope5_v1
+2015,Bayelsa,state,0.009,9402.352,9402.376,5,jrc_monthly_slope5_v1
+2015,Cross River,state,12.43,19859.973,20977.991,5,jrc_monthly_slope5_v1
+2015,Delta,state,0.056,16983.46,16989.423,5,jrc_monthly_slope5_v1
+2015,Lagos,state,4.15,3336.395,3625.939,5,jrc_monthly_slope5_v1
+2015,Ogun,state,0.137,16548.66,16651.147,5,jrc_monthly_slope5_v1
+2015,Ondo,state,0.009,13136.985,15043.173,5,jrc_monthly_slope5_v1
+2015,Rivers,state,1.146,10057.962,10169.445,5,jrc_monthly_slope5_v1
+2015,Lagos Island,city,0.167,264.491,309.069,5,jrc_monthly_slope5_v1
+2015,Lekki,city,0.955,262.853,309.069,5,jrc_monthly_slope5_v1
+2015,Badagry,city,0.761,184.708,309.068,5,jrc_monthly_slope5_v1
+2015,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2015,Igbokoda,city,0,305.617,309.067,5,jrc_monthly_slope5_v1
+2015,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2015,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2015,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2015,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2015,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2015,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2015,Bonny,city,0,290.655,309.041,5,jrc_monthly_slope5_v1
+2015,Eket,city,0.461,286.452,309.043,5,jrc_monthly_slope5_v1
+2015,Ibeno,city,0.036,253.194,309.042,5,jrc_monthly_slope5_v1
+2015,Oron,city,0.147,294.99,309.046,5,jrc_monthly_slope5_v1
+2015,Calabar,city,0.414,288.899,309.047,5,jrc_monthly_slope5_v1
+2016,Akwa Ibom,state,0.052,6765.863,6782.674,5,jrc_monthly_slope5_v1
+2016,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2016,Cross River,state,0.328,19168.126,20977.991,5,jrc_monthly_slope5_v1
+2016,Delta,state,0,16989.423,16989.423,5,jrc_monthly_slope5_v1
+2016,Lagos,state,6.582,3407.046,3625.939,5,jrc_monthly_slope5_v1
+2016,Ogun,state,0.796,15670.975,16651.147,5,jrc_monthly_slope5_v1
+2016,Ondo,state,0.932,12498.5,15043.173,5,jrc_monthly_slope5_v1
+2016,Rivers,state,2.819,9904.429,10169.445,5,jrc_monthly_slope5_v1
+2016,Lagos Island,city,0.181,259.341,309.069,5,jrc_monthly_slope5_v1
+2016,Lekki,city,0.76,263.685,309.069,5,jrc_monthly_slope5_v1
+2016,Badagry,city,0,309.068,309.068,5,jrc_monthly_slope5_v1
+2016,Epe,city,1.486,300.036,309.071,5,jrc_monthly_slope5_v1
+2016,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2016,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2016,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2016,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2016,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2016,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2016,Port Harcourt,city,0,309.042,309.045,5,jrc_monthly_slope5_v1
+2016,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2016,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2016,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2016,Oron,city,0.029,305.221,309.046,5,jrc_monthly_slope5_v1
+2016,Calabar,city,0.0,308.9,309.047,5,jrc_monthly_slope5_v1
+2017,Akwa Ibom,state,2.084,6273.054,6782.674,5,jrc_monthly_slope5_v1
+2017,Bayelsa,state,0.168,9394.945,9402.376,5,jrc_monthly_slope5_v1
+2017,Cross River,state,9.433,20277.291,20977.991,5,jrc_monthly_slope5_v1
+2017,Delta,state,0,16989.306,16989.423,5,jrc_monthly_slope5_v1
+2017,Lagos,state,4.488,3296.438,3625.939,5,jrc_monthly_slope5_v1
+2017,Ogun,state,0.023,16558.407,16651.147,5,jrc_monthly_slope5_v1
+2017,Ondo,state,0,15043.173,15043.173,5,jrc_monthly_slope5_v1
+2017,Rivers,state,13.479,9385.955,10169.445,5,jrc_monthly_slope5_v1
+2017,Lagos Island,city,0.166,198.106,309.069,5,jrc_monthly_slope5_v1
+2017,Lekki,city,0.436,192.767,309.069,5,jrc_monthly_slope5_v1
+2017,Badagry,city,0.679,154.644,309.068,5,jrc_monthly_slope5_v1
+2017,Epe,city,0,309.071,309.071,5,jrc_monthly_slope5_v1
+2017,Igbokoda,city,0,309.067,309.067,5,jrc_monthly_slope5_v1
+2017,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2017,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2017,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2017,Yenagoa,city,0.01,308.215,309.047,5,jrc_monthly_slope5_v1
+2017,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2017,Port Harcourt,city,0.25,270.495,309.045,5,jrc_monthly_slope5_v1
+2017,Bonny,city,1.159,217.031,309.041,5,jrc_monthly_slope5_v1
+2017,Eket,city,0.11,284.719,309.043,5,jrc_monthly_slope5_v1
+2017,Ibeno,city,0.135,215.296,309.042,5,jrc_monthly_slope5_v1
+2017,Oron,city,0.165,272.829,309.046,5,jrc_monthly_slope5_v1
+2017,Calabar,city,0.338,295.6,309.047,5,jrc_monthly_slope5_v1
+2018,Akwa Ibom,state,2.104,6094.466,6782.674,5,jrc_monthly_slope5_v1
+2018,Bayelsa,state,62.513,5252.663,9402.376,5,jrc_monthly_slope5_v1
+2018,Cross River,state,11.877,17672.452,20977.991,5,jrc_monthly_slope5_v1
+2018,Delta,state,219.08,4906.482,16989.423,5,jrc_monthly_slope5_v1
+2018,Lagos,state,45.061,1703.732,3625.939,5,jrc_monthly_slope5_v1
+2018,Ogun,state,11.392,10404.029,16651.147,5,jrc_monthly_slope5_v1
+2018,Ondo,state,0.159,14254.81,15043.173,5,jrc_monthly_slope5_v1
+2018,Rivers,state,39.504,7285.205,10169.445,5,jrc_monthly_slope5_v1
+2018,Lagos Island,city,1.278,69.226,309.069,5,jrc_monthly_slope5_v1
+2018,Lekki,city,1.053,135.198,309.069,5,jrc_monthly_slope5_v1
+2018,Badagry,city,8.563,36.995,309.068,5,jrc_monthly_slope5_v1
+2018,Epe,city,3.833,228.111,309.071,5,jrc_monthly_slope5_v1
+2018,Igbokoda,city,0,309.061,309.067,5,jrc_monthly_slope5_v1
+2018,Ayetoro,city,0.057,205.421,309.063,5,jrc_monthly_slope5_v1
+2018,Warri,city,3.993,15.772,309.055,5,jrc_monthly_slope5_v1
+2018,Burutu,city,5.356,41.363,309.052,5,jrc_monthly_slope5_v1
+2018,Yenagoa,city,1.678,142.294,309.047,5,jrc_monthly_slope5_v1
+2018,Brass,city,0.889,163.803,309.04,5,jrc_monthly_slope5_v1
+2018,Port Harcourt,city,0,309.039,309.045,5,jrc_monthly_slope5_v1
+2018,Bonny,city,0,307.552,309.041,5,jrc_monthly_slope5_v1
+2018,Eket,city,0.472,293.261,309.043,5,jrc_monthly_slope5_v1
+2018,Ibeno,city,0.367,205.98,309.042,5,jrc_monthly_slope5_v1
+2018,Oron,city,0.631,220.397,309.046,5,jrc_monthly_slope5_v1
+2018,Calabar,city,0.659,281.454,309.047,5,jrc_monthly_slope5_v1
+2019,Akwa Ibom,state,1.333,6673.267,6782.674,5,jrc_monthly_slope5_v1
+2019,Bayelsa,state,0,9402.376,9402.376,5,jrc_monthly_slope5_v1
+2019,Cross River,state,5.459,19972.348,20977.991,5,jrc_monthly_slope5_v1
+2019,Delta,state,18.713,16194.881,16989.423,5,jrc_monthly_slope5_v1
+2019,Lagos,state,8.168,3310.557,3625.939,5,jrc_monthly_slope5_v1
+2019,Ogun,state,0.498,15885.256,16651.147,5,jrc_monthly_slope5_v1
+2019,Ondo,state,12.759,10607.047,15043.173,5,jrc_monthly_slope5_v1
+2019,Rivers,state,0,10169.445,10169.445,5,jrc_monthly_slope5_v1
+2019,Lagos Island,city,0.069,237.022,309.069,5,jrc_monthly_slope5_v1
+2019,Lekki,city,0.028,262.352,309.069,5,jrc_monthly_slope5_v1
+2019,Badagry,city,0.001,301.814,309.068,5,jrc_monthly_slope5_v1
+2019,Epe,city,1.718,277.991,309.071,5,jrc_monthly_slope5_v1
+2019,Igbokoda,city,0.005,287.846,309.067,5,jrc_monthly_slope5_v1
+2019,Ayetoro,city,1.606,171.318,309.063,5,jrc_monthly_slope5_v1
+2019,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2019,Burutu,city,0,309.052,309.052,5,jrc_monthly_slope5_v1
+2019,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2019,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2019,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2019,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2019,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2019,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2019,Oron,city,0.382,252.438,309.046,5,jrc_monthly_slope5_v1
+2019,Calabar,city,1.133,260.5,309.047,5,jrc_monthly_slope5_v1
+2020,Akwa Ibom,state,1.703,6721.244,6782.674,5,jrc_monthly_slope5_v1
+2020,Bayelsa,state,1.124,9369.362,9402.376,5,jrc_monthly_slope5_v1
+2020,Cross River,state,25.452,15581.837,20977.991,5,jrc_monthly_slope5_v1
+2020,Delta,state,3.436,16741.145,16989.423,5,jrc_monthly_slope5_v1
+2020,Lagos,state,36.947,2353.908,3625.939,5,jrc_monthly_slope5_v1
+2020,Ogun,state,3.534,15849.386,16651.147,5,jrc_monthly_slope5_v1
+2020,Ondo,state,0.041,12607.015,15043.173,5,jrc_monthly_slope5_v1
+2020,Rivers,state,0.266,10142.33,10169.445,5,jrc_monthly_slope5_v1
+2020,Lagos Island,city,1.886,65.421,309.069,5,jrc_monthly_slope5_v1
+2020,Lekki,city,0.744,114.573,309.069,5,jrc_monthly_slope5_v1
+2020,Badagry,city,1.828,227.418,309.068,5,jrc_monthly_slope5_v1
+2020,Epe,city,3.43,255.496,309.071,5,jrc_monthly_slope5_v1
+2020,Igbokoda,city,0.007,259.188,309.067,5,jrc_monthly_slope5_v1
+2020,Ayetoro,city,0,309.063,309.063,5,jrc_monthly_slope5_v1
+2020,Warri,city,0,309.055,309.055,5,jrc_monthly_slope5_v1
+2020,Burutu,city,0,307.536,309.052,5,jrc_monthly_slope5_v1
+2020,Yenagoa,city,0.105,304.383,309.047,5,jrc_monthly_slope5_v1
+2020,Brass,city,0.051,294.125,309.04,5,jrc_monthly_slope5_v1
+2020,Port Harcourt,city,0,309.045,309.045,5,jrc_monthly_slope5_v1
+2020,Bonny,city,0,309.041,309.041,5,jrc_monthly_slope5_v1
+2020,Eket,city,0,309.043,309.043,5,jrc_monthly_slope5_v1
+2020,Ibeno,city,0,309.042,309.042,5,jrc_monthly_slope5_v1
+2020,Oron,city,0.87,218.954,309.046,5,jrc_monthly_slope5_v1
+2020,Calabar,city,2.818,201.972,309.047,5,jrc_monthly_slope5_v1
+2021,Akwa Ibom,state,3.398,5875.659,6782.674,5,jrc_monthly_slope5_v1
+2021,Bayelsa,state,0.037,9400.894,9402.376,5,jrc_monthly_slope5_v1
+2021,Cross River,state,16.268,18511.663,20977.991,5,jrc_monthly_slope5_v1
+2021,Delta,state,2.535,16955.458,16989.423,5,jrc_monthly_slope5_v1
+2021,Lagos,state,30.148,2271.344,3625.939,5,jrc_monthly_slope5_v1
+2021,Ogun,state,7.646,10087.971,16651.147,5,jrc_monthly_slope5_v1
+2021,Ondo,state,0.137,12636.551,15043.173,5,jrc_monthly_slope5_v1
+2021,Rivers,state,85.074,7572.499,10169.445,5,jrc_monthly_slope5_v1
+2021,Lagos Island,city,1.432,116.573,309.069,5,jrc_monthly_slope5_v1
+2021,Lekki,city,0.81,136.78,309.069,5,jrc_monthly_slope5_v1
+2021,Badagry,city,4.142,65.246,309.068,5,jrc_monthly_slope5_v1
+2021,Epe,city,5.325,162.158,309.071,5,jrc_monthly_slope5_v1
+2021,Igbokoda,city,0.001,272.167,309.067,5,jrc_monthly_slope5_v1
+2021,Ayetoro,city,0,298.627,309.063,5,jrc_monthly_slope5_v1
+2021,Warri,city,0.025,307.053,309.055,5,jrc_monthly_slope5_v1
+2021,Burutu,city,0.036,291.727,309.052,5,jrc_monthly_slope5_v1
+2021,Yenagoa,city,0,309.047,309.047,5,jrc_monthly_slope5_v1
+2021,Brass,city,0,309.04,309.04,5,jrc_monthly_slope5_v1
+2021,Port Harcourt,city,6.219,123.808,309.045,5,jrc_monthly_slope5_v1
+2021,Bonny,city,8.07,158.019,309.041,5,jrc_monthly_slope5_v1
+2021,Eket,city,0.199,306.674,309.043,5,jrc_monthly_slope5_v1
+2021,Ibeno,city,0.38,258.507,309.042,5,jrc_monthly_slope5_v1
+2021,Oron,city,0.299,262.173,309.046,5,jrc_monthly_slope5_v1
+2021,Calabar,city,0.715,292.977,309.047,5,jrc_monthly_slope5_v1

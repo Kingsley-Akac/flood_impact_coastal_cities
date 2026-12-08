@@ -1,0 +1,649 @@
+year,id,kind,flood_km2,nodata_km2,n_images,method
+2000,Akwa Ibom,state,2.879,4437.07,19,modis_slope5_v1
+2000,Bayelsa,state,15.163,2624.2,19,modis_slope5_v1
+2000,Cross River,state,11.34,5515.086,19,modis_slope5_v1
+2000,Delta,state,65.647,3522.851,19,modis_slope5_v1
+2000,Lagos,state,70.438,161.642,19,modis_slope5_v1
+2000,Ogun,state,12.166,502.884,19,modis_slope5_v1
+2000,Ondo,state,13.87,412.98,19,modis_slope5_v1
+2000,Rivers,state,30.436,3943.253,19,modis_slope5_v1
+2000,Lagos Island,city,7.719,6.185,19,modis_slope5_v1
+2000,Lekki,city,8.097,5.125,19,modis_slope5_v1
+2000,Badagry,city,1.974,0,19,modis_slope5_v1
+2000,Epe,city,3.079,44.8,19,modis_slope5_v1
+2000,Igbokoda,city,0,24.265,19,modis_slope5_v1
+2000,Ayetoro,city,2.47,7.09,19,modis_slope5_v1
+2000,Warri,city,0,130.564,19,modis_slope5_v1
+2000,Burutu,city,3.242,80.37,19,modis_slope5_v1
+2000,Yenagoa,city,0.247,64.735,19,modis_slope5_v1
+2000,Brass,city,2.214,53.196,19,modis_slope5_v1
+2000,Port Harcourt,city,0,170.321,19,modis_slope5_v1
+2000,Bonny,city,3.789,21.068,19,modis_slope5_v1
+2000,Eket,city,0,239.124,19,modis_slope5_v1
+2000,Ibeno,city,0,88.483,19,modis_slope5_v1
+2000,Oron,city,0.89,145.855,19,modis_slope5_v1
+2000,Calabar,city,0.247,65.509,19,modis_slope5_v1
+2001,Akwa Ibom,state,4.796,3740.746,19,modis_slope5_v1
+2001,Bayelsa,state,24.182,2681.621,19,modis_slope5_v1
+2001,Cross River,state,7.11,5096.454,19,modis_slope5_v1
+2001,Delta,state,76.609,3604.31,19,modis_slope5_v1
+2001,Lagos,state,81.035,723.449,19,modis_slope5_v1
+2001,Ogun,state,8.872,3920.106,19,modis_slope5_v1
+2001,Ondo,state,13.285,2504.772,19,modis_slope5_v1
+2001,Rivers,state,39.181,2510.557,19,modis_slope5_v1
+2001,Lagos Island,city,8.244,80.507,19,modis_slope5_v1
+2001,Lekki,city,8.398,18.284,19,modis_slope5_v1
+2001,Badagry,city,1.859,21.164,19,modis_slope5_v1
+2001,Epe,city,6.709,33.978,19,modis_slope5_v1
+2001,Igbokoda,city,0,156.312,19,modis_slope5_v1
+2001,Ayetoro,city,2.222,9.135,19,modis_slope5_v1
+2001,Warri,city,0.247,92.467,19,modis_slope5_v1
+2001,Burutu,city,3.242,22.014,19,modis_slope5_v1
+2001,Yenagoa,city,0,65.846,19,modis_slope5_v1
+2001,Brass,city,1.981,58.691,19,modis_slope5_v1
+2001,Port Harcourt,city,0.247,68.536,19,modis_slope5_v1
+2001,Bonny,city,3.619,20.183,19,modis_slope5_v1
+2001,Eket,city,0,232.248,19,modis_slope5_v1
+2001,Ibeno,city,0.248,85.378,19,modis_slope5_v1
+2001,Oron,city,1.137,117.457,19,modis_slope5_v1
+2001,Calabar,city,0.393,109.629,19,modis_slope5_v1
+2002,Akwa Ibom,state,3.878,3334.299,19,modis_slope5_v1
+2002,Bayelsa,state,15.196,2289.36,19,modis_slope5_v1
+2002,Cross River,state,5.379,4493.091,19,modis_slope5_v1
+2002,Delta,state,54.095,6014.826,19,modis_slope5_v1
+2002,Lagos,state,78.257,555.761,19,modis_slope5_v1
+2002,Ogun,state,8.452,2185.916,19,modis_slope5_v1
+2002,Ondo,state,9.094,1255.935,19,modis_slope5_v1
+2002,Rivers,state,31.639,3308.333,19,modis_slope5_v1
+2002,Lagos Island,city,10.583,49.275,19,modis_slope5_v1
+2002,Lekki,city,7.411,6.901,19,modis_slope5_v1
+2002,Badagry,city,2.715,18.046,19,modis_slope5_v1
+2002,Epe,city,6.026,44.918,19,modis_slope5_v1
+2002,Igbokoda,city,0,159.147,19,modis_slope5_v1
+2002,Ayetoro,city,3.209,18.036,19,modis_slope5_v1
+2002,Warri,city,0,121.546,19,modis_slope5_v1
+2002,Burutu,city,2.005,72.495,19,modis_slope5_v1
+2002,Yenagoa,city,0,73.694,19,modis_slope5_v1
+2002,Brass,city,1.486,14.335,19,modis_slope5_v1
+2002,Port Harcourt,city,0,118.077,19,modis_slope5_v1
+2002,Bonny,city,2.551,42.407,19,modis_slope5_v1
+2002,Eket,city,0,118.997,19,modis_slope5_v1
+2002,Ibeno,city,0,70.095,19,modis_slope5_v1
+2002,Oron,city,1.237,95.13,19,modis_slope5_v1
+2002,Calabar,city,0.247,59.774,19,modis_slope5_v1
+2003,Akwa Ibom,state,2.143,3197.381,19,modis_slope5_v1
+2003,Bayelsa,state,21.429,1039.932,19,modis_slope5_v1
+2003,Cross River,state,11.044,4738.082,19,modis_slope5_v1
+2003,Delta,state,60.17,1657.053,19,modis_slope5_v1
+2003,Lagos,state,64.182,160.34,19,modis_slope5_v1
+2003,Ogun,state,8.802,1155.121,19,modis_slope5_v1
+2003,Ondo,state,11.928,954.3,19,modis_slope5_v1
+2003,Rivers,state,37.263,1472.168,19,modis_slope5_v1
+2003,Lagos Island,city,9.89,14.356,19,modis_slope5_v1
+2003,Lekki,city,10.126,2.961,19,modis_slope5_v1
+2003,Badagry,city,3.946,0.662,19,modis_slope5_v1
+2003,Epe,city,4.003,20.115,19,modis_slope5_v1
+2003,Igbokoda,city,0,23.721,19,modis_slope5_v1
+2003,Ayetoro,city,5.679,13.392,19,modis_slope5_v1
+2003,Warri,city,0,9.888,19,modis_slope5_v1
+2003,Burutu,city,2.253,2.643,19,modis_slope5_v1
+2003,Yenagoa,city,0.247,33.13,19,modis_slope5_v1
+2003,Brass,city,2.476,13.047,19,modis_slope5_v1
+2003,Port Harcourt,city,0,92.669,19,modis_slope5_v1
+2003,Bonny,city,3.789,27.037,19,modis_slope5_v1
+2003,Eket,city,0,110.219,19,modis_slope5_v1
+2003,Ibeno,city,0,44.91,19,modis_slope5_v1
+2003,Oron,city,1.485,82.68,19,modis_slope5_v1
+2003,Calabar,city,0,74.919,19,modis_slope5_v1
+2004,Akwa Ibom,state,4.764,1353.256,19,modis_slope5_v1
+2004,Bayelsa,state,12.851,1617.135,19,modis_slope5_v1
+2004,Cross River,state,5.561,1797.13,19,modis_slope5_v1
+2004,Delta,state,37.907,1554.755,19,modis_slope5_v1
+2004,Lagos,state,54.026,768.038,19,modis_slope5_v1
+2004,Ogun,state,5.072,3435.884,19,modis_slope5_v1
+2004,Ondo,state,11.117,272.186,19,modis_slope5_v1
+2004,Rivers,state,20.252,2002.173,19,modis_slope5_v1
+2004,Lagos Island,city,6.664,84.912,19,modis_slope5_v1
+2004,Lekki,city,6.91,28.932,19,modis_slope5_v1
+2004,Badagry,city,2.468,4.592,19,modis_slope5_v1
+2004,Epe,city,3.084,44.567,19,modis_slope5_v1
+2004,Igbokoda,city,0,9.215,19,modis_slope5_v1
+2004,Ayetoro,city,5.06,15.781,19,modis_slope5_v1
+2004,Warri,city,0,26.728,19,modis_slope5_v1
+2004,Burutu,city,1.758,0.247,19,modis_slope5_v1
+2004,Yenagoa,city,0,25.97,19,modis_slope5_v1
+2004,Brass,city,3.715,26.165,19,modis_slope5_v1
+2004,Port Harcourt,city,0,216.166,19,modis_slope5_v1
+2004,Bonny,city,3.789,9.853,19,modis_slope5_v1
+2004,Eket,city,0,40.519,19,modis_slope5_v1
+2004,Ibeno,city,0,54.12,19,modis_slope5_v1
+2004,Oron,city,0.509,48.414,19,modis_slope5_v1
+2004,Calabar,city,0.247,4.52,19,modis_slope5_v1
+2005,Akwa Ibom,state,4.973,3193.799,19,modis_slope5_v1
+2005,Bayelsa,state,30.486,1170.879,19,modis_slope5_v1
+2005,Cross River,state,18.379,4412.062,19,modis_slope5_v1
+2005,Delta,state,64.318,2136.624,19,modis_slope5_v1
+2005,Lagos,state,68.787,310.58,19,modis_slope5_v1
+2005,Ogun,state,14.621,2684.314,19,modis_slope5_v1
+2005,Ondo,state,13.041,922.34,19,modis_slope5_v1
+2005,Rivers,state,42.881,2001.348,19,modis_slope5_v1
+2005,Lagos Island,city,10.316,8.034,19,modis_slope5_v1
+2005,Lekki,city,7.659,5.461,19,modis_slope5_v1
+2005,Badagry,city,2.465,6.174,19,modis_slope5_v1
+2005,Epe,city,5.761,7.389,19,modis_slope5_v1
+2005,Igbokoda,city,0,51.162,19,modis_slope5_v1
+2005,Ayetoro,city,5.432,7.214,19,modis_slope5_v1
+2005,Warri,city,0,34.549,19,modis_slope5_v1
+2005,Burutu,city,3.489,30.02,19,modis_slope5_v1
+2005,Yenagoa,city,0,21.834,19,modis_slope5_v1
+2005,Brass,city,3.948,25.26,19,modis_slope5_v1
+2005,Port Harcourt,city,0.742,99.044,19,modis_slope5_v1
+2005,Bonny,city,5.361,30.312,19,modis_slope5_v1
+2005,Eket,city,0,163.573,19,modis_slope5_v1
+2005,Ibeno,city,0,88.628,19,modis_slope5_v1
+2005,Oron,city,2.741,125.337,19,modis_slope5_v1
+2005,Calabar,city,0.595,127.525,19,modis_slope5_v1
+2006,Akwa Ibom,state,3.45,4040.713,19,modis_slope5_v1
+2006,Bayelsa,state,18.054,3081.861,19,modis_slope5_v1
+2006,Cross River,state,12.918,2822.498,19,modis_slope5_v1
+2006,Delta,state,90.422,3206.131,19,modis_slope5_v1
+2006,Lagos,state,45.089,599.017,19,modis_slope5_v1
+2006,Ogun,state,7.695,1601.439,19,modis_slope5_v1
+2006,Ondo,state,11.511,1536.999,19,modis_slope5_v1
+2006,Rivers,state,30.411,4089.836,19,modis_slope5_v1
+2006,Lagos Island,city,6.911,75.888,19,modis_slope5_v1
+2006,Lekki,city,6.17,54.469,19,modis_slope5_v1
+2006,Badagry,city,1.234,15.895,19,modis_slope5_v1
+2006,Epe,city,3.161,38.464,19,modis_slope5_v1
+2006,Igbokoda,city,0,120.618,19,modis_slope5_v1
+2006,Ayetoro,city,2.963,39.658,19,modis_slope5_v1
+2006,Warri,city,0,74.929,19,modis_slope5_v1
+2006,Burutu,city,3.983,66.397,19,modis_slope5_v1
+2006,Yenagoa,city,0,104.412,19,modis_slope5_v1
+2006,Brass,city,1.733,44.526,19,modis_slope5_v1
+2006,Port Harcourt,city,0,173.658,19,modis_slope5_v1
+2006,Bonny,city,2.551,109.685,19,modis_slope5_v1
+2006,Eket,city,0,185.723,19,modis_slope5_v1
+2006,Ibeno,city,0,104.958,19,modis_slope5_v1
+2006,Oron,city,0.495,146.828,19,modis_slope5_v1
+2006,Calabar,city,0,105.169,19,modis_slope5_v1
+2007,Akwa Ibom,state,6.647,3366.102,19,modis_slope5_v1
+2007,Bayelsa,state,22.654,1391.731,19,modis_slope5_v1
+2007,Cross River,state,18.337,3621.721,19,modis_slope5_v1
+2007,Delta,state,55.272,3031.26,19,modis_slope5_v1
+2007,Lagos,state,48.357,858.871,19,modis_slope5_v1
+2007,Ogun,state,9.299,4472.392,19,modis_slope5_v1
+2007,Ondo,state,8.339,3246.354,19,modis_slope5_v1
+2007,Rivers,state,33.511,2689.037,19,modis_slope5_v1
+2007,Lagos Island,city,5.102,49.459,19,modis_slope5_v1
+2007,Lekki,city,6.116,30.063,19,modis_slope5_v1
+2007,Badagry,city,1.974,6.416,19,modis_slope5_v1
+2007,Epe,city,2.523,74.35,19,modis_slope5_v1
+2007,Igbokoda,city,0,88.631,19,modis_slope5_v1
+2007,Ayetoro,city,3.457,24.589,19,modis_slope5_v1
+2007,Warri,city,0.494,104.429,19,modis_slope5_v1
+2007,Burutu,city,3.489,30.823,19,modis_slope5_v1
+2007,Yenagoa,city,0,42.997,19,modis_slope5_v1
+2007,Brass,city,5.364,1.994,19,modis_slope5_v1
+2007,Port Harcourt,city,0,173.661,19,modis_slope5_v1
+2007,Bonny,city,5.027,38.928,19,modis_slope5_v1
+2007,Eket,city,0,188.03,19,modis_slope5_v1
+2007,Ibeno,city,0,89.211,19,modis_slope5_v1
+2007,Oron,city,2.141,118.446,19,modis_slope5_v1
+2007,Calabar,city,0.571,58.007,19,modis_slope5_v1
+2008,Akwa Ibom,state,7.742,2338.396,19,modis_slope5_v1
+2008,Bayelsa,state,29.018,2207.12,19,modis_slope5_v1
+2008,Cross River,state,15.964,2405.849,19,modis_slope5_v1
+2008,Delta,state,76.417,3956.793,19,modis_slope5_v1
+2008,Lagos,state,61.002,470.996,19,modis_slope5_v1
+2008,Ogun,state,9.678,919.414,19,modis_slope5_v1
+2008,Ondo,state,10.174,1694.825,19,modis_slope5_v1
+2008,Rivers,state,50.53,2655.848,19,modis_slope5_v1
+2008,Lagos Island,city,9.656,86.122,19,modis_slope5_v1
+2008,Lekki,city,7.357,19.266,19,modis_slope5_v1
+2008,Badagry,city,0.366,7.18,19,modis_slope5_v1
+2008,Epe,city,4.642,26.815,19,modis_slope5_v1
+2008,Igbokoda,city,0,98.362,19,modis_slope5_v1
+2008,Ayetoro,city,3.456,24.18,19,modis_slope5_v1
+2008,Warri,city,0,119.408,19,modis_slope5_v1
+2008,Burutu,city,4.231,75.62,19,modis_slope5_v1
+2008,Yenagoa,city,0,52.05,19,modis_slope5_v1
+2008,Brass,city,4.705,40.821,19,modis_slope5_v1
+2008,Port Harcourt,city,1.415,141.187,19,modis_slope5_v1
+2008,Bonny,city,7.411,50.176,19,modis_slope5_v1
+2008,Eket,city,0,76.748,19,modis_slope5_v1
+2008,Ibeno,city,0,55.15,19,modis_slope5_v1
+2008,Oron,city,2.622,19.171,19,modis_slope5_v1
+2008,Calabar,city,0.393,40.284,19,modis_slope5_v1
+2009,Akwa Ibom,state,3.421,2137.602,19,modis_slope5_v1
+2009,Bayelsa,state,20.717,723.221,19,modis_slope5_v1
+2009,Cross River,state,5.751,1142.642,19,modis_slope5_v1
+2009,Delta,state,63.06,652.748,19,modis_slope5_v1
+2009,Lagos,state,50.052,214.9,19,modis_slope5_v1
+2009,Ogun,state,7.088,149.464,19,modis_slope5_v1
+2009,Ondo,state,6.265,41.511,19,modis_slope5_v1
+2009,Rivers,state,23.165,1292.992,19,modis_slope5_v1
+2009,Lagos Island,city,7.831,46.899,19,modis_slope5_v1
+2009,Lekki,city,6.123,7.431,19,modis_slope5_v1
+2009,Badagry,city,1.6,0.549,19,modis_slope5_v1
+2009,Epe,city,1.85,40.635,19,modis_slope5_v1
+2009,Igbokoda,city,0,1.935,19,modis_slope5_v1
+2009,Ayetoro,city,2.716,2.716,19,modis_slope5_v1
+2009,Warri,city,0,78.26,19,modis_slope5_v1
+2009,Burutu,city,2.286,17.376,19,modis_slope5_v1
+2009,Yenagoa,city,0,20.927,19,modis_slope5_v1
+2009,Brass,city,1.733,23.565,19,modis_slope5_v1
+2009,Port Harcourt,city,0.247,124.542,19,modis_slope5_v1
+2009,Bonny,city,2.303,87.053,19,modis_slope5_v1
+2009,Eket,city,0,125.789,19,modis_slope5_v1
+2009,Ibeno,city,0,114.846,19,modis_slope5_v1
+2009,Oron,city,0.495,96.619,19,modis_slope5_v1
+2009,Calabar,city,0,60.916,19,modis_slope5_v1
+2010,Akwa Ibom,state,4.969,3938.44,19,modis_slope5_v1
+2010,Bayelsa,state,27.406,2726.394,19,modis_slope5_v1
+2010,Cross River,state,5.672,6650.491,19,modis_slope5_v1
+2010,Delta,state,56.395,6226.851,19,modis_slope5_v1
+2010,Lagos,state,83.085,838.62,19,modis_slope5_v1
+2010,Ogun,state,11.794,1784.159,19,modis_slope5_v1
+2010,Ondo,state,7.954,3145.676,19,modis_slope5_v1
+2010,Rivers,state,53.247,3207.807,19,modis_slope5_v1
+2010,Lagos Island,city,9.015,91.314,19,modis_slope5_v1
+2010,Lekki,city,6.663,38.135,19,modis_slope5_v1
+2010,Badagry,city,2.468,14.174,19,modis_slope5_v1
+2010,Epe,city,6.723,25.671,19,modis_slope5_v1
+2010,Igbokoda,city,0,58.255,19,modis_slope5_v1
+2010,Ayetoro,city,2.469,7.778,19,modis_slope5_v1
+2010,Warri,city,0,178.394,19,modis_slope5_v1
+2010,Burutu,city,2.994,86.502,19,modis_slope5_v1
+2010,Yenagoa,city,0,77.678,19,modis_slope5_v1
+2010,Brass,city,2.444,46.495,19,modis_slope5_v1
+2010,Port Harcourt,city,0.742,188.025,19,modis_slope5_v1
+2010,Bonny,city,8.266,43.78,19,modis_slope5_v1
+2010,Eket,city,0,194.314,19,modis_slope5_v1
+2010,Ibeno,city,0,111.055,19,modis_slope5_v1
+2010,Oron,city,0.395,48.529,19,modis_slope5_v1
+2010,Calabar,city,0.247,23.09,19,modis_slope5_v1
+2011,Akwa Ibom,state,4.985,3637.547,19,modis_slope5_v1
+2011,Bayelsa,state,21.708,2119.483,19,modis_slope5_v1
+2011,Cross River,state,22.809,6090.652,19,modis_slope5_v1
+2011,Delta,state,75.427,3689.215,19,modis_slope5_v1
+2011,Lagos,state,75.746,344.268,19,modis_slope5_v1
+2011,Ogun,state,11.621,1544.224,19,modis_slope5_v1
+2011,Ondo,state,13.102,561.338,19,modis_slope5_v1
+2011,Rivers,state,56.398,3015.256,19,modis_slope5_v1
+2011,Lagos Island,city,3.851,36.641,19,modis_slope5_v1
+2011,Lekki,city,7.65,18.211,19,modis_slope5_v1
+2011,Badagry,city,1.478,0.454,19,modis_slope5_v1
+2011,Epe,city,3.687,37.323,19,modis_slope5_v1
+2011,Igbokoda,city,0,16.59,19,modis_slope5_v1
+2011,Ayetoro,city,2.716,10.572,19,modis_slope5_v1
+2011,Warri,city,0.742,116.282,19,modis_slope5_v1
+2011,Burutu,city,2.661,47.137,19,modis_slope5_v1
+2011,Yenagoa,city,0,43.107,19,modis_slope5_v1
+2011,Brass,city,1.733,29.027,19,modis_slope5_v1
+2011,Port Harcourt,city,0.178,186.843,19,modis_slope5_v1
+2011,Bonny,city,14.748,70.282,19,modis_slope5_v1
+2011,Eket,city,0,129.01,19,modis_slope5_v1
+2011,Ibeno,city,0,85.702,19,modis_slope5_v1
+2011,Oron,city,1.251,119.7,19,modis_slope5_v1
+2011,Calabar,city,0.495,129.688,19,modis_slope5_v1
+2012,Akwa Ibom,state,8.601,4285.654,19,modis_slope5_v1
+2012,Bayelsa,state,27.822,2325.982,19,modis_slope5_v1
+2012,Cross River,state,36.189,8954.348,19,modis_slope5_v1
+2012,Delta,state,111.432,4807.541,19,modis_slope5_v1
+2012,Lagos,state,61.625,1084.025,19,modis_slope5_v1
+2012,Ogun,state,11.409,4443.269,19,modis_slope5_v1
+2012,Ondo,state,10.266,4496.361,19,modis_slope5_v1
+2012,Rivers,state,79.07,3402.647,19,modis_slope5_v1
+2012,Lagos Island,city,5.492,108.341,19,modis_slope5_v1
+2012,Lekki,city,5.876,70.69,19,modis_slope5_v1
+2012,Badagry,city,1.974,18.106,19,modis_slope5_v1
+2012,Epe,city,5.586,55.622,19,modis_slope5_v1
+2012,Igbokoda,city,0,215.928,19,modis_slope5_v1
+2012,Ayetoro,city,3.825,51.675,19,modis_slope5_v1
+2012,Warri,city,0.494,73.547,19,modis_slope5_v1
+2012,Burutu,city,4.478,25.107,19,modis_slope5_v1
+2012,Yenagoa,city,0.495,67.598,19,modis_slope5_v1
+2012,Brass,city,1.486,56.542,19,modis_slope5_v1
+2012,Port Harcourt,city,1.303,211.832,19,modis_slope5_v1
+2012,Bonny,city,8.272,64.181,19,modis_slope5_v1
+2012,Eket,city,0,199.008,19,modis_slope5_v1
+2012,Ibeno,city,0,60.59,19,modis_slope5_v1
+2012,Oron,city,2.16,130.297,19,modis_slope5_v1
+2012,Calabar,city,0.888,151.089,19,modis_slope5_v1
+2013,Akwa Ibom,state,4.425,5905.43,19,modis_slope5_v1
+2013,Bayelsa,state,44.93,4170.94,19,modis_slope5_v1
+2013,Cross River,state,7.687,12160.479,19,modis_slope5_v1
+2013,Delta,state,99.636,7171.46,19,modis_slope5_v1
+2013,Lagos,state,78.378,564.318,19,modis_slope5_v1
+2013,Ogun,state,11.611,2676.441,19,modis_slope5_v1
+2013,Ondo,state,15.618,3297.902,19,modis_slope5_v1
+2013,Rivers,state,67.241,4485.285,19,modis_slope5_v1
+2013,Lagos Island,city,4.505,46.273,19,modis_slope5_v1
+2013,Lekki,city,7.357,25.728,19,modis_slope5_v1
+2013,Badagry,city,2.712,0.598,19,modis_slope5_v1
+2013,Epe,city,5.948,34.603,19,modis_slope5_v1
+2013,Igbokoda,city,0,137.433,19,modis_slope5_v1
+2013,Ayetoro,city,4.091,9.62,19,modis_slope5_v1
+2013,Warri,city,2.719,197.46,19,modis_slope5_v1
+2013,Burutu,city,5.22,93.252,19,modis_slope5_v1
+2013,Yenagoa,city,0,148.486,19,modis_slope5_v1
+2013,Brass,city,6.191,32.138,19,modis_slope5_v1
+2013,Port Harcourt,city,0.495,205.562,19,modis_slope5_v1
+2013,Bonny,city,13.515,26.047,19,modis_slope5_v1
+2013,Eket,city,0,247.385,19,modis_slope5_v1
+2013,Ibeno,city,0,151.569,19,modis_slope5_v1
+2013,Oron,city,1.98,166.061,19,modis_slope5_v1
+2013,Calabar,city,0.247,226.246,19,modis_slope5_v1
+2014,Akwa Ibom,state,6.037,3691.946,19,modis_slope5_v1
+2014,Bayelsa,state,19.535,3728.128,19,modis_slope5_v1
+2014,Cross River,state,18.139,4101.984,19,modis_slope5_v1
+2014,Delta,state,86.958,4793.585,19,modis_slope5_v1
+2014,Lagos,state,54.983,1118.964,19,modis_slope5_v1
+2014,Ogun,state,8.635,6528.792,19,modis_slope5_v1
+2014,Ondo,state,13.625,3583.31,19,modis_slope5_v1
+2014,Rivers,state,67.749,4077.231,19,modis_slope5_v1
+2014,Lagos Island,city,3.208,87.277,19,modis_slope5_v1
+2014,Lekki,city,6.416,61.087,19,modis_slope5_v1
+2014,Badagry,city,0.987,6.813,19,modis_slope5_v1
+2014,Epe,city,3.755,99.003,19,modis_slope5_v1
+2014,Igbokoda,city,0,194.345,19,modis_slope5_v1
+2014,Ayetoro,city,4.738,7.462,19,modis_slope5_v1
+2014,Warri,city,0.494,96.323,19,modis_slope5_v1
+2014,Burutu,city,2.005,71.739,19,modis_slope5_v1
+2014,Yenagoa,city,0,88.191,19,modis_slope5_v1
+2014,Brass,city,3.467,78.387,19,modis_slope5_v1
+2014,Port Harcourt,city,1.398,186.144,19,modis_slope5_v1
+2014,Bonny,city,10.593,60.502,19,modis_slope5_v1
+2014,Eket,city,0,175.314,19,modis_slope5_v1
+2014,Ibeno,city,0.495,82.736,19,modis_slope5_v1
+2014,Oron,city,0.99,116.758,19,modis_slope5_v1
+2014,Calabar,city,0.247,99.073,19,modis_slope5_v1
+2015,Akwa Ibom,state,6.461,1907.301,19,modis_slope5_v1
+2015,Bayelsa,state,22.07,3600.736,19,modis_slope5_v1
+2015,Cross River,state,6.676,4003.706,19,modis_slope5_v1
+2015,Delta,state,90.717,2702.466,19,modis_slope5_v1
+2015,Lagos,state,46.436,787.154,19,modis_slope5_v1
+2015,Ogun,state,3.567,4464.813,19,modis_slope5_v1
+2015,Ondo,state,14.246,2845.872,19,modis_slope5_v1
+2015,Rivers,state,45.752,3437.6,19,modis_slope5_v1
+2015,Lagos Island,city,2.88,61.266,19,modis_slope5_v1
+2015,Lekki,city,6.91,38.35,19,modis_slope5_v1
+2015,Badagry,city,0.494,23.899,19,modis_slope5_v1
+2015,Epe,city,3.702,41.833,19,modis_slope5_v1
+2015,Igbokoda,city,0,168.926,19,modis_slope5_v1
+2015,Ayetoro,city,4.444,25.161,19,modis_slope5_v1
+2015,Warri,city,0.247,138.498,19,modis_slope5_v1
+2015,Burutu,city,2.781,38.09,19,modis_slope5_v1
+2015,Yenagoa,city,0.495,124.117,19,modis_slope5_v1
+2015,Brass,city,1.981,50.375,19,modis_slope5_v1
+2015,Port Harcourt,city,0.237,155.353,19,modis_slope5_v1
+2015,Bonny,city,9.552,57.551,19,modis_slope5_v1
+2015,Eket,city,0,180.717,19,modis_slope5_v1
+2015,Ibeno,city,0,109.415,19,modis_slope5_v1
+2015,Oron,city,1.485,99.87,19,modis_slope5_v1
+2015,Calabar,city,0,132.5,19,modis_slope5_v1
+2016,Akwa Ibom,state,6.617,2044.51,19,modis_slope5_v1
+2016,Bayelsa,state,23.134,2850.799,19,modis_slope5_v1
+2016,Cross River,state,7.778,4718.709,19,modis_slope5_v1
+2016,Delta,state,71.079,5838.309,19,modis_slope5_v1
+2016,Lagos,state,54.569,566.907,19,modis_slope5_v1
+2016,Ogun,state,10.354,2935.928,19,modis_slope5_v1
+2016,Ondo,state,15.761,1372.642,19,modis_slope5_v1
+2016,Rivers,state,65.933,2949.883,19,modis_slope5_v1
+2016,Lagos Island,city,3.374,47.916,19,modis_slope5_v1
+2016,Lekki,city,3.957,17.483,19,modis_slope5_v1
+2016,Badagry,city,0.494,11.647,19,modis_slope5_v1
+2016,Epe,city,4.473,14.256,19,modis_slope5_v1
+2016,Igbokoda,city,0,109.399,19,modis_slope5_v1
+2016,Ayetoro,city,4.319,23.427,19,modis_slope5_v1
+2016,Warri,city,0.742,186.137,19,modis_slope5_v1
+2016,Burutu,city,1.758,92.224,19,modis_slope5_v1
+2016,Yenagoa,city,0,104.181,19,modis_slope5_v1
+2016,Brass,city,3.467,20.866,19,modis_slope5_v1
+2016,Port Harcourt,city,1.161,143.156,19,modis_slope5_v1
+2016,Bonny,city,9.458,40.47,19,modis_slope5_v1
+2016,Eket,city,0,104.971,19,modis_slope5_v1
+2016,Ibeno,city,0,68.548,19,modis_slope5_v1
+2016,Oron,city,1.157,57.586,19,modis_slope5_v1
+2016,Calabar,city,0,73.73,19,modis_slope5_v1
+2017,Akwa Ibom,state,5.035,3100.095,19,modis_slope5_v1
+2017,Bayelsa,state,21.7,2759.335,19,modis_slope5_v1
+2017,Cross River,state,8.853,6145.547,19,modis_slope5_v1
+2017,Delta,state,80.406,5659.572,19,modis_slope5_v1
+2017,Lagos,state,54.072,761.957,19,modis_slope5_v1
+2017,Ogun,state,8.55,3043.789,19,modis_slope5_v1
+2017,Ondo,state,14.022,3410.13,19,modis_slope5_v1
+2017,Rivers,state,89.597,3999.383,19,modis_slope5_v1
+2017,Lagos Island,city,4.195,55.263,19,modis_slope5_v1
+2017,Lekki,city,5.383,34.244,19,modis_slope5_v1
+2017,Badagry,city,0.494,18.333,19,modis_slope5_v1
+2017,Epe,city,3.624,33.043,19,modis_slope5_v1
+2017,Igbokoda,city,0,192.949,19,modis_slope5_v1
+2017,Ayetoro,city,4.072,50.671,19,modis_slope5_v1
+2017,Warri,city,0.494,124.716,19,modis_slope5_v1
+2017,Burutu,city,3.922,88.844,19,modis_slope5_v1
+2017,Yenagoa,city,0,96.915,19,modis_slope5_v1
+2017,Brass,city,2.476,47.834,19,modis_slope5_v1
+2017,Port Harcourt,city,1.485,170.695,19,modis_slope5_v1
+2017,Bonny,city,8.458,90.472,19,modis_slope5_v1
+2017,Eket,city,0,60.941,19,modis_slope5_v1
+2017,Ibeno,city,0,59.436,19,modis_slope5_v1
+2017,Oron,city,1.251,109.857,19,modis_slope5_v1
+2017,Calabar,city,0.495,100.684,19,modis_slope5_v1
+2018,Akwa Ibom,state,9.955,3342.44,19,modis_slope5_v1
+2018,Bayelsa,state,31.964,1895.52,19,modis_slope5_v1
+2018,Cross River,state,16.926,4005.268,19,modis_slope5_v1
+2018,Delta,state,123.235,2527.748,19,modis_slope5_v1
+2018,Lagos,state,61.931,484.532,19,modis_slope5_v1
+2018,Ogun,state,11.168,873.291,19,modis_slope5_v1
+2018,Ondo,state,13.701,484.236,19,modis_slope5_v1
+2018,Rivers,state,123.212,3125.462,19,modis_slope5_v1
+2018,Lagos Island,city,3.518,62.016,19,modis_slope5_v1
+2018,Lekki,city,4.943,46.837,19,modis_slope5_v1
+2018,Badagry,city,1.481,11.674,19,modis_slope5_v1
+2018,Epe,city,7.457,34.323,19,modis_slope5_v1
+2018,Igbokoda,city,0,26.125,19,modis_slope5_v1
+2018,Ayetoro,city,4.444,11.087,19,modis_slope5_v1
+2018,Warri,city,1.33,77.706,19,modis_slope5_v1
+2018,Burutu,city,2.253,33.965,19,modis_slope5_v1
+2018,Yenagoa,city,0.247,68.827,19,modis_slope5_v1
+2018,Brass,city,1.486,18.839,19,modis_slope5_v1
+2018,Port Harcourt,city,1.354,212.597,19,modis_slope5_v1
+2018,Bonny,city,13.486,53.777,19,modis_slope5_v1
+2018,Eket,city,0,176.323,19,modis_slope5_v1
+2018,Ibeno,city,0,84.438,19,modis_slope5_v1
+2018,Oron,city,1.646,128.468,19,modis_slope5_v1
+2018,Calabar,city,0.742,96.519,19,modis_slope5_v1
+2019,Akwa Ibom,state,7.979,3839.571,19,modis_slope5_v1
+2019,Bayelsa,state,30.928,1965.606,19,modis_slope5_v1
+2019,Cross River,state,17.817,6276.469,19,modis_slope5_v1
+2019,Delta,state,133.661,4661.635,19,modis_slope5_v1
+2019,Lagos,state,51.733,392.412,19,modis_slope5_v1
+2019,Ogun,state,10.445,916.605,19,modis_slope5_v1
+2019,Ondo,state,13.202,1277.991,19,modis_slope5_v1
+2019,Rivers,state,102.747,3480.274,19,modis_slope5_v1
+2019,Lagos Island,city,3.455,53.026,19,modis_slope5_v1
+2019,Lekki,city,3.956,36.476,19,modis_slope5_v1
+2019,Badagry,city,0.74,14.322,19,modis_slope5_v1
+2019,Epe,city,6.447,13.448,19,modis_slope5_v1
+2019,Igbokoda,city,0,130.717,19,modis_slope5_v1
+2019,Ayetoro,city,4.691,44.345,19,modis_slope5_v1
+2019,Warri,city,0.247,116.738,19,modis_slope5_v1
+2019,Burutu,city,2.5,39.314,19,modis_slope5_v1
+2019,Yenagoa,city,0.495,82.1,19,modis_slope5_v1
+2019,Brass,city,3.219,8.328,19,modis_slope5_v1
+2019,Port Harcourt,city,0.99,191.267,19,modis_slope5_v1
+2019,Bonny,city,13.074,55.573,19,modis_slope5_v1
+2019,Eket,city,0,192.216,19,modis_slope5_v1
+2019,Ibeno,city,0,97.566,19,modis_slope5_v1
+2019,Oron,city,2.252,76.572,19,modis_slope5_v1
+2019,Calabar,city,0.495,98.353,19,modis_slope5_v1
+2020,Akwa Ibom,state,3.004,4426.595,19,modis_slope5_v1
+2020,Bayelsa,state,26.438,2366.116,19,modis_slope5_v1
+2020,Cross River,state,13.104,5549.875,19,modis_slope5_v1
+2020,Delta,state,142.549,3635.578,19,modis_slope5_v1
+2020,Lagos,state,47.418,477.972,19,modis_slope5_v1
+2020,Ogun,state,4.701,2185.9,19,modis_slope5_v1
+2020,Ondo,state,17.5,1525.892,19,modis_slope5_v1
+2020,Rivers,state,92.316,2918.395,19,modis_slope5_v1
+2020,Lagos Island,city,2.468,34.923,19,modis_slope5_v1
+2020,Lekki,city,5.876,22.871,19,modis_slope5_v1
+2020,Badagry,city,0.74,6.292,19,modis_slope5_v1
+2020,Epe,city,4.148,67.764,19,modis_slope5_v1
+2020,Igbokoda,city,0,131.126,19,modis_slope5_v1
+2020,Ayetoro,city,5.06,39.854,19,modis_slope5_v1
+2020,Warri,city,0.247,97.294,19,modis_slope5_v1
+2020,Burutu,city,3.489,37.804,19,modis_slope5_v1
+2020,Yenagoa,city,0.247,85.198,19,modis_slope5_v1
+2020,Brass,city,3.219,15.073,19,modis_slope5_v1
+2020,Port Harcourt,city,2.531,175.837,19,modis_slope5_v1
+2020,Bonny,city,10.83,26.904,19,modis_slope5_v1
+2020,Eket,city,0,263.245,19,modis_slope5_v1
+2020,Ibeno,city,0,163.678,19,modis_slope5_v1
+2020,Oron,city,0.742,157.883,19,modis_slope5_v1
+2020,Calabar,city,0.247,169.22,19,modis_slope5_v1
+2021,Akwa Ibom,state,11.633,2402.06,19,modis_slope5_v1
+2021,Bayelsa,state,25.215,2018.056,19,modis_slope5_v1
+2021,Cross River,state,24.472,7031.552,19,modis_slope5_v1
+2021,Delta,state,116.071,2336.232,19,modis_slope5_v1
+2021,Lagos,state,68.204,702.452,19,modis_slope5_v1
+2021,Ogun,state,4.986,2498.478,19,modis_slope5_v1
+2021,Ondo,state,18.225,1616.438,19,modis_slope5_v1
+2021,Rivers,state,205.014,2496.172,19,modis_slope5_v1
+2021,Lagos Island,city,2.715,64.698,19,modis_slope5_v1
+2021,Lekki,city,6.416,29.995,19,modis_slope5_v1
+2021,Badagry,city,1.728,2.824,19,modis_slope5_v1
+2021,Epe,city,6.994,21.709,19,modis_slope5_v1
+2021,Igbokoda,city,0,61.722,19,modis_slope5_v1
+2021,Ayetoro,city,5.185,6.179,19,modis_slope5_v1
+2021,Warri,city,0.742,123.093,19,modis_slope5_v1
+2021,Burutu,city,3.736,21.306,19,modis_slope5_v1
+2021,Yenagoa,city,0,93.985,19,modis_slope5_v1
+2021,Brass,city,3.7,32.677,19,modis_slope5_v1
+2021,Port Harcourt,city,7.176,184.868,19,modis_slope5_v1
+2021,Bonny,city,17.647,28.643,19,modis_slope5_v1
+2021,Eket,city,0,151.498,19,modis_slope5_v1
+2021,Ibeno,city,0.495,92.529,19,modis_slope5_v1
+2021,Oron,city,3.231,97.167,19,modis_slope5_v1
+2021,Calabar,city,0.495,91.423,19,modis_slope5_v1
+2022,Akwa Ibom,state,11.279,4008.292,19,modis_slope5_v1
+2022,Bayelsa,state,34.729,3953.487,19,modis_slope5_v1
+2022,Cross River,state,24.748,4792.703,19,modis_slope5_v1
+2022,Delta,state,182.11,5951.173,19,modis_slope5_v1
+2022,Lagos,state,56.222,833.424,19,modis_slope5_v1
+2022,Ogun,state,6.091,2160.443,19,modis_slope5_v1
+2022,Ondo,state,18.908,2476.894,19,modis_slope5_v1
+2022,Rivers,state,144.922,3598.578,19,modis_slope5_v1
+2022,Lagos Island,city,3.047,98.04,19,modis_slope5_v1
+2022,Lekki,city,3.401,72.953,19,modis_slope5_v1
+2022,Badagry,city,1.234,36.868,19,modis_slope5_v1
+2022,Epe,city,4.148,88.181,19,modis_slope5_v1
+2022,Igbokoda,city,0,166.705,19,modis_slope5_v1
+2022,Ayetoro,city,4.072,59.018,19,modis_slope5_v1
+2022,Warri,city,0.606,209.446,19,modis_slope5_v1
+2022,Burutu,city,4.231,97.975,19,modis_slope5_v1
+2022,Yenagoa,city,0.495,98.063,19,modis_slope5_v1
+2022,Brass,city,2.476,68.147,19,modis_slope5_v1
+2022,Port Harcourt,city,2.035,194.759,19,modis_slope5_v1
+2022,Bonny,city,10.04,74.425,19,modis_slope5_v1
+2022,Eket,city,0,157.934,19,modis_slope5_v1
+2022,Ibeno,city,0,128.087,19,modis_slope5_v1
+2022,Oron,city,1.899,84.826,19,modis_slope5_v1
+2022,Calabar,city,0.323,157.705,19,modis_slope5_v1
+2023,Akwa Ibom,state,7.48,1696.848,19,modis_slope5_v1
+2023,Bayelsa,state,36.312,844.315,19,modis_slope5_v1
+2023,Cross River,state,16.278,5087.63,19,modis_slope5_v1
+2023,Delta,state,108.703,2025.624,19,modis_slope5_v1
+2023,Lagos,state,61.365,793.072,19,modis_slope5_v1
+2023,Ogun,state,5.601,3800.584,19,modis_slope5_v1
+2023,Ondo,state,25.554,1292.409,19,modis_slope5_v1
+2023,Rivers,state,140.926,1233.202,19,modis_slope5_v1
+2023,Lagos Island,city,3.343,55.514,19,modis_slope5_v1
+2023,Lekki,city,4.339,74.179,19,modis_slope5_v1
+2023,Badagry,city,0.987,27.937,19,modis_slope5_v1
+2023,Epe,city,4.25,31.416,19,modis_slope5_v1
+2023,Igbokoda,city,0,99.079,19,modis_slope5_v1
+2023,Ayetoro,city,7.823,7.829,19,modis_slope5_v1
+2023,Warri,city,0,107.756,19,modis_slope5_v1
+2023,Burutu,city,2.747,15.004,19,modis_slope5_v1
+2023,Yenagoa,city,0,45.18,19,modis_slope5_v1
+2023,Brass,city,4.195,23.952,19,modis_slope5_v1
+2023,Port Harcourt,city,2.569,37.787,19,modis_slope5_v1
+2023,Bonny,city,15.92,44.171,19,modis_slope5_v1
+2023,Eket,city,0,120.846,19,modis_slope5_v1
+2023,Ibeno,city,0,84.346,19,modis_slope5_v1
+2023,Oron,city,1.98,85.54,19,modis_slope5_v1
+2023,Calabar,city,0.247,86.989,19,modis_slope5_v1
+2024,Akwa Ibom,state,5.163,2145.955,19,modis_slope5_v1
+2024,Bayelsa,state,47.423,1632.186,19,modis_slope5_v1
+2024,Cross River,state,11.809,1468.431,19,modis_slope5_v1
+2024,Delta,state,113.346,1989.037,19,modis_slope5_v1
+2024,Lagos,state,59.462,530.172,19,modis_slope5_v1
+2024,Ogun,state,11.259,771.375,19,modis_slope5_v1
+2024,Ondo,state,43.302,805.781,19,modis_slope5_v1
+2024,Rivers,state,95.216,1645.098,19,modis_slope5_v1
+2024,Lagos Island,city,2.035,53.104,19,modis_slope5_v1
+2024,Lekki,city,2.167,44.175,19,modis_slope5_v1
+2024,Badagry,city,0.494,27.724,19,modis_slope5_v1
+2024,Epe,city,6.343,27.852,19,modis_slope5_v1
+2024,Igbokoda,city,0,114.711,19,modis_slope5_v1
+2024,Ayetoro,city,14.959,9.824,19,modis_slope5_v1
+2024,Warri,city,0,89.155,19,modis_slope5_v1
+2024,Burutu,city,3.736,11.341,19,modis_slope5_v1
+2024,Yenagoa,city,0,47.751,19,modis_slope5_v1
+2024,Brass,city,3.467,48.296,19,modis_slope5_v1
+2024,Port Harcourt,city,3.9,99.013,19,modis_slope5_v1
+2024,Bonny,city,7.427,21.125,19,modis_slope5_v1
+2024,Eket,city,0,164.073,19,modis_slope5_v1
+2024,Ibeno,city,0.248,105.407,19,modis_slope5_v1
+2024,Oron,city,1.485,134.155,19,modis_slope5_v1
+2024,Calabar,city,0.247,108.249,19,modis_slope5_v1
+2025,Akwa Ibom,state,4.497,5054.597,19,modis_slope5_v1
+2025,Bayelsa,state,24.493,2757.78,19,modis_slope5_v1
+2025,Cross River,state,10.28,10801.57,19,modis_slope5_v1
+2025,Delta,state,87.109,9463.644,19,modis_slope5_v1
+2025,Lagos,state,60.945,1657.211,19,modis_slope5_v1
+2025,Ogun,state,5.525,6372.471,19,modis_slope5_v1
+2025,Ondo,state,51.485,5072.103,19,modis_slope5_v1
+2025,Rivers,state,96.811,3439.305,19,modis_slope5_v1
+2025,Lagos Island,city,6.546,136.764,19,modis_slope5_v1
+2025,Lekki,city,4.635,133.81,19,modis_slope5_v1
+2025,Badagry,city,2.166,72.479,19,modis_slope5_v1
+2025,Epe,city,5.479,122.602,19,modis_slope5_v1
+2025,Igbokoda,city,0,138.112,19,modis_slope5_v1
+2025,Ayetoro,city,16.782,32.333,19,modis_slope5_v1
+2025,Warri,city,1.978,231.586,19,modis_slope5_v1
+2025,Burutu,city,4.204,95.084,19,modis_slope5_v1
+2025,Yenagoa,city,0,47.313,19,modis_slope5_v1
+2025,Brass,city,2.229,129.096,19,modis_slope5_v1
+2025,Port Harcourt,city,2.358,222.433,19,modis_slope5_v1
+2025,Bonny,city,10.42,52.0,19,modis_slope5_v1
+2025,Eket,city,0,237.868,19,modis_slope5_v1
+2025,Ibeno,city,0,189.019,19,modis_slope5_v1
+2025,Oron,city,0.395,164.188,19,modis_slope5_v1
+2025,Calabar,city,0.247,163.548,19,modis_slope5_v1
+2026,Akwa Ibom,state,4.767,1384.82,18,modis_slope5_v1
+2026,Bayelsa,state,31.718,954.157,18,modis_slope5_v1
+2026,Cross River,state,10.444,9075.67,18,modis_slope5_v1
+2026,Delta,state,73.978,6250.234,18,modis_slope5_v1
+2026,Lagos,state,68.495,934.684,18,modis_slope5_v1
+2026,Ogun,state,6.307,2926.457,18,modis_slope5_v1
+2026,Ondo,state,31.396,4469.484,18,modis_slope5_v1
+2026,Rivers,state,47.135,1754.065,18,modis_slope5_v1
+2026,Lagos Island,city,2.781,121.287,18,modis_slope5_v1
+2026,Lekki,city,2.907,110.107,18,modis_slope5_v1
+2026,Badagry,city,0.987,92.107,18,modis_slope5_v1
+2026,Epe,city,6.767,44.473,18,modis_slope5_v1
+2026,Igbokoda,city,0,35.668,18,modis_slope5_v1
+2026,Ayetoro,city,8.847,106.307,18,modis_slope5_v1
+2026,Warri,city,0.989,190.86,18,modis_slope5_v1
+2026,Burutu,city,1.484,86.658,18,modis_slope5_v1
+2026,Yenagoa,city,0,18.433,18,modis_slope5_v1
+2026,Brass,city,2.476,98.113,18,modis_slope5_v1
+2026,Port Harcourt,city,0.425,216.621,18,modis_slope5_v1
+2026,Bonny,city,4.952,84.851,18,modis_slope5_v1
+2026,Eket,city,0,6.717,18,modis_slope5_v1
+2026,Ibeno,city,0.248,96.439,18,modis_slope5_v1
+2026,Oron,city,0.495,101.361,18,modis_slope5_v1
+2026,Calabar,city,0,45.02,18,modis_slope5_v1

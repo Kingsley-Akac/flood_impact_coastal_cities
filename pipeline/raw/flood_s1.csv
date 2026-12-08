@@ -1,0 +1,289 @@
+year,id,kind,flood_km2,nodata_km2,n_images,method
+2015,Akwa Ibom,state,36.522,0,88,sentinel1_sameyear_dry_v1
+2015,Bayelsa,state,115.023,0,88,sentinel1_sameyear_dry_v1
+2015,Cross River,state,155.1,0,88,sentinel1_sameyear_dry_v1
+2015,Delta,state,162.409,0,88,sentinel1_sameyear_dry_v1
+2015,Lagos,state,130.302,0,88,sentinel1_sameyear_dry_v1
+2015,Ogun,state,41.785,0,88,sentinel1_sameyear_dry_v1
+2015,Ondo,state,37.302,0,88,sentinel1_sameyear_dry_v1
+2015,Rivers,state,143.991,0,88,sentinel1_sameyear_dry_v1
+2015,Lagos Island,city,3.646,0,88,sentinel1_sameyear_dry_v1
+2015,Lekki,city,3.709,0,88,sentinel1_sameyear_dry_v1
+2015,Badagry,city,10.7,0,88,sentinel1_sameyear_dry_v1
+2015,Epe,city,12.956,0,88,sentinel1_sameyear_dry_v1
+2015,Igbokoda,city,0.49,0,88,sentinel1_sameyear_dry_v1
+2015,Ayetoro,city,3.844,0,88,sentinel1_sameyear_dry_v1
+2015,Warri,city,2.112,0,88,sentinel1_sameyear_dry_v1
+2015,Burutu,city,4.89,0,88,sentinel1_sameyear_dry_v1
+2015,Yenagoa,city,2.56,0,88,sentinel1_sameyear_dry_v1
+2015,Brass,city,5.804,0,88,sentinel1_sameyear_dry_v1
+2015,Port Harcourt,city,2.244,0,88,sentinel1_sameyear_dry_v1
+2015,Bonny,city,7.07,0,88,sentinel1_sameyear_dry_v1
+2015,Eket,city,5.891,0,88,sentinel1_sameyear_dry_v1
+2015,Ibeno,city,4.554,0,88,sentinel1_sameyear_dry_v1
+2015,Oron,city,2.358,0,88,sentinel1_sameyear_dry_v1
+2015,Calabar,city,6.534,0,88,sentinel1_sameyear_dry_v1
+2016,Akwa Ibom,state,10.566,0,113,sentinel1_sameyear_dry_v1
+2016,Bayelsa,state,61.912,0,113,sentinel1_sameyear_dry_v1
+2016,Cross River,state,83.314,0,113,sentinel1_sameyear_dry_v1
+2016,Delta,state,122.344,0,113,sentinel1_sameyear_dry_v1
+2016,Lagos,state,56.343,0,113,sentinel1_sameyear_dry_v1
+2016,Ogun,state,26.906,0,113,sentinel1_sameyear_dry_v1
+2016,Ondo,state,34.996,0,113,sentinel1_sameyear_dry_v1
+2016,Rivers,state,110.804,0,113,sentinel1_sameyear_dry_v1
+2016,Lagos Island,city,3.385,0,113,sentinel1_sameyear_dry_v1
+2016,Lekki,city,2.771,0,113,sentinel1_sameyear_dry_v1
+2016,Badagry,city,5.04,0,113,sentinel1_sameyear_dry_v1
+2016,Epe,city,1.673,0,113,sentinel1_sameyear_dry_v1
+2016,Igbokoda,city,0.683,0,113,sentinel1_sameyear_dry_v1
+2016,Ayetoro,city,4.09,0,113,sentinel1_sameyear_dry_v1
+2016,Warri,city,1.881,0,113,sentinel1_sameyear_dry_v1
+2016,Burutu,city,1.814,0,113,sentinel1_sameyear_dry_v1
+2016,Yenagoa,city,1.838,0,113,sentinel1_sameyear_dry_v1
+2016,Brass,city,2.11,0,113,sentinel1_sameyear_dry_v1
+2016,Port Harcourt,city,4.575,0,113,sentinel1_sameyear_dry_v1
+2016,Bonny,city,10.253,0,113,sentinel1_sameyear_dry_v1
+2016,Eket,city,0.719,0,113,sentinel1_sameyear_dry_v1
+2016,Ibeno,city,1.117,0,113,sentinel1_sameyear_dry_v1
+2016,Oron,city,0.655,0,113,sentinel1_sameyear_dry_v1
+2016,Calabar,city,2.067,0,113,sentinel1_sameyear_dry_v1
+2017,Akwa Ibom,state,15.671,0,139,sentinel1_sameyear_dry_v1
+2017,Bayelsa,state,69.515,0,139,sentinel1_sameyear_dry_v1
+2017,Cross River,state,90.563,0,139,sentinel1_sameyear_dry_v1
+2017,Delta,state,155.674,0,139,sentinel1_sameyear_dry_v1
+2017,Lagos,state,44.031,0,139,sentinel1_sameyear_dry_v1
+2017,Ogun,state,16.95,0,139,sentinel1_sameyear_dry_v1
+2017,Ondo,state,35.358,0,139,sentinel1_sameyear_dry_v1
+2017,Rivers,state,158.036,0,139,sentinel1_sameyear_dry_v1
+2017,Lagos Island,city,2.461,0,139,sentinel1_sameyear_dry_v1
+2017,Lekki,city,2.198,0,139,sentinel1_sameyear_dry_v1
+2017,Badagry,city,3.17,0,139,sentinel1_sameyear_dry_v1
+2017,Epe,city,1.388,0,139,sentinel1_sameyear_dry_v1
+2017,Igbokoda,city,0.66,0,139,sentinel1_sameyear_dry_v1
+2017,Ayetoro,city,3.942,0,139,sentinel1_sameyear_dry_v1
+2017,Warri,city,2.843,0,139,sentinel1_sameyear_dry_v1
+2017,Burutu,city,3.149,0,139,sentinel1_sameyear_dry_v1
+2017,Yenagoa,city,2.041,0,139,sentinel1_sameyear_dry_v1
+2017,Brass,city,2.06,0,139,sentinel1_sameyear_dry_v1
+2017,Port Harcourt,city,6.408,0,139,sentinel1_sameyear_dry_v1
+2017,Bonny,city,11.418,0,139,sentinel1_sameyear_dry_v1
+2017,Eket,city,1.147,0,139,sentinel1_sameyear_dry_v1
+2017,Ibeno,city,1.648,0,139,sentinel1_sameyear_dry_v1
+2017,Oron,city,1.068,0,139,sentinel1_sameyear_dry_v1
+2017,Calabar,city,3.412,0,139,sentinel1_sameyear_dry_v1
+2018,Akwa Ibom,state,17.686,0,190,sentinel1_sameyear_dry_v1
+2018,Bayelsa,state,105.569,0,190,sentinel1_sameyear_dry_v1
+2018,Cross River,state,95.703,0,190,sentinel1_sameyear_dry_v1
+2018,Delta,state,310.965,0,190,sentinel1_sameyear_dry_v1
+2018,Lagos,state,59.388,0,190,sentinel1_sameyear_dry_v1
+2018,Ogun,state,24.965,0,190,sentinel1_sameyear_dry_v1
+2018,Ondo,state,50.642,0,190,sentinel1_sameyear_dry_v1
+2018,Rivers,state,173.495,0,190,sentinel1_sameyear_dry_v1
+2018,Lagos Island,city,4.855,0,190,sentinel1_sameyear_dry_v1
+2018,Lekki,city,3.327,0,190,sentinel1_sameyear_dry_v1
+2018,Badagry,city,4.048,0,190,sentinel1_sameyear_dry_v1
+2018,Epe,city,2.515,0,190,sentinel1_sameyear_dry_v1
+2018,Igbokoda,city,0.97,0,190,sentinel1_sameyear_dry_v1
+2018,Ayetoro,city,4.653,0,190,sentinel1_sameyear_dry_v1
+2018,Warri,city,3.619,0,190,sentinel1_sameyear_dry_v1
+2018,Burutu,city,2.916,0,190,sentinel1_sameyear_dry_v1
+2018,Yenagoa,city,5.096,0,190,sentinel1_sameyear_dry_v1
+2018,Brass,city,2.867,0,190,sentinel1_sameyear_dry_v1
+2018,Port Harcourt,city,6.823,0,190,sentinel1_sameyear_dry_v1
+2018,Bonny,city,10.179,0,190,sentinel1_sameyear_dry_v1
+2018,Eket,city,1.294,0,190,sentinel1_sameyear_dry_v1
+2018,Ibeno,city,1.806,0,190,sentinel1_sameyear_dry_v1
+2018,Oron,city,1.17,0,190,sentinel1_sameyear_dry_v1
+2018,Calabar,city,3.448,0,190,sentinel1_sameyear_dry_v1
+2019,Akwa Ibom,state,19.02,0,189,sentinel1_sameyear_dry_v1
+2019,Bayelsa,state,107.736,0,189,sentinel1_sameyear_dry_v1
+2019,Cross River,state,81.493,0,189,sentinel1_sameyear_dry_v1
+2019,Delta,state,279.916,0,189,sentinel1_sameyear_dry_v1
+2019,Lagos,state,45.703,0,189,sentinel1_sameyear_dry_v1
+2019,Ogun,state,25.816,0,189,sentinel1_sameyear_dry_v1
+2019,Ondo,state,54.509,0,189,sentinel1_sameyear_dry_v1
+2019,Rivers,state,187.002,0,189,sentinel1_sameyear_dry_v1
+2019,Lagos Island,city,3.215,0,189,sentinel1_sameyear_dry_v1
+2019,Lekki,city,2.55,0,189,sentinel1_sameyear_dry_v1
+2019,Badagry,city,2.819,0,189,sentinel1_sameyear_dry_v1
+2019,Epe,city,2.086,0,189,sentinel1_sameyear_dry_v1
+2019,Igbokoda,city,2.336,0,189,sentinel1_sameyear_dry_v1
+2019,Ayetoro,city,5.209,0,189,sentinel1_sameyear_dry_v1
+2019,Warri,city,3.99,0,189,sentinel1_sameyear_dry_v1
+2019,Burutu,city,3.185,0,189,sentinel1_sameyear_dry_v1
+2019,Yenagoa,city,5.027,0,189,sentinel1_sameyear_dry_v1
+2019,Brass,city,2.991,0,189,sentinel1_sameyear_dry_v1
+2019,Port Harcourt,city,7.466,0,189,sentinel1_sameyear_dry_v1
+2019,Bonny,city,10.305,0,189,sentinel1_sameyear_dry_v1
+2019,Eket,city,1.505,0,189,sentinel1_sameyear_dry_v1
+2019,Ibeno,city,1.904,0,189,sentinel1_sameyear_dry_v1
+2019,Oron,city,1.18,0,189,sentinel1_sameyear_dry_v1
+2019,Calabar,city,3.622,0,189,sentinel1_sameyear_dry_v1
+2020,Akwa Ibom,state,18.689,0,379,sentinel1_sameyear_dry_v1
+2020,Bayelsa,state,109.135,0,379,sentinel1_sameyear_dry_v1
+2020,Cross River,state,130.772,0,379,sentinel1_sameyear_dry_v1
+2020,Delta,state,324.098,0,379,sentinel1_sameyear_dry_v1
+2020,Lagos,state,48.248,0,379,sentinel1_sameyear_dry_v1
+2020,Ogun,state,17.908,0,379,sentinel1_sameyear_dry_v1
+2020,Ondo,state,48.49,0,379,sentinel1_sameyear_dry_v1
+2020,Rivers,state,193.878,0,379,sentinel1_sameyear_dry_v1
+2020,Lagos Island,city,3.258,0,379,sentinel1_sameyear_dry_v1
+2020,Lekki,city,2.998,0,379,sentinel1_sameyear_dry_v1
+2020,Badagry,city,3.96,0,379,sentinel1_sameyear_dry_v1
+2020,Epe,city,2.086,0,379,sentinel1_sameyear_dry_v1
+2020,Igbokoda,city,1.16,0,379,sentinel1_sameyear_dry_v1
+2020,Ayetoro,city,4.76,0,379,sentinel1_sameyear_dry_v1
+2020,Warri,city,3.824,0,379,sentinel1_sameyear_dry_v1
+2020,Burutu,city,3.274,0,379,sentinel1_sameyear_dry_v1
+2020,Yenagoa,city,5.292,0,379,sentinel1_sameyear_dry_v1
+2020,Brass,city,2.874,0,379,sentinel1_sameyear_dry_v1
+2020,Port Harcourt,city,7.554,0,379,sentinel1_sameyear_dry_v1
+2020,Bonny,city,10.319,0,379,sentinel1_sameyear_dry_v1
+2020,Eket,city,1.61,0,379,sentinel1_sameyear_dry_v1
+2020,Ibeno,city,1.922,0,379,sentinel1_sameyear_dry_v1
+2020,Oron,city,1.265,0,379,sentinel1_sameyear_dry_v1
+2020,Calabar,city,3.874,0,379,sentinel1_sameyear_dry_v1
+2021,Akwa Ibom,state,16.785,0,189,sentinel1_sameyear_dry_v1
+2021,Bayelsa,state,91.893,0,189,sentinel1_sameyear_dry_v1
+2021,Cross River,state,69.376,0,189,sentinel1_sameyear_dry_v1
+2021,Delta,state,171.797,0,189,sentinel1_sameyear_dry_v1
+2021,Lagos,state,55.162,0,189,sentinel1_sameyear_dry_v1
+2021,Ogun,state,19.993,0,189,sentinel1_sameyear_dry_v1
+2021,Ondo,state,59.431,0,189,sentinel1_sameyear_dry_v1
+2021,Rivers,state,171.128,0,189,sentinel1_sameyear_dry_v1
+2021,Lagos Island,city,3.152,0,189,sentinel1_sameyear_dry_v1
+2021,Lekki,city,2.719,0,189,sentinel1_sameyear_dry_v1
+2021,Badagry,city,3.403,0,189,sentinel1_sameyear_dry_v1
+2021,Epe,city,1.949,0,189,sentinel1_sameyear_dry_v1
+2021,Igbokoda,city,1.024,0,189,sentinel1_sameyear_dry_v1
+2021,Ayetoro,city,7.303,0,189,sentinel1_sameyear_dry_v1
+2021,Warri,city,3.893,0,189,sentinel1_sameyear_dry_v1
+2021,Burutu,city,3.294,0,189,sentinel1_sameyear_dry_v1
+2021,Yenagoa,city,2.695,0,189,sentinel1_sameyear_dry_v1
+2021,Brass,city,3.119,0,189,sentinel1_sameyear_dry_v1
+2021,Port Harcourt,city,6.827,0,189,sentinel1_sameyear_dry_v1
+2021,Bonny,city,9.056,0,189,sentinel1_sameyear_dry_v1
+2021,Eket,city,1.618,0,189,sentinel1_sameyear_dry_v1
+2021,Ibeno,city,2.002,0,189,sentinel1_sameyear_dry_v1
+2021,Oron,city,1.084,0,189,sentinel1_sameyear_dry_v1
+2021,Calabar,city,3.448,0,189,sentinel1_sameyear_dry_v1
+2022,Akwa Ibom,state,19.899,0,186,sentinel1_sameyear_dry_v1
+2022,Bayelsa,state,129.514,0,186,sentinel1_sameyear_dry_v1
+2022,Cross River,state,106.789,0,186,sentinel1_sameyear_dry_v1
+2022,Delta,state,459.883,0,186,sentinel1_sameyear_dry_v1
+2022,Lagos,state,51.824,0,186,sentinel1_sameyear_dry_v1
+2022,Ogun,state,19.699,0,186,sentinel1_sameyear_dry_v1
+2022,Ondo,state,59.079,0,186,sentinel1_sameyear_dry_v1
+2022,Rivers,state,220.209,0,186,sentinel1_sameyear_dry_v1
+2022,Lagos Island,city,2.696,0,186,sentinel1_sameyear_dry_v1
+2022,Lekki,city,2.43,0,186,sentinel1_sameyear_dry_v1
+2022,Badagry,city,4.101,0,186,sentinel1_sameyear_dry_v1
+2022,Epe,city,2.148,0,186,sentinel1_sameyear_dry_v1
+2022,Igbokoda,city,0.813,0,186,sentinel1_sameyear_dry_v1
+2022,Ayetoro,city,8.05,0,186,sentinel1_sameyear_dry_v1
+2022,Warri,city,3.924,0,186,sentinel1_sameyear_dry_v1
+2022,Burutu,city,3.256,0,186,sentinel1_sameyear_dry_v1
+2022,Yenagoa,city,8.446,0,186,sentinel1_sameyear_dry_v1
+2022,Brass,city,3.052,0,186,sentinel1_sameyear_dry_v1
+2022,Port Harcourt,city,7.27,0,186,sentinel1_sameyear_dry_v1
+2022,Bonny,city,8.236,0,186,sentinel1_sameyear_dry_v1
+2022,Eket,city,1.52,0,186,sentinel1_sameyear_dry_v1
+2022,Ibeno,city,1.832,0,186,sentinel1_sameyear_dry_v1
+2022,Oron,city,1.169,0,186,sentinel1_sameyear_dry_v1
+2022,Calabar,city,3.43,0,186,sentinel1_sameyear_dry_v1
+2023,Akwa Ibom,state,23.681,0,187,sentinel1_sameyear_dry_v1
+2023,Bayelsa,state,94.505,0,187,sentinel1_sameyear_dry_v1
+2023,Cross River,state,88.708,0,187,sentinel1_sameyear_dry_v1
+2023,Delta,state,211.408,0,187,sentinel1_sameyear_dry_v1
+2023,Lagos,state,53.084,0,187,sentinel1_sameyear_dry_v1
+2023,Ogun,state,26.868,0,187,sentinel1_sameyear_dry_v1
+2023,Ondo,state,69.271,0,187,sentinel1_sameyear_dry_v1
+2023,Rivers,state,195.973,0,187,sentinel1_sameyear_dry_v1
+2023,Lagos Island,city,2.531,0,187,sentinel1_sameyear_dry_v1
+2023,Lekki,city,2.223,0,187,sentinel1_sameyear_dry_v1
+2023,Badagry,city,3.923,0,187,sentinel1_sameyear_dry_v1
+2023,Epe,city,2.203,0,187,sentinel1_sameyear_dry_v1
+2023,Igbokoda,city,1.569,0,187,sentinel1_sameyear_dry_v1
+2023,Ayetoro,city,11.409,0,187,sentinel1_sameyear_dry_v1
+2023,Warri,city,3.831,0,187,sentinel1_sameyear_dry_v1
+2023,Burutu,city,3.303,0,187,sentinel1_sameyear_dry_v1
+2023,Yenagoa,city,3.147,0,187,sentinel1_sameyear_dry_v1
+2023,Brass,city,2.791,0,187,sentinel1_sameyear_dry_v1
+2023,Port Harcourt,city,7.493,0,187,sentinel1_sameyear_dry_v1
+2023,Bonny,city,9.088,0,187,sentinel1_sameyear_dry_v1
+2023,Eket,city,1.534,0,187,sentinel1_sameyear_dry_v1
+2023,Ibeno,city,2.012,0,187,sentinel1_sameyear_dry_v1
+2023,Oron,city,1.197,0,187,sentinel1_sameyear_dry_v1
+2023,Calabar,city,3.361,0,187,sentinel1_sameyear_dry_v1
+2024,Akwa Ibom,state,22.405,0,185,sentinel1_sameyear_dry_v1
+2024,Bayelsa,state,96.62,0,185,sentinel1_sameyear_dry_v1
+2024,Cross River,state,98.007,0,185,sentinel1_sameyear_dry_v1
+2024,Delta,state,266.526,0,185,sentinel1_sameyear_dry_v1
+2024,Lagos,state,53.59,0,185,sentinel1_sameyear_dry_v1
+2024,Ogun,state,27.801,0,185,sentinel1_sameyear_dry_v1
+2024,Ondo,state,73.162,0,185,sentinel1_sameyear_dry_v1
+2024,Rivers,state,190.001,0,185,sentinel1_sameyear_dry_v1
+2024,Lagos Island,city,3.085,0,185,sentinel1_sameyear_dry_v1
+2024,Lekki,city,2.582,0,185,sentinel1_sameyear_dry_v1
+2024,Badagry,city,2.903,0,185,sentinel1_sameyear_dry_v1
+2024,Epe,city,4.262,0,185,sentinel1_sameyear_dry_v1
+2024,Igbokoda,city,0.953,0,185,sentinel1_sameyear_dry_v1
+2024,Ayetoro,city,17.583,0,185,sentinel1_sameyear_dry_v1
+2024,Warri,city,3.709,0,185,sentinel1_sameyear_dry_v1
+2024,Burutu,city,2.911,0,185,sentinel1_sameyear_dry_v1
+2024,Yenagoa,city,3.57,0,185,sentinel1_sameyear_dry_v1
+2024,Brass,city,2.76,0,185,sentinel1_sameyear_dry_v1
+2024,Port Harcourt,city,6.186,0,185,sentinel1_sameyear_dry_v1
+2024,Bonny,city,7.723,0,185,sentinel1_sameyear_dry_v1
+2024,Eket,city,1.343,0,185,sentinel1_sameyear_dry_v1
+2024,Ibeno,city,2.039,0,185,sentinel1_sameyear_dry_v1
+2024,Oron,city,1.004,0,185,sentinel1_sameyear_dry_v1
+2024,Calabar,city,2.986,0,185,sentinel1_sameyear_dry_v1
+2025,Akwa Ibom,state,23.927,0,183,sentinel1_sameyear_dry_v1
+2025,Bayelsa,state,94.923,0,183,sentinel1_sameyear_dry_v1
+2025,Cross River,state,127.794,0,183,sentinel1_sameyear_dry_v1
+2025,Delta,state,219.605,0,183,sentinel1_sameyear_dry_v1
+2025,Lagos,state,61.199,0,183,sentinel1_sameyear_dry_v1
+2025,Ogun,state,25.604,0,183,sentinel1_sameyear_dry_v1
+2025,Ondo,state,87.081,0,183,sentinel1_sameyear_dry_v1
+2025,Rivers,state,189.398,0,183,sentinel1_sameyear_dry_v1
+2025,Lagos Island,city,2.831,0,183,sentinel1_sameyear_dry_v1
+2025,Lekki,city,2.281,0,183,sentinel1_sameyear_dry_v1
+2025,Badagry,city,4.574,0,183,sentinel1_sameyear_dry_v1
+2025,Epe,city,3.764,0,183,sentinel1_sameyear_dry_v1
+2025,Igbokoda,city,1.133,0,183,sentinel1_sameyear_dry_v1
+2025,Ayetoro,city,26.591,0,183,sentinel1_sameyear_dry_v1
+2025,Warri,city,4.193,0,183,sentinel1_sameyear_dry_v1
+2025,Burutu,city,3.082,0,183,sentinel1_sameyear_dry_v1
+2025,Yenagoa,city,3.365,0,183,sentinel1_sameyear_dry_v1
+2025,Brass,city,2.855,0,183,sentinel1_sameyear_dry_v1
+2025,Port Harcourt,city,6.867,0,183,sentinel1_sameyear_dry_v1
+2025,Bonny,city,6.516,0,183,sentinel1_sameyear_dry_v1
+2025,Eket,city,1.347,0,183,sentinel1_sameyear_dry_v1
+2025,Ibeno,city,1.807,0,183,sentinel1_sameyear_dry_v1
+2025,Oron,city,1.174,0,183,sentinel1_sameyear_dry_v1
+2025,Calabar,city,3.131,0,183,sentinel1_sameyear_dry_v1
+2026,Akwa Ibom,state,32.556,0,336,sentinel1_sameyear_dry_v1
+2026,Bayelsa,state,88.609,0,336,sentinel1_sameyear_dry_v1
+2026,Cross River,state,137.073,0,336,sentinel1_sameyear_dry_v1
+2026,Delta,state,187.961,0,336,sentinel1_sameyear_dry_v1
+2026,Lagos,state,58.277,0,336,sentinel1_sameyear_dry_v1
+2026,Ogun,state,26.74,0,336,sentinel1_sameyear_dry_v1
+2026,Ondo,state,89.973,0,336,sentinel1_sameyear_dry_v1
+2026,Rivers,state,209.278,0,336,sentinel1_sameyear_dry_v1
+2026,Lagos Island,city,3.612,0,336,sentinel1_sameyear_dry_v1
+2026,Lekki,city,2.403,0,336,sentinel1_sameyear_dry_v1
+2026,Badagry,city,3.622,0,336,sentinel1_sameyear_dry_v1
+2026,Epe,city,2.542,0,336,sentinel1_sameyear_dry_v1
+2026,Igbokoda,city,4.981,0,336,sentinel1_sameyear_dry_v1
+2026,Ayetoro,city,24.328,0,336,sentinel1_sameyear_dry_v1
+2026,Warri,city,4.494,0,336,sentinel1_sameyear_dry_v1
+2026,Burutu,city,2.506,0,336,sentinel1_sameyear_dry_v1
+2026,Yenagoa,city,2.656,0,336,sentinel1_sameyear_dry_v1
+2026,Brass,city,2.821,0,336,sentinel1_sameyear_dry_v1
+2026,Port Harcourt,city,8.215,0,336,sentinel1_sameyear_dry_v1
+2026,Bonny,city,8.079,0,336,sentinel1_sameyear_dry_v1
+2026,Eket,city,1.547,0,336,sentinel1_sameyear_dry_v1
+2026,Ibeno,city,2.586,0,336,sentinel1_sameyear_dry_v1
+2026,Oron,city,1.011,0,336,sentinel1_sameyear_dry_v1
+2026,Calabar,city,2.952,0,336,sentinel1_sameyear_dry_v1
