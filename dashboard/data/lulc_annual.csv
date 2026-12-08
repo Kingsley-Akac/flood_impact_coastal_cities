@@ -1,0 +1,2377 @@
+year,id,kind,class_id,class_name,area_km2,n_images,method
+2016,Ayetoro,city,0,water,156.497,221,dynamic_world_mode_v1
+2016,Ayetoro,city,1,trees,79.639,221,dynamic_world_mode_v1
+2016,Ayetoro,city,2,grass,4.456,221,dynamic_world_mode_v1
+2016,Ayetoro,city,3,flooded_vegetation,4.622,221,dynamic_world_mode_v1
+2016,Ayetoro,city,4,crops,0.331,221,dynamic_world_mode_v1
+2016,Ayetoro,city,5,shrub_and_scrub,5.598,221,dynamic_world_mode_v1
+2016,Ayetoro,city,6,built,4.188,221,dynamic_world_mode_v1
+2016,Ayetoro,city,7,bare,0.234,221,dynamic_world_mode_v1
+2016,Ayetoro,city,8,snow_and_ice,0.379,221,dynamic_world_mode_v1
+2016,Badagry,city,0,water,62.109,221,dynamic_world_mode_v1
+2016,Badagry,city,1,trees,18.778,221,dynamic_world_mode_v1
+2016,Badagry,city,2,grass,0.927,221,dynamic_world_mode_v1
+2016,Badagry,city,3,flooded_vegetation,3.306,221,dynamic_world_mode_v1
+2016,Badagry,city,4,crops,0.325,221,dynamic_world_mode_v1
+2016,Badagry,city,5,shrub_and_scrub,3.495,221,dynamic_world_mode_v1
+2016,Badagry,city,6,built,7.04,221,dynamic_world_mode_v1
+2016,Badagry,city,7,bare,1.685,221,dynamic_world_mode_v1
+2016,Badagry,city,8,snow_and_ice,0.163,221,dynamic_world_mode_v1
+2016,Bonny,city,0,water,109.408,221,dynamic_world_mode_v1
+2016,Bonny,city,1,trees,86.062,221,dynamic_world_mode_v1
+2016,Bonny,city,2,grass,0.533,221,dynamic_world_mode_v1
+2016,Bonny,city,3,flooded_vegetation,3.777,221,dynamic_world_mode_v1
+2016,Bonny,city,4,crops,0.063,221,dynamic_world_mode_v1
+2016,Bonny,city,5,shrub_and_scrub,0.794,221,dynamic_world_mode_v1
+2016,Bonny,city,6,built,4.976,221,dynamic_world_mode_v1
+2016,Bonny,city,7,bare,2.894,221,dynamic_world_mode_v1
+2016,Bonny,city,8,snow_and_ice,1.29,221,dynamic_world_mode_v1
+2016,Brass,city,0,water,151.555,221,dynamic_world_mode_v1
+2016,Brass,city,1,trees,119.041,221,dynamic_world_mode_v1
+2016,Brass,city,2,grass,0.136,221,dynamic_world_mode_v1
+2016,Brass,city,3,flooded_vegetation,1.467,221,dynamic_world_mode_v1
+2016,Brass,city,4,crops,0.176,221,dynamic_world_mode_v1
+2016,Brass,city,5,shrub_and_scrub,0.274,221,dynamic_world_mode_v1
+2016,Brass,city,6,built,4.956,221,dynamic_world_mode_v1
+2016,Brass,city,7,bare,1.388,221,dynamic_world_mode_v1
+2016,Brass,city,8,snow_and_ice,0.412,221,dynamic_world_mode_v1
+2016,Burutu,city,0,water,80.053,221,dynamic_world_mode_v1
+2016,Burutu,city,1,trees,79.499,221,dynamic_world_mode_v1
+2016,Burutu,city,2,grass,0.026,221,dynamic_world_mode_v1
+2016,Burutu,city,3,flooded_vegetation,13.495,221,dynamic_world_mode_v1
+2016,Burutu,city,4,crops,0.019,221,dynamic_world_mode_v1
+2016,Burutu,city,5,shrub_and_scrub,0.053,221,dynamic_world_mode_v1
+2016,Burutu,city,6,built,0.858,221,dynamic_world_mode_v1
+2016,Burutu,city,7,bare,0.33,221,dynamic_world_mode_v1
+2016,Burutu,city,8,snow_and_ice,0.499,221,dynamic_world_mode_v1
+2016,Calabar,city,0,water,0.479,221,dynamic_world_mode_v1
+2016,Calabar,city,1,trees,0.572,221,dynamic_world_mode_v1
+2016,Calabar,city,2,grass,0.0,221,dynamic_world_mode_v1
+2016,Calabar,city,3,flooded_vegetation,0.008,221,dynamic_world_mode_v1
+2016,Calabar,city,4,crops,0.0,221,dynamic_world_mode_v1
+2016,Calabar,city,5,shrub_and_scrub,0.001,221,dynamic_world_mode_v1
+2016,Calabar,city,6,built,0.003,221,dynamic_world_mode_v1
+2016,Calabar,city,7,bare,0.006,221,dynamic_world_mode_v1
+2016,Calabar,city,8,snow_and_ice,0.032,221,dynamic_world_mode_v1
+2016,Eket,city,0,water,0.0,221,dynamic_world_mode_v1
+2016,Eket,city,1,trees,0.0,221,dynamic_world_mode_v1
+2016,Eket,city,2,grass,0.0,221,dynamic_world_mode_v1
+2016,Eket,city,3,flooded_vegetation,0.0,221,dynamic_world_mode_v1
+2016,Eket,city,4,crops,0.0,221,dynamic_world_mode_v1
+2016,Eket,city,5,shrub_and_scrub,0.0,221,dynamic_world_mode_v1
+2016,Eket,city,6,built,0.0,221,dynamic_world_mode_v1
+2016,Eket,city,7,bare,0.0,221,dynamic_world_mode_v1
+2016,Eket,city,8,snow_and_ice,0.0,221,dynamic_world_mode_v1
+2016,Epe,city,0,water,0.102,221,dynamic_world_mode_v1
+2016,Epe,city,1,trees,0.273,221,dynamic_world_mode_v1
+2016,Epe,city,2,grass,0.036,221,dynamic_world_mode_v1
+2016,Epe,city,3,flooded_vegetation,0.001,221,dynamic_world_mode_v1
+2016,Epe,city,4,crops,0.001,221,dynamic_world_mode_v1
+2016,Epe,city,5,shrub_and_scrub,0.0,221,dynamic_world_mode_v1
+2016,Epe,city,6,built,0.013,221,dynamic_world_mode_v1
+2016,Epe,city,7,bare,0.001,221,dynamic_world_mode_v1
+2016,Epe,city,8,snow_and_ice,0.008,221,dynamic_world_mode_v1
+2016,Ibeno,city,0,water,85.185,221,dynamic_world_mode_v1
+2016,Ibeno,city,1,trees,7.929,221,dynamic_world_mode_v1
+2016,Ibeno,city,2,grass,0.337,221,dynamic_world_mode_v1
+2016,Ibeno,city,3,flooded_vegetation,0.182,221,dynamic_world_mode_v1
+2016,Ibeno,city,4,crops,0.462,221,dynamic_world_mode_v1
+2016,Ibeno,city,5,shrub_and_scrub,0.136,221,dynamic_world_mode_v1
+2016,Ibeno,city,6,built,2.38,221,dynamic_world_mode_v1
+2016,Ibeno,city,7,bare,4.813,221,dynamic_world_mode_v1
+2016,Ibeno,city,8,snow_and_ice,0.079,221,dynamic_world_mode_v1
+2016,Igbokoda,city,0,water,0.04,221,dynamic_world_mode_v1
+2016,Igbokoda,city,1,trees,2.297,221,dynamic_world_mode_v1
+2016,Igbokoda,city,2,grass,0.043,221,dynamic_world_mode_v1
+2016,Igbokoda,city,3,flooded_vegetation,0.006,221,dynamic_world_mode_v1
+2016,Igbokoda,city,4,crops,0.0,221,dynamic_world_mode_v1
+2016,Igbokoda,city,5,shrub_and_scrub,0.004,221,dynamic_world_mode_v1
+2016,Igbokoda,city,6,built,0.0,221,dynamic_world_mode_v1
+2016,Igbokoda,city,7,bare,0.003,221,dynamic_world_mode_v1
+2016,Igbokoda,city,8,snow_and_ice,0.032,221,dynamic_world_mode_v1
+2016,Lagos Island,city,0,water,4.901,221,dynamic_world_mode_v1
+2016,Lagos Island,city,1,trees,1.296,221,dynamic_world_mode_v1
+2016,Lagos Island,city,2,grass,0.181,221,dynamic_world_mode_v1
+2016,Lagos Island,city,3,flooded_vegetation,0.52,221,dynamic_world_mode_v1
+2016,Lagos Island,city,4,crops,0.028,221,dynamic_world_mode_v1
+2016,Lagos Island,city,5,shrub_and_scrub,0.136,221,dynamic_world_mode_v1
+2016,Lagos Island,city,6,built,6.34,221,dynamic_world_mode_v1
+2016,Lagos Island,city,7,bare,0.763,221,dynamic_world_mode_v1
+2016,Lagos Island,city,8,snow_and_ice,0.036,221,dynamic_world_mode_v1
+2016,Lekki,city,0,water,66.591,221,dynamic_world_mode_v1
+2016,Lekki,city,1,trees,28.252,221,dynamic_world_mode_v1
+2016,Lekki,city,2,grass,0.906,221,dynamic_world_mode_v1
+2016,Lekki,city,3,flooded_vegetation,2.003,221,dynamic_world_mode_v1
+2016,Lekki,city,4,crops,0.793,221,dynamic_world_mode_v1
+2016,Lekki,city,5,shrub_and_scrub,1.254,221,dynamic_world_mode_v1
+2016,Lekki,city,6,built,41.644,221,dynamic_world_mode_v1
+2016,Lekki,city,7,bare,5.475,221,dynamic_world_mode_v1
+2016,Lekki,city,8,snow_and_ice,0.234,221,dynamic_world_mode_v1
+2016,Oron,city,0,water,42.97,221,dynamic_world_mode_v1
+2016,Oron,city,1,trees,16.621,221,dynamic_world_mode_v1
+2016,Oron,city,2,grass,0.113,221,dynamic_world_mode_v1
+2016,Oron,city,3,flooded_vegetation,0.18,221,dynamic_world_mode_v1
+2016,Oron,city,4,crops,0.06,221,dynamic_world_mode_v1
+2016,Oron,city,5,shrub_and_scrub,0.015,221,dynamic_world_mode_v1
+2016,Oron,city,6,built,1.052,221,dynamic_world_mode_v1
+2016,Oron,city,7,bare,0.248,221,dynamic_world_mode_v1
+2016,Oron,city,8,snow_and_ice,0.093,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,0,water,7.051,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,1,trees,8.028,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,2,grass,0.216,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,3,flooded_vegetation,0.594,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,4,crops,0.662,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,5,shrub_and_scrub,0.326,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,6,built,14.925,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,7,bare,2.035,221,dynamic_world_mode_v1
+2016,Port Harcourt,city,8,snow_and_ice,0.1,221,dynamic_world_mode_v1
+2016,Warri,city,0,water,2.884,221,dynamic_world_mode_v1
+2016,Warri,city,1,trees,10.611,221,dynamic_world_mode_v1
+2016,Warri,city,2,grass,0.281,221,dynamic_world_mode_v1
+2016,Warri,city,3,flooded_vegetation,1.081,221,dynamic_world_mode_v1
+2016,Warri,city,4,crops,0.036,221,dynamic_world_mode_v1
+2016,Warri,city,5,shrub_and_scrub,0.088,221,dynamic_world_mode_v1
+2016,Warri,city,6,built,3.92,221,dynamic_world_mode_v1
+2016,Warri,city,7,bare,0.16,221,dynamic_world_mode_v1
+2016,Warri,city,8,snow_and_ice,0.102,221,dynamic_world_mode_v1
+2016,Yenagoa,city,0,water,0.327,221,dynamic_world_mode_v1
+2016,Yenagoa,city,1,trees,4.041,221,dynamic_world_mode_v1
+2016,Yenagoa,city,2,grass,0.105,221,dynamic_world_mode_v1
+2016,Yenagoa,city,3,flooded_vegetation,0.213,221,dynamic_world_mode_v1
+2016,Yenagoa,city,4,crops,0.104,221,dynamic_world_mode_v1
+2016,Yenagoa,city,5,shrub_and_scrub,0.015,221,dynamic_world_mode_v1
+2016,Yenagoa,city,6,built,0.241,221,dynamic_world_mode_v1
+2016,Yenagoa,city,7,bare,0.151,221,dynamic_world_mode_v1
+2016,Yenagoa,city,8,snow_and_ice,0.098,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,0,water,74.362,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,1,trees,331.283,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,2,grass,10.04,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,3,flooded_vegetation,4.137,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,4,crops,3.99,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,5,shrub_and_scrub,12.198,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,6,built,27.597,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,7,bare,12.217,221,dynamic_world_mode_v1
+2016,Akwa Ibom,state,8,snow_and_ice,6.291,221,dynamic_world_mode_v1
+2016,Bayelsa,state,0,water,282.662,221,dynamic_world_mode_v1
+2016,Bayelsa,state,1,trees,1221.69,221,dynamic_world_mode_v1
+2016,Bayelsa,state,2,grass,1.576,221,dynamic_world_mode_v1
+2016,Bayelsa,state,3,flooded_vegetation,33.899,221,dynamic_world_mode_v1
+2016,Bayelsa,state,4,crops,1.795,221,dynamic_world_mode_v1
+2016,Bayelsa,state,5,shrub_and_scrub,1.786,221,dynamic_world_mode_v1
+2016,Bayelsa,state,6,built,16.375,221,dynamic_world_mode_v1
+2016,Bayelsa,state,7,bare,13.88,221,dynamic_world_mode_v1
+2016,Bayelsa,state,8,snow_and_ice,10.351,221,dynamic_world_mode_v1
+2016,Cross River,state,0,water,50.124,221,dynamic_world_mode_v1
+2016,Cross River,state,1,trees,1243.927,221,dynamic_world_mode_v1
+2016,Cross River,state,2,grass,46.605,221,dynamic_world_mode_v1
+2016,Cross River,state,3,flooded_vegetation,17.104,221,dynamic_world_mode_v1
+2016,Cross River,state,4,crops,6.806,221,dynamic_world_mode_v1
+2016,Cross River,state,5,shrub_and_scrub,18.898,221,dynamic_world_mode_v1
+2016,Cross River,state,6,built,13.434,221,dynamic_world_mode_v1
+2016,Cross River,state,7,bare,5.763,221,dynamic_world_mode_v1
+2016,Cross River,state,8,snow_and_ice,11.805,221,dynamic_world_mode_v1
+2016,Delta,state,0,water,316.088,221,dynamic_world_mode_v1
+2016,Delta,state,1,trees,1991.85,221,dynamic_world_mode_v1
+2016,Delta,state,2,grass,26.332,221,dynamic_world_mode_v1
+2016,Delta,state,3,flooded_vegetation,159.825,221,dynamic_world_mode_v1
+2016,Delta,state,4,crops,67.25,221,dynamic_world_mode_v1
+2016,Delta,state,5,shrub_and_scrub,96.969,221,dynamic_world_mode_v1
+2016,Delta,state,6,built,176.841,221,dynamic_world_mode_v1
+2016,Delta,state,7,bare,26.054,221,dynamic_world_mode_v1
+2016,Delta,state,8,snow_and_ice,30.276,221,dynamic_world_mode_v1
+2016,Lagos,state,0,water,172.575,221,dynamic_world_mode_v1
+2016,Lagos,state,1,trees,326.807,221,dynamic_world_mode_v1
+2016,Lagos,state,2,grass,8.057,221,dynamic_world_mode_v1
+2016,Lagos,state,3,flooded_vegetation,27.222,221,dynamic_world_mode_v1
+2016,Lagos,state,4,crops,5.495,221,dynamic_world_mode_v1
+2016,Lagos,state,5,shrub_and_scrub,34.217,221,dynamic_world_mode_v1
+2016,Lagos,state,6,built,155.292,221,dynamic_world_mode_v1
+2016,Lagos,state,7,bare,17.968,221,dynamic_world_mode_v1
+2016,Lagos,state,8,snow_and_ice,2.918,221,dynamic_world_mode_v1
+2016,Ogun,state,0,water,6.074,221,dynamic_world_mode_v1
+2016,Ogun,state,1,trees,2309.459,221,dynamic_world_mode_v1
+2016,Ogun,state,2,grass,514.655,221,dynamic_world_mode_v1
+2016,Ogun,state,3,flooded_vegetation,5.431,221,dynamic_world_mode_v1
+2016,Ogun,state,4,crops,68.67,221,dynamic_world_mode_v1
+2016,Ogun,state,5,shrub_and_scrub,25.891,221,dynamic_world_mode_v1
+2016,Ogun,state,6,built,59.502,221,dynamic_world_mode_v1
+2016,Ogun,state,7,bare,0.474,221,dynamic_world_mode_v1
+2016,Ogun,state,8,snow_and_ice,3.543,221,dynamic_world_mode_v1
+2016,Ondo,state,0,water,63.245,221,dynamic_world_mode_v1
+2016,Ondo,state,1,trees,6010.866,221,dynamic_world_mode_v1
+2016,Ondo,state,2,grass,76.692,221,dynamic_world_mode_v1
+2016,Ondo,state,3,flooded_vegetation,31.734,221,dynamic_world_mode_v1
+2016,Ondo,state,4,crops,51.026,221,dynamic_world_mode_v1
+2016,Ondo,state,5,shrub_and_scrub,156.47,221,dynamic_world_mode_v1
+2016,Ondo,state,6,built,374.29,221,dynamic_world_mode_v1
+2016,Ondo,state,7,bare,3.452,221,dynamic_world_mode_v1
+2016,Ondo,state,8,snow_and_ice,21.673,221,dynamic_world_mode_v1
+2016,Rivers,state,0,water,508.488,221,dynamic_world_mode_v1
+2016,Rivers,state,1,trees,2004.876,221,dynamic_world_mode_v1
+2016,Rivers,state,2,grass,16.945,221,dynamic_world_mode_v1
+2016,Rivers,state,3,flooded_vegetation,75.78,221,dynamic_world_mode_v1
+2016,Rivers,state,4,crops,28.621,221,dynamic_world_mode_v1
+2016,Rivers,state,5,shrub_and_scrub,36.87,221,dynamic_world_mode_v1
+2016,Rivers,state,6,built,107.285,221,dynamic_world_mode_v1
+2016,Rivers,state,7,bare,64.818,221,dynamic_world_mode_v1
+2016,Rivers,state,8,snow_and_ice,44.93,221,dynamic_world_mode_v1
+2017,Ayetoro,city,0,water,155.821,214,dynamic_world_mode_v1
+2017,Ayetoro,city,1,trees,41.36,214,dynamic_world_mode_v1
+2017,Ayetoro,city,2,grass,1.336,214,dynamic_world_mode_v1
+2017,Ayetoro,city,3,flooded_vegetation,4.335,214,dynamic_world_mode_v1
+2017,Ayetoro,city,4,crops,0.83,214,dynamic_world_mode_v1
+2017,Ayetoro,city,5,shrub_and_scrub,1.315,214,dynamic_world_mode_v1
+2017,Ayetoro,city,6,built,4.03,214,dynamic_world_mode_v1
+2017,Ayetoro,city,7,bare,0.107,214,dynamic_world_mode_v1
+2017,Ayetoro,city,8,snow_and_ice,0.245,214,dynamic_world_mode_v1
+2017,Badagry,city,0,water,122.301,214,dynamic_world_mode_v1
+2017,Badagry,city,1,trees,47.519,214,dynamic_world_mode_v1
+2017,Badagry,city,2,grass,2.233,214,dynamic_world_mode_v1
+2017,Badagry,city,3,flooded_vegetation,4.174,214,dynamic_world_mode_v1
+2017,Badagry,city,4,crops,1.901,214,dynamic_world_mode_v1
+2017,Badagry,city,5,shrub_and_scrub,7.327,214,dynamic_world_mode_v1
+2017,Badagry,city,6,built,29.285,214,dynamic_world_mode_v1
+2017,Badagry,city,7,bare,1.326,214,dynamic_world_mode_v1
+2017,Badagry,city,8,snow_and_ice,0.058,214,dynamic_world_mode_v1
+2017,Bonny,city,0,water,120.523,214,dynamic_world_mode_v1
+2017,Bonny,city,1,trees,99.109,214,dynamic_world_mode_v1
+2017,Bonny,city,2,grass,0.406,214,dynamic_world_mode_v1
+2017,Bonny,city,3,flooded_vegetation,20.228,214,dynamic_world_mode_v1
+2017,Bonny,city,4,crops,2.84,214,dynamic_world_mode_v1
+2017,Bonny,city,5,shrub_and_scrub,0.621,214,dynamic_world_mode_v1
+2017,Bonny,city,6,built,9.835,214,dynamic_world_mode_v1
+2017,Bonny,city,7,bare,3.85,214,dynamic_world_mode_v1
+2017,Bonny,city,8,snow_and_ice,1.571,214,dynamic_world_mode_v1
+2017,Brass,city,0,water,130.248,214,dynamic_world_mode_v1
+2017,Brass,city,1,trees,51.381,214,dynamic_world_mode_v1
+2017,Brass,city,2,grass,0.125,214,dynamic_world_mode_v1
+2017,Brass,city,3,flooded_vegetation,1.441,214,dynamic_world_mode_v1
+2017,Brass,city,4,crops,0.503,214,dynamic_world_mode_v1
+2017,Brass,city,5,shrub_and_scrub,0.19,214,dynamic_world_mode_v1
+2017,Brass,city,6,built,3.19,214,dynamic_world_mode_v1
+2017,Brass,city,7,bare,1.684,214,dynamic_world_mode_v1
+2017,Brass,city,8,snow_and_ice,0.613,214,dynamic_world_mode_v1
+2017,Burutu,city,0,water,54.834,214,dynamic_world_mode_v1
+2017,Burutu,city,1,trees,49.465,214,dynamic_world_mode_v1
+2017,Burutu,city,2,grass,0.019,214,dynamic_world_mode_v1
+2017,Burutu,city,3,flooded_vegetation,10.632,214,dynamic_world_mode_v1
+2017,Burutu,city,4,crops,0.002,214,dynamic_world_mode_v1
+2017,Burutu,city,5,shrub_and_scrub,0.015,214,dynamic_world_mode_v1
+2017,Burutu,city,6,built,0.849,214,dynamic_world_mode_v1
+2017,Burutu,city,7,bare,1.027,214,dynamic_world_mode_v1
+2017,Burutu,city,8,snow_and_ice,0.547,214,dynamic_world_mode_v1
+2017,Calabar,city,0,water,3.585,214,dynamic_world_mode_v1
+2017,Calabar,city,1,trees,26.875,214,dynamic_world_mode_v1
+2017,Calabar,city,2,grass,0.015,214,dynamic_world_mode_v1
+2017,Calabar,city,3,flooded_vegetation,0.072,214,dynamic_world_mode_v1
+2017,Calabar,city,4,crops,0.08,214,dynamic_world_mode_v1
+2017,Calabar,city,5,shrub_and_scrub,0.054,214,dynamic_world_mode_v1
+2017,Calabar,city,6,built,3.01,214,dynamic_world_mode_v1
+2017,Calabar,city,7,bare,1.385,214,dynamic_world_mode_v1
+2017,Calabar,city,8,snow_and_ice,0.058,214,dynamic_world_mode_v1
+2017,Eket,city,0,water,1.941,214,dynamic_world_mode_v1
+2017,Eket,city,1,trees,40.154,214,dynamic_world_mode_v1
+2017,Eket,city,2,grass,0.537,214,dynamic_world_mode_v1
+2017,Eket,city,3,flooded_vegetation,0.037,214,dynamic_world_mode_v1
+2017,Eket,city,4,crops,0.868,214,dynamic_world_mode_v1
+2017,Eket,city,5,shrub_and_scrub,1.654,214,dynamic_world_mode_v1
+2017,Eket,city,6,built,11.05,214,dynamic_world_mode_v1
+2017,Eket,city,7,bare,0.887,214,dynamic_world_mode_v1
+2017,Eket,city,8,snow_and_ice,0.222,214,dynamic_world_mode_v1
+2017,Epe,city,0,water,17.78,214,dynamic_world_mode_v1
+2017,Epe,city,1,trees,85.937,214,dynamic_world_mode_v1
+2017,Epe,city,2,grass,3.519,214,dynamic_world_mode_v1
+2017,Epe,city,3,flooded_vegetation,0.096,214,dynamic_world_mode_v1
+2017,Epe,city,4,crops,4.544,214,dynamic_world_mode_v1
+2017,Epe,city,5,shrub_and_scrub,0.663,214,dynamic_world_mode_v1
+2017,Epe,city,6,built,15.989,214,dynamic_world_mode_v1
+2017,Epe,city,7,bare,0.365,214,dynamic_world_mode_v1
+2017,Epe,city,8,snow_and_ice,0.269,214,dynamic_world_mode_v1
+2017,Ibeno,city,0,water,117.242,214,dynamic_world_mode_v1
+2017,Ibeno,city,1,trees,42.444,214,dynamic_world_mode_v1
+2017,Ibeno,city,2,grass,0.131,214,dynamic_world_mode_v1
+2017,Ibeno,city,3,flooded_vegetation,0.946,214,dynamic_world_mode_v1
+2017,Ibeno,city,4,crops,0.774,214,dynamic_world_mode_v1
+2017,Ibeno,city,5,shrub_and_scrub,0.913,214,dynamic_world_mode_v1
+2017,Ibeno,city,6,built,6.474,214,dynamic_world_mode_v1
+2017,Ibeno,city,7,bare,1.92,214,dynamic_world_mode_v1
+2017,Ibeno,city,8,snow_and_ice,0.149,214,dynamic_world_mode_v1
+2017,Igbokoda,city,0,water,0.048,214,dynamic_world_mode_v1
+2017,Igbokoda,city,1,trees,13.091,214,dynamic_world_mode_v1
+2017,Igbokoda,city,2,grass,0.273,214,dynamic_world_mode_v1
+2017,Igbokoda,city,3,flooded_vegetation,0.017,214,dynamic_world_mode_v1
+2017,Igbokoda,city,4,crops,0.016,214,dynamic_world_mode_v1
+2017,Igbokoda,city,5,shrub_and_scrub,0.16,214,dynamic_world_mode_v1
+2017,Igbokoda,city,6,built,0.161,214,dynamic_world_mode_v1
+2017,Igbokoda,city,7,bare,0.056,214,dynamic_world_mode_v1
+2017,Igbokoda,city,8,snow_and_ice,0.112,214,dynamic_world_mode_v1
+2017,Lagos Island,city,0,water,143.346,214,dynamic_world_mode_v1
+2017,Lagos Island,city,1,trees,9.514,214,dynamic_world_mode_v1
+2017,Lagos Island,city,2,grass,0.304,214,dynamic_world_mode_v1
+2017,Lagos Island,city,3,flooded_vegetation,1.707,214,dynamic_world_mode_v1
+2017,Lagos Island,city,4,crops,0.655,214,dynamic_world_mode_v1
+2017,Lagos Island,city,5,shrub_and_scrub,2.187,214,dynamic_world_mode_v1
+2017,Lagos Island,city,6,built,81.582,214,dynamic_world_mode_v1
+2017,Lagos Island,city,7,bare,10.396,214,dynamic_world_mode_v1
+2017,Lagos Island,city,8,snow_and_ice,0.001,214,dynamic_world_mode_v1
+2017,Lekki,city,0,water,159.137,214,dynamic_world_mode_v1
+2017,Lekki,city,1,trees,28.82,214,dynamic_world_mode_v1
+2017,Lekki,city,2,grass,0.365,214,dynamic_world_mode_v1
+2017,Lekki,city,3,flooded_vegetation,1.874,214,dynamic_world_mode_v1
+2017,Lekki,city,4,crops,0.965,214,dynamic_world_mode_v1
+2017,Lekki,city,5,shrub_and_scrub,2.258,214,dynamic_world_mode_v1
+2017,Lekki,city,6,built,51.574,214,dynamic_world_mode_v1
+2017,Lekki,city,7,bare,6.029,214,dynamic_world_mode_v1
+2017,Lekki,city,8,snow_and_ice,0.0,214,dynamic_world_mode_v1
+2017,Oron,city,0,water,1.986,214,dynamic_world_mode_v1
+2017,Oron,city,1,trees,20.6,214,dynamic_world_mode_v1
+2017,Oron,city,2,grass,0.423,214,dynamic_world_mode_v1
+2017,Oron,city,3,flooded_vegetation,0.029,214,dynamic_world_mode_v1
+2017,Oron,city,4,crops,0.019,214,dynamic_world_mode_v1
+2017,Oron,city,5,shrub_and_scrub,0.178,214,dynamic_world_mode_v1
+2017,Oron,city,6,built,1.356,214,dynamic_world_mode_v1
+2017,Oron,city,7,bare,0.263,214,dynamic_world_mode_v1
+2017,Oron,city,8,snow_and_ice,0.258,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,0,water,16.443,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,1,trees,25.715,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,2,grass,0.909,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,3,flooded_vegetation,2.852,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,4,crops,3.745,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,5,shrub_and_scrub,2.357,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,6,built,50.813,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,7,bare,3.204,214,dynamic_world_mode_v1
+2017,Port Harcourt,city,8,snow_and_ice,0.702,214,dynamic_world_mode_v1
+2017,Warri,city,0,water,2.142,214,dynamic_world_mode_v1
+2017,Warri,city,1,trees,21.098,214,dynamic_world_mode_v1
+2017,Warri,city,2,grass,0.664,214,dynamic_world_mode_v1
+2017,Warri,city,3,flooded_vegetation,1.408,214,dynamic_world_mode_v1
+2017,Warri,city,4,crops,0.617,214,dynamic_world_mode_v1
+2017,Warri,city,5,shrub_and_scrub,0.26,214,dynamic_world_mode_v1
+2017,Warri,city,6,built,11.445,214,dynamic_world_mode_v1
+2017,Warri,city,7,bare,0.369,214,dynamic_world_mode_v1
+2017,Warri,city,8,snow_and_ice,0.218,214,dynamic_world_mode_v1
+2017,Yenagoa,city,0,water,3.374,214,dynamic_world_mode_v1
+2017,Yenagoa,city,1,trees,39.271,214,dynamic_world_mode_v1
+2017,Yenagoa,city,2,grass,0.347,214,dynamic_world_mode_v1
+2017,Yenagoa,city,3,flooded_vegetation,0.099,214,dynamic_world_mode_v1
+2017,Yenagoa,city,4,crops,0.434,214,dynamic_world_mode_v1
+2017,Yenagoa,city,5,shrub_and_scrub,0.116,214,dynamic_world_mode_v1
+2017,Yenagoa,city,6,built,4.585,214,dynamic_world_mode_v1
+2017,Yenagoa,city,7,bare,0.205,214,dynamic_world_mode_v1
+2017,Yenagoa,city,8,snow_and_ice,0.399,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,0,water,63.481,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,1,trees,770.824,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,2,grass,9.927,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,3,flooded_vegetation,6.333,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,4,crops,8.722,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,5,shrub_and_scrub,31.386,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,6,built,96.652,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,7,bare,20.225,214,dynamic_world_mode_v1
+2017,Akwa Ibom,state,8,snow_and_ice,4.685,214,dynamic_world_mode_v1
+2017,Bayelsa,state,0,water,301.504,214,dynamic_world_mode_v1
+2017,Bayelsa,state,1,trees,1221.05,214,dynamic_world_mode_v1
+2017,Bayelsa,state,2,grass,2.611,214,dynamic_world_mode_v1
+2017,Bayelsa,state,3,flooded_vegetation,69.732,214,dynamic_world_mode_v1
+2017,Bayelsa,state,4,crops,10.934,214,dynamic_world_mode_v1
+2017,Bayelsa,state,5,shrub_and_scrub,3.217,214,dynamic_world_mode_v1
+2017,Bayelsa,state,6,built,28.566,214,dynamic_world_mode_v1
+2017,Bayelsa,state,7,bare,12.978,214,dynamic_world_mode_v1
+2017,Bayelsa,state,8,snow_and_ice,14.315,214,dynamic_world_mode_v1
+2017,Cross River,state,0,water,114.007,214,dynamic_world_mode_v1
+2017,Cross River,state,1,trees,9641.835,214,dynamic_world_mode_v1
+2017,Cross River,state,2,grass,148.016,214,dynamic_world_mode_v1
+2017,Cross River,state,3,flooded_vegetation,30.914,214,dynamic_world_mode_v1
+2017,Cross River,state,4,crops,29.052,214,dynamic_world_mode_v1
+2017,Cross River,state,5,shrub_and_scrub,677.237,214,dynamic_world_mode_v1
+2017,Cross River,state,6,built,249.625,214,dynamic_world_mode_v1
+2017,Cross River,state,7,bare,56.283,214,dynamic_world_mode_v1
+2017,Cross River,state,8,snow_and_ice,28.522,214,dynamic_world_mode_v1
+2017,Delta,state,0,water,250.611,214,dynamic_world_mode_v1
+2017,Delta,state,1,trees,1008.424,214,dynamic_world_mode_v1
+2017,Delta,state,2,grass,22.794,214,dynamic_world_mode_v1
+2017,Delta,state,3,flooded_vegetation,145.528,214,dynamic_world_mode_v1
+2017,Delta,state,4,crops,37.898,214,dynamic_world_mode_v1
+2017,Delta,state,5,shrub_and_scrub,42.077,214,dynamic_world_mode_v1
+2017,Delta,state,6,built,78.493,214,dynamic_world_mode_v1
+2017,Delta,state,7,bare,14.149,214,dynamic_world_mode_v1
+2017,Delta,state,8,snow_and_ice,11.346,214,dynamic_world_mode_v1
+2017,Lagos,state,0,water,659.806,214,dynamic_world_mode_v1
+2017,Lagos,state,1,trees,717.906,214,dynamic_world_mode_v1
+2017,Lagos,state,2,grass,18.91,214,dynamic_world_mode_v1
+2017,Lagos,state,3,flooded_vegetation,28.669,214,dynamic_world_mode_v1
+2017,Lagos,state,4,crops,26.751,214,dynamic_world_mode_v1
+2017,Lagos,state,5,shrub_and_scrub,53.891,214,dynamic_world_mode_v1
+2017,Lagos,state,6,built,428.763,214,dynamic_world_mode_v1
+2017,Lagos,state,7,bare,42.624,214,dynamic_world_mode_v1
+2017,Lagos,state,8,snow_and_ice,1.057,214,dynamic_world_mode_v1
+2017,Ogun,state,0,water,45.912,214,dynamic_world_mode_v1
+2017,Ogun,state,1,trees,6044.331,214,dynamic_world_mode_v1
+2017,Ogun,state,2,grass,501.356,214,dynamic_world_mode_v1
+2017,Ogun,state,3,flooded_vegetation,4.486,214,dynamic_world_mode_v1
+2017,Ogun,state,4,crops,371.833,214,dynamic_world_mode_v1
+2017,Ogun,state,5,shrub_and_scrub,214.447,214,dynamic_world_mode_v1
+2017,Ogun,state,6,built,635.389,214,dynamic_world_mode_v1
+2017,Ogun,state,7,bare,15.089,214,dynamic_world_mode_v1
+2017,Ogun,state,8,snow_and_ice,23.656,214,dynamic_world_mode_v1
+2017,Ondo,state,0,water,72.723,214,dynamic_world_mode_v1
+2017,Ondo,state,1,trees,7129.627,214,dynamic_world_mode_v1
+2017,Ondo,state,2,grass,15.228,214,dynamic_world_mode_v1
+2017,Ondo,state,3,flooded_vegetation,39.785,214,dynamic_world_mode_v1
+2017,Ondo,state,4,crops,58.258,214,dynamic_world_mode_v1
+2017,Ondo,state,5,shrub_and_scrub,135.816,214,dynamic_world_mode_v1
+2017,Ondo,state,6,built,414.032,214,dynamic_world_mode_v1
+2017,Ondo,state,7,bare,7.981,214,dynamic_world_mode_v1
+2017,Ondo,state,8,snow_and_ice,21.594,214,dynamic_world_mode_v1
+2017,Rivers,state,0,water,386.2,214,dynamic_world_mode_v1
+2017,Rivers,state,1,trees,1291.817,214,dynamic_world_mode_v1
+2017,Rivers,state,2,grass,12.803,214,dynamic_world_mode_v1
+2017,Rivers,state,3,flooded_vegetation,104.721,214,dynamic_world_mode_v1
+2017,Rivers,state,4,crops,37.505,214,dynamic_world_mode_v1
+2017,Rivers,state,5,shrub_and_scrub,25.426,214,dynamic_world_mode_v1
+2017,Rivers,state,6,built,128.222,214,dynamic_world_mode_v1
+2017,Rivers,state,7,bare,36.107,214,dynamic_world_mode_v1
+2017,Rivers,state,8,snow_and_ice,20.704,214,dynamic_world_mode_v1
+2018,Ayetoro,city,0,water,156.295,354,dynamic_world_mode_v1
+2018,Ayetoro,city,1,trees,52.818,354,dynamic_world_mode_v1
+2018,Ayetoro,city,2,grass,2.237,354,dynamic_world_mode_v1
+2018,Ayetoro,city,3,flooded_vegetation,2.008,354,dynamic_world_mode_v1
+2018,Ayetoro,city,4,crops,3.604,354,dynamic_world_mode_v1
+2018,Ayetoro,city,5,shrub_and_scrub,5.331,354,dynamic_world_mode_v1
+2018,Ayetoro,city,6,built,4.514,354,dynamic_world_mode_v1
+2018,Ayetoro,city,7,bare,0.129,354,dynamic_world_mode_v1
+2018,Ayetoro,city,8,snow_and_ice,0.15,354,dynamic_world_mode_v1
+2018,Badagry,city,0,water,120.668,354,dynamic_world_mode_v1
+2018,Badagry,city,1,trees,40.226,354,dynamic_world_mode_v1
+2018,Badagry,city,2,grass,3.309,354,dynamic_world_mode_v1
+2018,Badagry,city,3,flooded_vegetation,5.131,354,dynamic_world_mode_v1
+2018,Badagry,city,4,crops,1.924,354,dynamic_world_mode_v1
+2018,Badagry,city,5,shrub_and_scrub,5.287,354,dynamic_world_mode_v1
+2018,Badagry,city,6,built,22.896,354,dynamic_world_mode_v1
+2018,Badagry,city,7,bare,1.664,354,dynamic_world_mode_v1
+2018,Badagry,city,8,snow_and_ice,0.559,354,dynamic_world_mode_v1
+2018,Bonny,city,0,water,133.046,354,dynamic_world_mode_v1
+2018,Bonny,city,1,trees,98.014,354,dynamic_world_mode_v1
+2018,Bonny,city,2,grass,1.92,354,dynamic_world_mode_v1
+2018,Bonny,city,3,flooded_vegetation,10.884,354,dynamic_world_mode_v1
+2018,Bonny,city,4,crops,14.215,354,dynamic_world_mode_v1
+2018,Bonny,city,5,shrub_and_scrub,1.403,354,dynamic_world_mode_v1
+2018,Bonny,city,6,built,11.234,354,dynamic_world_mode_v1
+2018,Bonny,city,7,bare,4.55,354,dynamic_world_mode_v1
+2018,Bonny,city,8,snow_and_ice,0.736,354,dynamic_world_mode_v1
+2018,Brass,city,0,water,150.078,354,dynamic_world_mode_v1
+2018,Brass,city,1,trees,98.801,354,dynamic_world_mode_v1
+2018,Brass,city,2,grass,0.126,354,dynamic_world_mode_v1
+2018,Brass,city,3,flooded_vegetation,0.592,354,dynamic_world_mode_v1
+2018,Brass,city,4,crops,0.192,354,dynamic_world_mode_v1
+2018,Brass,city,5,shrub_and_scrub,0.214,354,dynamic_world_mode_v1
+2018,Brass,city,6,built,4.706,354,dynamic_world_mode_v1
+2018,Brass,city,7,bare,0.799,354,dynamic_world_mode_v1
+2018,Brass,city,8,snow_and_ice,0.703,354,dynamic_world_mode_v1
+2018,Burutu,city,0,water,95.564,354,dynamic_world_mode_v1
+2018,Burutu,city,1,trees,115.897,354,dynamic_world_mode_v1
+2018,Burutu,city,2,grass,0.047,354,dynamic_world_mode_v1
+2018,Burutu,city,3,flooded_vegetation,19.533,354,dynamic_world_mode_v1
+2018,Burutu,city,4,crops,0.031,354,dynamic_world_mode_v1
+2018,Burutu,city,5,shrub_and_scrub,0.117,354,dynamic_world_mode_v1
+2018,Burutu,city,6,built,0.942,354,dynamic_world_mode_v1
+2018,Burutu,city,7,bare,0.657,354,dynamic_world_mode_v1
+2018,Burutu,city,8,snow_and_ice,0.258,354,dynamic_world_mode_v1
+2018,Calabar,city,0,water,4.322,354,dynamic_world_mode_v1
+2018,Calabar,city,1,trees,21.439,354,dynamic_world_mode_v1
+2018,Calabar,city,2,grass,0.009,354,dynamic_world_mode_v1
+2018,Calabar,city,3,flooded_vegetation,0.176,354,dynamic_world_mode_v1
+2018,Calabar,city,4,crops,0.408,354,dynamic_world_mode_v1
+2018,Calabar,city,5,shrub_and_scrub,0.02,354,dynamic_world_mode_v1
+2018,Calabar,city,6,built,0.397,354,dynamic_world_mode_v1
+2018,Calabar,city,7,bare,0.054,354,dynamic_world_mode_v1
+2018,Calabar,city,8,snow_and_ice,0.385,354,dynamic_world_mode_v1
+2018,Eket,city,0,water,0.598,354,dynamic_world_mode_v1
+2018,Eket,city,1,trees,1.191,354,dynamic_world_mode_v1
+2018,Eket,city,2,grass,0.002,354,dynamic_world_mode_v1
+2018,Eket,city,3,flooded_vegetation,0.004,354,dynamic_world_mode_v1
+2018,Eket,city,4,crops,0.059,354,dynamic_world_mode_v1
+2018,Eket,city,5,shrub_and_scrub,0.019,354,dynamic_world_mode_v1
+2018,Eket,city,6,built,0.388,354,dynamic_world_mode_v1
+2018,Eket,city,7,bare,0.042,354,dynamic_world_mode_v1
+2018,Eket,city,8,snow_and_ice,0.003,354,dynamic_world_mode_v1
+2018,Epe,city,0,water,26.925,354,dynamic_world_mode_v1
+2018,Epe,city,1,trees,27.853,354,dynamic_world_mode_v1
+2018,Epe,city,2,grass,0.741,354,dynamic_world_mode_v1
+2018,Epe,city,3,flooded_vegetation,0.198,354,dynamic_world_mode_v1
+2018,Epe,city,4,crops,0.149,354,dynamic_world_mode_v1
+2018,Epe,city,5,shrub_and_scrub,0.102,354,dynamic_world_mode_v1
+2018,Epe,city,6,built,0.933,354,dynamic_world_mode_v1
+2018,Epe,city,7,bare,0.052,354,dynamic_world_mode_v1
+2018,Epe,city,8,snow_and_ice,0.39,354,dynamic_world_mode_v1
+2018,Ibeno,city,0,water,35.017,354,dynamic_world_mode_v1
+2018,Ibeno,city,1,trees,5.18,354,dynamic_world_mode_v1
+2018,Ibeno,city,2,grass,0.025,354,dynamic_world_mode_v1
+2018,Ibeno,city,3,flooded_vegetation,0.554,354,dynamic_world_mode_v1
+2018,Ibeno,city,4,crops,0.248,354,dynamic_world_mode_v1
+2018,Ibeno,city,5,shrub_and_scrub,0.047,354,dynamic_world_mode_v1
+2018,Ibeno,city,6,built,0.53,354,dynamic_world_mode_v1
+2018,Ibeno,city,7,bare,2.792,354,dynamic_world_mode_v1
+2018,Ibeno,city,8,snow_and_ice,0.06,354,dynamic_world_mode_v1
+2018,Igbokoda,city,0,water,3.126,354,dynamic_world_mode_v1
+2018,Igbokoda,city,1,trees,22.094,354,dynamic_world_mode_v1
+2018,Igbokoda,city,2,grass,1.874,354,dynamic_world_mode_v1
+2018,Igbokoda,city,3,flooded_vegetation,0.549,354,dynamic_world_mode_v1
+2018,Igbokoda,city,4,crops,0.881,354,dynamic_world_mode_v1
+2018,Igbokoda,city,5,shrub_and_scrub,8.184,354,dynamic_world_mode_v1
+2018,Igbokoda,city,6,built,4.518,354,dynamic_world_mode_v1
+2018,Igbokoda,city,7,bare,14.282,354,dynamic_world_mode_v1
+2018,Igbokoda,city,8,snow_and_ice,6.28,354,dynamic_world_mode_v1
+2018,Lagos Island,city,0,water,130.618,354,dynamic_world_mode_v1
+2018,Lagos Island,city,1,trees,9.438,354,dynamic_world_mode_v1
+2018,Lagos Island,city,2,grass,0.286,354,dynamic_world_mode_v1
+2018,Lagos Island,city,3,flooded_vegetation,2.144,354,dynamic_world_mode_v1
+2018,Lagos Island,city,4,crops,0.711,354,dynamic_world_mode_v1
+2018,Lagos Island,city,5,shrub_and_scrub,1.747,354,dynamic_world_mode_v1
+2018,Lagos Island,city,6,built,52.327,354,dynamic_world_mode_v1
+2018,Lagos Island,city,7,bare,9.478,354,dynamic_world_mode_v1
+2018,Lagos Island,city,8,snow_and_ice,0.017,354,dynamic_world_mode_v1
+2018,Lekki,city,0,water,119.864,354,dynamic_world_mode_v1
+2018,Lekki,city,1,trees,20.452,354,dynamic_world_mode_v1
+2018,Lekki,city,2,grass,0.239,354,dynamic_world_mode_v1
+2018,Lekki,city,3,flooded_vegetation,1.791,354,dynamic_world_mode_v1
+2018,Lekki,city,4,crops,0.505,354,dynamic_world_mode_v1
+2018,Lekki,city,5,shrub_and_scrub,0.839,354,dynamic_world_mode_v1
+2018,Lekki,city,6,built,33.92,354,dynamic_world_mode_v1
+2018,Lekki,city,7,bare,2.637,354,dynamic_world_mode_v1
+2018,Lekki,city,8,snow_and_ice,0.005,354,dynamic_world_mode_v1
+2018,Oron,city,0,water,43.941,354,dynamic_world_mode_v1
+2018,Oron,city,1,trees,28.117,354,dynamic_world_mode_v1
+2018,Oron,city,2,grass,0.101,354,dynamic_world_mode_v1
+2018,Oron,city,3,flooded_vegetation,0.058,354,dynamic_world_mode_v1
+2018,Oron,city,4,crops,0.013,354,dynamic_world_mode_v1
+2018,Oron,city,5,shrub_and_scrub,0.05,354,dynamic_world_mode_v1
+2018,Oron,city,6,built,0.219,354,dynamic_world_mode_v1
+2018,Oron,city,7,bare,0.267,354,dynamic_world_mode_v1
+2018,Oron,city,8,snow_and_ice,0.041,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,0,water,24.131,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,1,trees,29.198,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,2,grass,1.734,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,3,flooded_vegetation,3.163,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,4,crops,2.16,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,5,shrub_and_scrub,1.3,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,6,built,58.689,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,7,bare,3.235,354,dynamic_world_mode_v1
+2018,Port Harcourt,city,8,snow_and_ice,0.409,354,dynamic_world_mode_v1
+2018,Warri,city,0,water,19.686,354,dynamic_world_mode_v1
+2018,Warri,city,1,trees,63.265,354,dynamic_world_mode_v1
+2018,Warri,city,2,grass,0.651,354,dynamic_world_mode_v1
+2018,Warri,city,3,flooded_vegetation,13.25,354,dynamic_world_mode_v1
+2018,Warri,city,4,crops,1.116,354,dynamic_world_mode_v1
+2018,Warri,city,5,shrub_and_scrub,1.292,354,dynamic_world_mode_v1
+2018,Warri,city,6,built,49.763,354,dynamic_world_mode_v1
+2018,Warri,city,7,bare,3.055,354,dynamic_world_mode_v1
+2018,Warri,city,8,snow_and_ice,0.34,354,dynamic_world_mode_v1
+2018,Yenagoa,city,0,water,3.287,354,dynamic_world_mode_v1
+2018,Yenagoa,city,1,trees,28.701,354,dynamic_world_mode_v1
+2018,Yenagoa,city,2,grass,0.264,354,dynamic_world_mode_v1
+2018,Yenagoa,city,3,flooded_vegetation,0.455,354,dynamic_world_mode_v1
+2018,Yenagoa,city,4,crops,1.593,354,dynamic_world_mode_v1
+2018,Yenagoa,city,5,shrub_and_scrub,0.464,354,dynamic_world_mode_v1
+2018,Yenagoa,city,6,built,6.099,354,dynamic_world_mode_v1
+2018,Yenagoa,city,7,bare,0.274,354,dynamic_world_mode_v1
+2018,Yenagoa,city,8,snow_and_ice,0.169,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,0,water,69.752,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,1,trees,256.839,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,2,grass,2.064,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,3,flooded_vegetation,4.361,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,4,crops,21.89,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,5,shrub_and_scrub,6.51,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,6,built,6.326,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,7,bare,2.827,354,dynamic_world_mode_v1
+2018,Akwa Ibom,state,8,snow_and_ice,1.053,354,dynamic_world_mode_v1
+2018,Bayelsa,state,0,water,350.877,354,dynamic_world_mode_v1
+2018,Bayelsa,state,1,trees,1670.484,354,dynamic_world_mode_v1
+2018,Bayelsa,state,2,grass,2.214,354,dynamic_world_mode_v1
+2018,Bayelsa,state,3,flooded_vegetation,49.725,354,dynamic_world_mode_v1
+2018,Bayelsa,state,4,crops,30.306,354,dynamic_world_mode_v1
+2018,Bayelsa,state,5,shrub_and_scrub,9.203,354,dynamic_world_mode_v1
+2018,Bayelsa,state,6,built,32.924,354,dynamic_world_mode_v1
+2018,Bayelsa,state,7,bare,13.048,354,dynamic_world_mode_v1
+2018,Bayelsa,state,8,snow_and_ice,9.345,354,dynamic_world_mode_v1
+2018,Cross River,state,0,water,97.852,354,dynamic_world_mode_v1
+2018,Cross River,state,1,trees,2974.357,354,dynamic_world_mode_v1
+2018,Cross River,state,2,grass,131.278,354,dynamic_world_mode_v1
+2018,Cross River,state,3,flooded_vegetation,27.206,354,dynamic_world_mode_v1
+2018,Cross River,state,4,crops,338.527,354,dynamic_world_mode_v1
+2018,Cross River,state,5,shrub_and_scrub,50.933,354,dynamic_world_mode_v1
+2018,Cross River,state,6,built,48.993,354,dynamic_world_mode_v1
+2018,Cross River,state,7,bare,14.774,354,dynamic_world_mode_v1
+2018,Cross River,state,8,snow_and_ice,25.167,354,dynamic_world_mode_v1
+2018,Delta,state,0,water,1065.906,354,dynamic_world_mode_v1
+2018,Delta,state,1,trees,5511.178,354,dynamic_world_mode_v1
+2018,Delta,state,2,grass,97.323,354,dynamic_world_mode_v1
+2018,Delta,state,3,flooded_vegetation,689.053,354,dynamic_world_mode_v1
+2018,Delta,state,4,crops,200.163,354,dynamic_world_mode_v1
+2018,Delta,state,5,shrub_and_scrub,499.907,354,dynamic_world_mode_v1
+2018,Delta,state,6,built,557.222,354,dynamic_world_mode_v1
+2018,Delta,state,7,bare,492.425,354,dynamic_world_mode_v1
+2018,Delta,state,8,snow_and_ice,228.293,354,dynamic_world_mode_v1
+2018,Lagos,state,0,water,579.104,354,dynamic_world_mode_v1
+2018,Lagos,state,1,trees,439.257,354,dynamic_world_mode_v1
+2018,Lagos,state,2,grass,19.672,354,dynamic_world_mode_v1
+2018,Lagos,state,3,flooded_vegetation,38.221,354,dynamic_world_mode_v1
+2018,Lagos,state,4,crops,9.918,354,dynamic_world_mode_v1
+2018,Lagos,state,5,shrub_and_scrub,38.96,354,dynamic_world_mode_v1
+2018,Lagos,state,6,built,269.124,354,dynamic_world_mode_v1
+2018,Lagos,state,7,bare,22.137,354,dynamic_world_mode_v1
+2018,Lagos,state,8,snow_and_ice,2.57,354,dynamic_world_mode_v1
+2018,Ogun,state,0,water,27.293,354,dynamic_world_mode_v1
+2018,Ogun,state,1,trees,1382.603,354,dynamic_world_mode_v1
+2018,Ogun,state,2,grass,98.924,354,dynamic_world_mode_v1
+2018,Ogun,state,3,flooded_vegetation,6.53,354,dynamic_world_mode_v1
+2018,Ogun,state,4,crops,79.571,354,dynamic_world_mode_v1
+2018,Ogun,state,5,shrub_and_scrub,86.112,354,dynamic_world_mode_v1
+2018,Ogun,state,6,built,75.289,354,dynamic_world_mode_v1
+2018,Ogun,state,7,bare,6.017,354,dynamic_world_mode_v1
+2018,Ogun,state,8,snow_and_ice,14.858,354,dynamic_world_mode_v1
+2018,Ondo,state,0,water,108.007,354,dynamic_world_mode_v1
+2018,Ondo,state,1,trees,8026.115,354,dynamic_world_mode_v1
+2018,Ondo,state,2,grass,93.747,354,dynamic_world_mode_v1
+2018,Ondo,state,3,flooded_vegetation,44.099,354,dynamic_world_mode_v1
+2018,Ondo,state,4,crops,43.297,354,dynamic_world_mode_v1
+2018,Ondo,state,5,shrub_and_scrub,371.985,354,dynamic_world_mode_v1
+2018,Ondo,state,6,built,479.031,354,dynamic_world_mode_v1
+2018,Ondo,state,7,bare,405.396,354,dynamic_world_mode_v1
+2018,Ondo,state,8,snow_and_ice,166.089,354,dynamic_world_mode_v1
+2018,Rivers,state,0,water,629.523,354,dynamic_world_mode_v1
+2018,Rivers,state,1,trees,2006.871,354,dynamic_world_mode_v1
+2018,Rivers,state,2,grass,32.128,354,dynamic_world_mode_v1
+2018,Rivers,state,3,flooded_vegetation,132.726,354,dynamic_world_mode_v1
+2018,Rivers,state,4,crops,67.375,354,dynamic_world_mode_v1
+2018,Rivers,state,5,shrub_and_scrub,44.554,354,dynamic_world_mode_v1
+2018,Rivers,state,6,built,156.33,354,dynamic_world_mode_v1
+2018,Rivers,state,7,bare,55.964,354,dynamic_world_mode_v1
+2018,Rivers,state,8,snow_and_ice,17.052,354,dynamic_world_mode_v1
+2019,Ayetoro,city,0,water,157.314,157,dynamic_world_mode_v1
+2019,Ayetoro,city,1,trees,77.819,157,dynamic_world_mode_v1
+2019,Ayetoro,city,2,grass,2.788,157,dynamic_world_mode_v1
+2019,Ayetoro,city,3,flooded_vegetation,5.087,157,dynamic_world_mode_v1
+2019,Ayetoro,city,4,crops,2.22,157,dynamic_world_mode_v1
+2019,Ayetoro,city,5,shrub_and_scrub,6.259,157,dynamic_world_mode_v1
+2019,Ayetoro,city,6,built,4.888,157,dynamic_world_mode_v1
+2019,Ayetoro,city,7,bare,0.066,157,dynamic_world_mode_v1
+2019,Ayetoro,city,8,snow_and_ice,0.077,157,dynamic_world_mode_v1
+2019,Badagry,city,0,water,131.763,157,dynamic_world_mode_v1
+2019,Badagry,city,1,trees,116.307,157,dynamic_world_mode_v1
+2019,Badagry,city,2,grass,5.059,157,dynamic_world_mode_v1
+2019,Badagry,city,3,flooded_vegetation,5.328,157,dynamic_world_mode_v1
+2019,Badagry,city,4,crops,2.173,157,dynamic_world_mode_v1
+2019,Badagry,city,5,shrub_and_scrub,7.948,157,dynamic_world_mode_v1
+2019,Badagry,city,6,built,42.397,157,dynamic_world_mode_v1
+2019,Badagry,city,7,bare,1.187,157,dynamic_world_mode_v1
+2019,Badagry,city,8,snow_and_ice,0.013,157,dynamic_world_mode_v1
+2019,Bonny,city,0,water,75.364,157,dynamic_world_mode_v1
+2019,Bonny,city,1,trees,61.819,157,dynamic_world_mode_v1
+2019,Bonny,city,2,grass,0.883,157,dynamic_world_mode_v1
+2019,Bonny,city,3,flooded_vegetation,2.431,157,dynamic_world_mode_v1
+2019,Bonny,city,4,crops,1.683,157,dynamic_world_mode_v1
+2019,Bonny,city,5,shrub_and_scrub,1.166,157,dynamic_world_mode_v1
+2019,Bonny,city,6,built,3.866,157,dynamic_world_mode_v1
+2019,Bonny,city,7,bare,3.027,157,dynamic_world_mode_v1
+2019,Bonny,city,8,snow_and_ice,1.401,157,dynamic_world_mode_v1
+2019,Brass,city,0,water,137.557,157,dynamic_world_mode_v1
+2019,Brass,city,1,trees,111.665,157,dynamic_world_mode_v1
+2019,Brass,city,2,grass,0.083,157,dynamic_world_mode_v1
+2019,Brass,city,3,flooded_vegetation,0.767,157,dynamic_world_mode_v1
+2019,Brass,city,4,crops,0.121,157,dynamic_world_mode_v1
+2019,Brass,city,5,shrub_and_scrub,0.275,157,dynamic_world_mode_v1
+2019,Brass,city,6,built,4.829,157,dynamic_world_mode_v1
+2019,Brass,city,7,bare,0.541,157,dynamic_world_mode_v1
+2019,Brass,city,8,snow_and_ice,0.429,157,dynamic_world_mode_v1
+2019,Burutu,city,0,water,67.423,157,dynamic_world_mode_v1
+2019,Burutu,city,1,trees,98.305,157,dynamic_world_mode_v1
+2019,Burutu,city,2,grass,0.028,157,dynamic_world_mode_v1
+2019,Burutu,city,3,flooded_vegetation,4.54,157,dynamic_world_mode_v1
+2019,Burutu,city,4,crops,0.013,157,dynamic_world_mode_v1
+2019,Burutu,city,5,shrub_and_scrub,0.13,157,dynamic_world_mode_v1
+2019,Burutu,city,6,built,0.904,157,dynamic_world_mode_v1
+2019,Burutu,city,7,bare,0.347,157,dynamic_world_mode_v1
+2019,Burutu,city,8,snow_and_ice,0.544,157,dynamic_world_mode_v1
+2019,Calabar,city,0,water,0.0,157,dynamic_world_mode_v1
+2019,Calabar,city,1,trees,0.0,157,dynamic_world_mode_v1
+2019,Calabar,city,2,grass,0.0,157,dynamic_world_mode_v1
+2019,Calabar,city,3,flooded_vegetation,0.0,157,dynamic_world_mode_v1
+2019,Calabar,city,4,crops,0.0,157,dynamic_world_mode_v1
+2019,Calabar,city,5,shrub_and_scrub,0.0,157,dynamic_world_mode_v1
+2019,Calabar,city,6,built,0.0,157,dynamic_world_mode_v1
+2019,Calabar,city,7,bare,0.0,157,dynamic_world_mode_v1
+2019,Calabar,city,8,snow_and_ice,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,0,water,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,1,trees,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,2,grass,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,3,flooded_vegetation,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,4,crops,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,5,shrub_and_scrub,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,6,built,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,7,bare,0.0,157,dynamic_world_mode_v1
+2019,Eket,city,8,snow_and_ice,0.0,157,dynamic_world_mode_v1
+2019,Epe,city,0,water,44.022,157,dynamic_world_mode_v1
+2019,Epe,city,1,trees,234.846,157,dynamic_world_mode_v1
+2019,Epe,city,2,grass,1.951,157,dynamic_world_mode_v1
+2019,Epe,city,3,flooded_vegetation,0.456,157,dynamic_world_mode_v1
+2019,Epe,city,4,crops,1.204,157,dynamic_world_mode_v1
+2019,Epe,city,5,shrub_and_scrub,3.545,157,dynamic_world_mode_v1
+2019,Epe,city,6,built,26.682,157,dynamic_world_mode_v1
+2019,Epe,city,7,bare,0.457,157,dynamic_world_mode_v1
+2019,Epe,city,8,snow_and_ice,0.001,157,dynamic_world_mode_v1
+2019,Ibeno,city,0,water,68.673,157,dynamic_world_mode_v1
+2019,Ibeno,city,1,trees,0.0,157,dynamic_world_mode_v1
+2019,Ibeno,city,2,grass,0.0,157,dynamic_world_mode_v1
+2019,Ibeno,city,3,flooded_vegetation,0.0,157,dynamic_world_mode_v1
+2019,Ibeno,city,4,crops,0.0,157,dynamic_world_mode_v1
+2019,Ibeno,city,5,shrub_and_scrub,0.0,157,dynamic_world_mode_v1
+2019,Ibeno,city,6,built,0.0,157,dynamic_world_mode_v1
+2019,Ibeno,city,7,bare,0.422,157,dynamic_world_mode_v1
+2019,Ibeno,city,8,snow_and_ice,0.0,157,dynamic_world_mode_v1
+2019,Igbokoda,city,0,water,0.9,157,dynamic_world_mode_v1
+2019,Igbokoda,city,1,trees,6.948,157,dynamic_world_mode_v1
+2019,Igbokoda,city,2,grass,0.166,157,dynamic_world_mode_v1
+2019,Igbokoda,city,3,flooded_vegetation,2.091,157,dynamic_world_mode_v1
+2019,Igbokoda,city,4,crops,0.069,157,dynamic_world_mode_v1
+2019,Igbokoda,city,5,shrub_and_scrub,0.037,157,dynamic_world_mode_v1
+2019,Igbokoda,city,6,built,0.279,157,dynamic_world_mode_v1
+2019,Igbokoda,city,7,bare,0.405,157,dynamic_world_mode_v1
+2019,Igbokoda,city,8,snow_and_ice,0.198,157,dynamic_world_mode_v1
+2019,Lagos Island,city,0,water,147.147,157,dynamic_world_mode_v1
+2019,Lagos Island,city,1,trees,13.074,157,dynamic_world_mode_v1
+2019,Lagos Island,city,2,grass,0.301,157,dynamic_world_mode_v1
+2019,Lagos Island,city,3,flooded_vegetation,2.558,157,dynamic_world_mode_v1
+2019,Lagos Island,city,4,crops,0.598,157,dynamic_world_mode_v1
+2019,Lagos Island,city,5,shrub_and_scrub,2.439,157,dynamic_world_mode_v1
+2019,Lagos Island,city,6,built,126.364,157,dynamic_world_mode_v1
+2019,Lagos Island,city,7,bare,8.579,157,dynamic_world_mode_v1
+2019,Lagos Island,city,8,snow_and_ice,0.0,157,dynamic_world_mode_v1
+2019,Lekki,city,0,water,166.779,157,dynamic_world_mode_v1
+2019,Lekki,city,1,trees,48.678,157,dynamic_world_mode_v1
+2019,Lekki,city,2,grass,0.221,157,dynamic_world_mode_v1
+2019,Lekki,city,3,flooded_vegetation,3.125,157,dynamic_world_mode_v1
+2019,Lekki,city,4,crops,1.376,157,dynamic_world_mode_v1
+2019,Lekki,city,5,shrub_and_scrub,2.565,157,dynamic_world_mode_v1
+2019,Lekki,city,6,built,86.575,157,dynamic_world_mode_v1
+2019,Lekki,city,7,bare,3.771,157,dynamic_world_mode_v1
+2019,Lekki,city,8,snow_and_ice,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,0,water,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,1,trees,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,2,grass,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,3,flooded_vegetation,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,4,crops,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,5,shrub_and_scrub,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,6,built,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,7,bare,0.0,157,dynamic_world_mode_v1
+2019,Oron,city,8,snow_and_ice,0.0,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,0,water,0.059,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,1,trees,5.891,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,2,grass,0.0,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,3,flooded_vegetation,0.055,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,4,crops,0.098,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,5,shrub_and_scrub,0.014,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,6,built,2.217,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,7,bare,0.014,157,dynamic_world_mode_v1
+2019,Port Harcourt,city,8,snow_and_ice,0.015,157,dynamic_world_mode_v1
+2019,Warri,city,0,water,10.476,157,dynamic_world_mode_v1
+2019,Warri,city,1,trees,47.226,157,dynamic_world_mode_v1
+2019,Warri,city,2,grass,0.953,157,dynamic_world_mode_v1
+2019,Warri,city,3,flooded_vegetation,9.276,157,dynamic_world_mode_v1
+2019,Warri,city,4,crops,0.687,157,dynamic_world_mode_v1
+2019,Warri,city,5,shrub_and_scrub,0.321,157,dynamic_world_mode_v1
+2019,Warri,city,6,built,22.113,157,dynamic_world_mode_v1
+2019,Warri,city,7,bare,0.528,157,dynamic_world_mode_v1
+2019,Warri,city,8,snow_and_ice,0.266,157,dynamic_world_mode_v1
+2019,Yenagoa,city,0,water,2.755,157,dynamic_world_mode_v1
+2019,Yenagoa,city,1,trees,9.342,157,dynamic_world_mode_v1
+2019,Yenagoa,city,2,grass,0.01,157,dynamic_world_mode_v1
+2019,Yenagoa,city,3,flooded_vegetation,1.43,157,dynamic_world_mode_v1
+2019,Yenagoa,city,4,crops,0.243,157,dynamic_world_mode_v1
+2019,Yenagoa,city,5,shrub_and_scrub,0.011,157,dynamic_world_mode_v1
+2019,Yenagoa,city,6,built,1.16,157,dynamic_world_mode_v1
+2019,Yenagoa,city,7,bare,0.049,157,dynamic_world_mode_v1
+2019,Yenagoa,city,8,snow_and_ice,0.004,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,0,water,3.533,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,1,trees,45.939,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,2,grass,2.722,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,3,flooded_vegetation,4.967,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,4,crops,4.41,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,5,shrub_and_scrub,0.826,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,6,built,2.692,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,7,bare,0.184,157,dynamic_world_mode_v1
+2019,Akwa Ibom,state,8,snow_and_ice,0.629,157,dynamic_world_mode_v1
+2019,Bayelsa,state,0,water,326.258,157,dynamic_world_mode_v1
+2019,Bayelsa,state,1,trees,1284.321,157,dynamic_world_mode_v1
+2019,Bayelsa,state,2,grass,3.023,157,dynamic_world_mode_v1
+2019,Bayelsa,state,3,flooded_vegetation,57.162,157,dynamic_world_mode_v1
+2019,Bayelsa,state,4,crops,6.483,157,dynamic_world_mode_v1
+2019,Bayelsa,state,5,shrub_and_scrub,1.367,157,dynamic_world_mode_v1
+2019,Bayelsa,state,6,built,19.846,157,dynamic_world_mode_v1
+2019,Bayelsa,state,7,bare,5.415,157,dynamic_world_mode_v1
+2019,Bayelsa,state,8,snow_and_ice,5.03,157,dynamic_world_mode_v1
+2019,Cross River,state,0,water,5.641,157,dynamic_world_mode_v1
+2019,Cross River,state,1,trees,401.112,157,dynamic_world_mode_v1
+2019,Cross River,state,2,grass,12.378,157,dynamic_world_mode_v1
+2019,Cross River,state,3,flooded_vegetation,5.725,157,dynamic_world_mode_v1
+2019,Cross River,state,4,crops,19.237,157,dynamic_world_mode_v1
+2019,Cross River,state,5,shrub_and_scrub,4.534,157,dynamic_world_mode_v1
+2019,Cross River,state,6,built,7.846,157,dynamic_world_mode_v1
+2019,Cross River,state,7,bare,2.192,157,dynamic_world_mode_v1
+2019,Cross River,state,8,snow_and_ice,8.137,157,dynamic_world_mode_v1
+2019,Delta,state,0,water,647.874,157,dynamic_world_mode_v1
+2019,Delta,state,1,trees,1810.779,157,dynamic_world_mode_v1
+2019,Delta,state,2,grass,13.328,157,dynamic_world_mode_v1
+2019,Delta,state,3,flooded_vegetation,310.493,157,dynamic_world_mode_v1
+2019,Delta,state,4,crops,37.475,157,dynamic_world_mode_v1
+2019,Delta,state,5,shrub_and_scrub,25.575,157,dynamic_world_mode_v1
+2019,Delta,state,6,built,109.259,157,dynamic_world_mode_v1
+2019,Delta,state,7,bare,15.783,157,dynamic_world_mode_v1
+2019,Delta,state,8,snow_and_ice,10.701,157,dynamic_world_mode_v1
+2019,Lagos,state,0,water,801.619,157,dynamic_world_mode_v1
+2019,Lagos,state,1,trees,1523.907,157,dynamic_world_mode_v1
+2019,Lagos,state,2,grass,28.641,157,dynamic_world_mode_v1
+2019,Lagos,state,3,flooded_vegetation,40.647,157,dynamic_world_mode_v1
+2019,Lagos,state,4,crops,34.318,157,dynamic_world_mode_v1
+2019,Lagos,state,5,shrub_and_scrub,69.881,157,dynamic_world_mode_v1
+2019,Lagos,state,6,built,1011.498,157,dynamic_world_mode_v1
+2019,Lagos,state,7,bare,35.242,157,dynamic_world_mode_v1
+2019,Lagos,state,8,snow_and_ice,0.327,157,dynamic_world_mode_v1
+2019,Ogun,state,0,water,45.251,157,dynamic_world_mode_v1
+2019,Ogun,state,1,trees,7520.166,157,dynamic_world_mode_v1
+2019,Ogun,state,2,grass,287.741,157,dynamic_world_mode_v1
+2019,Ogun,state,3,flooded_vegetation,14.767,157,dynamic_world_mode_v1
+2019,Ogun,state,4,crops,268.841,157,dynamic_world_mode_v1
+2019,Ogun,state,5,shrub_and_scrub,161.598,157,dynamic_world_mode_v1
+2019,Ogun,state,6,built,1152.313,157,dynamic_world_mode_v1
+2019,Ogun,state,7,bare,10.621,157,dynamic_world_mode_v1
+2019,Ogun,state,8,snow_and_ice,12.307,157,dynamic_world_mode_v1
+2019,Ondo,state,0,water,90.504,157,dynamic_world_mode_v1
+2019,Ondo,state,1,trees,5431.811,157,dynamic_world_mode_v1
+2019,Ondo,state,2,grass,50.891,157,dynamic_world_mode_v1
+2019,Ondo,state,3,flooded_vegetation,57.653,157,dynamic_world_mode_v1
+2019,Ondo,state,4,crops,61.714,157,dynamic_world_mode_v1
+2019,Ondo,state,5,shrub_and_scrub,104.271,157,dynamic_world_mode_v1
+2019,Ondo,state,6,built,336.016,157,dynamic_world_mode_v1
+2019,Ondo,state,7,bare,9.265,157,dynamic_world_mode_v1
+2019,Ondo,state,8,snow_and_ice,51.973,157,dynamic_world_mode_v1
+2019,Rivers,state,0,water,231.414,157,dynamic_world_mode_v1
+2019,Rivers,state,1,trees,838.233,157,dynamic_world_mode_v1
+2019,Rivers,state,2,grass,2.518,157,dynamic_world_mode_v1
+2019,Rivers,state,3,flooded_vegetation,78.42,157,dynamic_world_mode_v1
+2019,Rivers,state,4,crops,18.184,157,dynamic_world_mode_v1
+2019,Rivers,state,5,shrub_and_scrub,4.778,157,dynamic_world_mode_v1
+2019,Rivers,state,6,built,33.788,157,dynamic_world_mode_v1
+2019,Rivers,state,7,bare,14.095,157,dynamic_world_mode_v1
+2019,Rivers,state,8,snow_and_ice,7.601,157,dynamic_world_mode_v1
+2020,Ayetoro,city,0,water,157.143,185,dynamic_world_mode_v1
+2020,Ayetoro,city,1,trees,24.928,185,dynamic_world_mode_v1
+2020,Ayetoro,city,2,grass,1.773,185,dynamic_world_mode_v1
+2020,Ayetoro,city,3,flooded_vegetation,5.508,185,dynamic_world_mode_v1
+2020,Ayetoro,city,4,crops,0.667,185,dynamic_world_mode_v1
+2020,Ayetoro,city,5,shrub_and_scrub,3.48,185,dynamic_world_mode_v1
+2020,Ayetoro,city,6,built,3.947,185,dynamic_world_mode_v1
+2020,Ayetoro,city,7,bare,0.074,185,dynamic_world_mode_v1
+2020,Ayetoro,city,8,snow_and_ice,0.179,185,dynamic_world_mode_v1
+2020,Badagry,city,0,water,116.808,185,dynamic_world_mode_v1
+2020,Badagry,city,1,trees,17.784,185,dynamic_world_mode_v1
+2020,Badagry,city,2,grass,1.377,185,dynamic_world_mode_v1
+2020,Badagry,city,3,flooded_vegetation,2.971,185,dynamic_world_mode_v1
+2020,Badagry,city,4,crops,1.887,185,dynamic_world_mode_v1
+2020,Badagry,city,5,shrub_and_scrub,3.117,185,dynamic_world_mode_v1
+2020,Badagry,city,6,built,12.632,185,dynamic_world_mode_v1
+2020,Badagry,city,7,bare,1.731,185,dynamic_world_mode_v1
+2020,Badagry,city,8,snow_and_ice,0.452,185,dynamic_world_mode_v1
+2020,Bonny,city,0,water,126.586,185,dynamic_world_mode_v1
+2020,Bonny,city,1,trees,115.276,185,dynamic_world_mode_v1
+2020,Bonny,city,2,grass,1.047,185,dynamic_world_mode_v1
+2020,Bonny,city,3,flooded_vegetation,13.617,185,dynamic_world_mode_v1
+2020,Bonny,city,4,crops,0.351,185,dynamic_world_mode_v1
+2020,Bonny,city,5,shrub_and_scrub,2.343,185,dynamic_world_mode_v1
+2020,Bonny,city,6,built,14.543,185,dynamic_world_mode_v1
+2020,Bonny,city,7,bare,1.843,185,dynamic_world_mode_v1
+2020,Bonny,city,8,snow_and_ice,0.393,185,dynamic_world_mode_v1
+2020,Brass,city,0,water,139.417,185,dynamic_world_mode_v1
+2020,Brass,city,1,trees,75.335,185,dynamic_world_mode_v1
+2020,Brass,city,2,grass,0.078,185,dynamic_world_mode_v1
+2020,Brass,city,3,flooded_vegetation,2.576,185,dynamic_world_mode_v1
+2020,Brass,city,4,crops,0.415,185,dynamic_world_mode_v1
+2020,Brass,city,5,shrub_and_scrub,0.498,185,dynamic_world_mode_v1
+2020,Brass,city,6,built,5.025,185,dynamic_world_mode_v1
+2020,Brass,city,7,bare,0.684,185,dynamic_world_mode_v1
+2020,Brass,city,8,snow_and_ice,0.187,185,dynamic_world_mode_v1
+2020,Burutu,city,0,water,45.977,185,dynamic_world_mode_v1
+2020,Burutu,city,1,trees,23.922,185,dynamic_world_mode_v1
+2020,Burutu,city,2,grass,0.464,185,dynamic_world_mode_v1
+2020,Burutu,city,3,flooded_vegetation,5.6,185,dynamic_world_mode_v1
+2020,Burutu,city,4,crops,0.233,185,dynamic_world_mode_v1
+2020,Burutu,city,5,shrub_and_scrub,0.0,185,dynamic_world_mode_v1
+2020,Burutu,city,6,built,0.089,185,dynamic_world_mode_v1
+2020,Burutu,city,7,bare,0.909,185,dynamic_world_mode_v1
+2020,Burutu,city,8,snow_and_ice,0.114,185,dynamic_world_mode_v1
+2020,Calabar,city,0,water,4.378,185,dynamic_world_mode_v1
+2020,Calabar,city,1,trees,12.421,185,dynamic_world_mode_v1
+2020,Calabar,city,2,grass,0.021,185,dynamic_world_mode_v1
+2020,Calabar,city,3,flooded_vegetation,0.36,185,dynamic_world_mode_v1
+2020,Calabar,city,4,crops,0.06,185,dynamic_world_mode_v1
+2020,Calabar,city,5,shrub_and_scrub,0.06,185,dynamic_world_mode_v1
+2020,Calabar,city,6,built,0.295,185,dynamic_world_mode_v1
+2020,Calabar,city,7,bare,0.049,185,dynamic_world_mode_v1
+2020,Calabar,city,8,snow_and_ice,0.068,185,dynamic_world_mode_v1
+2020,Eket,city,0,water,0.0,185,dynamic_world_mode_v1
+2020,Eket,city,1,trees,0.498,185,dynamic_world_mode_v1
+2020,Eket,city,2,grass,0.007,185,dynamic_world_mode_v1
+2020,Eket,city,3,flooded_vegetation,0.0,185,dynamic_world_mode_v1
+2020,Eket,city,4,crops,0.004,185,dynamic_world_mode_v1
+2020,Eket,city,5,shrub_and_scrub,0.005,185,dynamic_world_mode_v1
+2020,Eket,city,6,built,0.477,185,dynamic_world_mode_v1
+2020,Eket,city,7,bare,0.0,185,dynamic_world_mode_v1
+2020,Eket,city,8,snow_and_ice,0.0,185,dynamic_world_mode_v1
+2020,Epe,city,0,water,9.477,185,dynamic_world_mode_v1
+2020,Epe,city,1,trees,16.019,185,dynamic_world_mode_v1
+2020,Epe,city,2,grass,0.858,185,dynamic_world_mode_v1
+2020,Epe,city,3,flooded_vegetation,0.011,185,dynamic_world_mode_v1
+2020,Epe,city,4,crops,0.461,185,dynamic_world_mode_v1
+2020,Epe,city,5,shrub_and_scrub,0.091,185,dynamic_world_mode_v1
+2020,Epe,city,6,built,3.89,185,dynamic_world_mode_v1
+2020,Epe,city,7,bare,0.132,185,dynamic_world_mode_v1
+2020,Epe,city,8,snow_and_ice,0.297,185,dynamic_world_mode_v1
+2020,Ibeno,city,0,water,71.495,185,dynamic_world_mode_v1
+2020,Ibeno,city,1,trees,0.0,185,dynamic_world_mode_v1
+2020,Ibeno,city,2,grass,0.0,185,dynamic_world_mode_v1
+2020,Ibeno,city,3,flooded_vegetation,0.0,185,dynamic_world_mode_v1
+2020,Ibeno,city,4,crops,0.0,185,dynamic_world_mode_v1
+2020,Ibeno,city,5,shrub_and_scrub,0.0,185,dynamic_world_mode_v1
+2020,Ibeno,city,6,built,0.0,185,dynamic_world_mode_v1
+2020,Ibeno,city,7,bare,0.056,185,dynamic_world_mode_v1
+2020,Ibeno,city,8,snow_and_ice,0.003,185,dynamic_world_mode_v1
+2020,Igbokoda,city,0,water,0.138,185,dynamic_world_mode_v1
+2020,Igbokoda,city,1,trees,21.659,185,dynamic_world_mode_v1
+2020,Igbokoda,city,2,grass,0.369,185,dynamic_world_mode_v1
+2020,Igbokoda,city,3,flooded_vegetation,0.033,185,dynamic_world_mode_v1
+2020,Igbokoda,city,4,crops,0.085,185,dynamic_world_mode_v1
+2020,Igbokoda,city,5,shrub_and_scrub,0.427,185,dynamic_world_mode_v1
+2020,Igbokoda,city,6,built,0.193,185,dynamic_world_mode_v1
+2020,Igbokoda,city,7,bare,0.047,185,dynamic_world_mode_v1
+2020,Igbokoda,city,8,snow_and_ice,0.167,185,dynamic_world_mode_v1
+2020,Lagos Island,city,0,water,91.843,185,dynamic_world_mode_v1
+2020,Lagos Island,city,1,trees,6.869,185,dynamic_world_mode_v1
+2020,Lagos Island,city,2,grass,0.147,185,dynamic_world_mode_v1
+2020,Lagos Island,city,3,flooded_vegetation,1.555,185,dynamic_world_mode_v1
+2020,Lagos Island,city,4,crops,0.514,185,dynamic_world_mode_v1
+2020,Lagos Island,city,5,shrub_and_scrub,0.87,185,dynamic_world_mode_v1
+2020,Lagos Island,city,6,built,18.211,185,dynamic_world_mode_v1
+2020,Lagos Island,city,7,bare,9.998,185,dynamic_world_mode_v1
+2020,Lagos Island,city,8,snow_and_ice,0.012,185,dynamic_world_mode_v1
+2020,Lekki,city,0,water,106.22,185,dynamic_world_mode_v1
+2020,Lekki,city,1,trees,13.1,185,dynamic_world_mode_v1
+2020,Lekki,city,2,grass,0.32,185,dynamic_world_mode_v1
+2020,Lekki,city,3,flooded_vegetation,1.094,185,dynamic_world_mode_v1
+2020,Lekki,city,4,crops,2.093,185,dynamic_world_mode_v1
+2020,Lekki,city,5,shrub_and_scrub,0.103,185,dynamic_world_mode_v1
+2020,Lekki,city,6,built,20.574,185,dynamic_world_mode_v1
+2020,Lekki,city,7,bare,3.346,185,dynamic_world_mode_v1
+2020,Lekki,city,8,snow_and_ice,0.049,185,dynamic_world_mode_v1
+2020,Oron,city,0,water,40.686,185,dynamic_world_mode_v1
+2020,Oron,city,1,trees,10.421,185,dynamic_world_mode_v1
+2020,Oron,city,2,grass,0.0,185,dynamic_world_mode_v1
+2020,Oron,city,3,flooded_vegetation,0.026,185,dynamic_world_mode_v1
+2020,Oron,city,4,crops,0.0,185,dynamic_world_mode_v1
+2020,Oron,city,5,shrub_and_scrub,0.0,185,dynamic_world_mode_v1
+2020,Oron,city,6,built,0.036,185,dynamic_world_mode_v1
+2020,Oron,city,7,bare,0.193,185,dynamic_world_mode_v1
+2020,Oron,city,8,snow_and_ice,0.028,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,0,water,5.211,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,1,trees,15.872,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,2,grass,0.27,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,3,flooded_vegetation,1.486,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,4,crops,0.881,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,5,shrub_and_scrub,1.001,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,6,built,23.124,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,7,bare,1.183,185,dynamic_world_mode_v1
+2020,Port Harcourt,city,8,snow_and_ice,0.108,185,dynamic_world_mode_v1
+2020,Warri,city,0,water,1.738,185,dynamic_world_mode_v1
+2020,Warri,city,1,trees,11.435,185,dynamic_world_mode_v1
+2020,Warri,city,2,grass,0.35,185,dynamic_world_mode_v1
+2020,Warri,city,3,flooded_vegetation,1.302,185,dynamic_world_mode_v1
+2020,Warri,city,4,crops,0.816,185,dynamic_world_mode_v1
+2020,Warri,city,5,shrub_and_scrub,0.334,185,dynamic_world_mode_v1
+2020,Warri,city,6,built,9.876,185,dynamic_world_mode_v1
+2020,Warri,city,7,bare,0.296,185,dynamic_world_mode_v1
+2020,Warri,city,8,snow_and_ice,0.128,185,dynamic_world_mode_v1
+2020,Yenagoa,city,0,water,0.055,185,dynamic_world_mode_v1
+2020,Yenagoa,city,1,trees,2.163,185,dynamic_world_mode_v1
+2020,Yenagoa,city,2,grass,0.041,185,dynamic_world_mode_v1
+2020,Yenagoa,city,3,flooded_vegetation,0.0,185,dynamic_world_mode_v1
+2020,Yenagoa,city,4,crops,0.032,185,dynamic_world_mode_v1
+2020,Yenagoa,city,5,shrub_and_scrub,0.036,185,dynamic_world_mode_v1
+2020,Yenagoa,city,6,built,0.71,185,dynamic_world_mode_v1
+2020,Yenagoa,city,7,bare,0.008,185,dynamic_world_mode_v1
+2020,Yenagoa,city,8,snow_and_ice,0.001,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,0,water,63.063,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,1,trees,337.613,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,2,grass,4.611,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,3,flooded_vegetation,3.953,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,4,crops,9.677,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,5,shrub_and_scrub,24.391,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,6,built,33.344,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,7,bare,1.37,185,dynamic_world_mode_v1
+2020,Akwa Ibom,state,8,snow_and_ice,3.288,185,dynamic_world_mode_v1
+2020,Bayelsa,state,0,water,186.279,185,dynamic_world_mode_v1
+2020,Bayelsa,state,1,trees,637.389,185,dynamic_world_mode_v1
+2020,Bayelsa,state,2,grass,1.614,185,dynamic_world_mode_v1
+2020,Bayelsa,state,3,flooded_vegetation,46.516,185,dynamic_world_mode_v1
+2020,Bayelsa,state,4,crops,3.679,185,dynamic_world_mode_v1
+2020,Bayelsa,state,5,shrub_and_scrub,2.177,185,dynamic_world_mode_v1
+2020,Bayelsa,state,6,built,14.889,185,dynamic_world_mode_v1
+2020,Bayelsa,state,7,bare,7.403,185,dynamic_world_mode_v1
+2020,Bayelsa,state,8,snow_and_ice,4.623,185,dynamic_world_mode_v1
+2020,Cross River,state,0,water,85.553,185,dynamic_world_mode_v1
+2020,Cross River,state,1,trees,6447.053,185,dynamic_world_mode_v1
+2020,Cross River,state,2,grass,34.388,185,dynamic_world_mode_v1
+2020,Cross River,state,3,flooded_vegetation,13.315,185,dynamic_world_mode_v1
+2020,Cross River,state,4,crops,63.891,185,dynamic_world_mode_v1
+2020,Cross River,state,5,shrub_and_scrub,458.968,185,dynamic_world_mode_v1
+2020,Cross River,state,6,built,202.567,185,dynamic_world_mode_v1
+2020,Cross River,state,7,bare,7.643,185,dynamic_world_mode_v1
+2020,Cross River,state,8,snow_and_ice,14.177,185,dynamic_world_mode_v1
+2020,Delta,state,0,water,414.114,185,dynamic_world_mode_v1
+2020,Delta,state,1,trees,1696.851,185,dynamic_world_mode_v1
+2020,Delta,state,2,grass,33.033,185,dynamic_world_mode_v1
+2020,Delta,state,3,flooded_vegetation,181.896,185,dynamic_world_mode_v1
+2020,Delta,state,4,crops,124.089,185,dynamic_world_mode_v1
+2020,Delta,state,5,shrub_and_scrub,68.638,185,dynamic_world_mode_v1
+2020,Delta,state,6,built,178.277,185,dynamic_world_mode_v1
+2020,Delta,state,7,bare,18.526,185,dynamic_world_mode_v1
+2020,Delta,state,8,snow_and_ice,15.518,185,dynamic_world_mode_v1
+2020,Lagos,state,0,water,466.383,185,dynamic_world_mode_v1
+2020,Lagos,state,1,trees,256.844,185,dynamic_world_mode_v1
+2020,Lagos,state,2,grass,9.956,185,dynamic_world_mode_v1
+2020,Lagos,state,3,flooded_vegetation,24.791,185,dynamic_world_mode_v1
+2020,Lagos,state,4,crops,18.102,185,dynamic_world_mode_v1
+2020,Lagos,state,5,shrub_and_scrub,16.449,185,dynamic_world_mode_v1
+2020,Lagos,state,6,built,130.602,185,dynamic_world_mode_v1
+2020,Lagos,state,7,bare,27.43,185,dynamic_world_mode_v1
+2020,Lagos,state,8,snow_and_ice,2.848,185,dynamic_world_mode_v1
+2020,Ogun,state,0,water,22.292,185,dynamic_world_mode_v1
+2020,Ogun,state,1,trees,2040.139,185,dynamic_world_mode_v1
+2020,Ogun,state,2,grass,109.977,185,dynamic_world_mode_v1
+2020,Ogun,state,3,flooded_vegetation,2.404,185,dynamic_world_mode_v1
+2020,Ogun,state,4,crops,115.475,185,dynamic_world_mode_v1
+2020,Ogun,state,5,shrub_and_scrub,403.09,185,dynamic_world_mode_v1
+2020,Ogun,state,6,built,103.326,185,dynamic_world_mode_v1
+2020,Ogun,state,7,bare,4.83,185,dynamic_world_mode_v1
+2020,Ogun,state,8,snow_and_ice,10.091,185,dynamic_world_mode_v1
+2020,Ondo,state,0,water,88.141,185,dynamic_world_mode_v1
+2020,Ondo,state,1,trees,8015.829,185,dynamic_world_mode_v1
+2020,Ondo,state,2,grass,71.064,185,dynamic_world_mode_v1
+2020,Ondo,state,3,flooded_vegetation,62.538,185,dynamic_world_mode_v1
+2020,Ondo,state,4,crops,80.993,185,dynamic_world_mode_v1
+2020,Ondo,state,5,shrub_and_scrub,229.602,185,dynamic_world_mode_v1
+2020,Ondo,state,6,built,505.83,185,dynamic_world_mode_v1
+2020,Ondo,state,7,bare,8.356,185,dynamic_world_mode_v1
+2020,Ondo,state,8,snow_and_ice,28.35,185,dynamic_world_mode_v1
+2020,Rivers,state,0,water,344.97,185,dynamic_world_mode_v1
+2020,Rivers,state,1,trees,1571.628,185,dynamic_world_mode_v1
+2020,Rivers,state,2,grass,19.432,185,dynamic_world_mode_v1
+2020,Rivers,state,3,flooded_vegetation,117.174,185,dynamic_world_mode_v1
+2020,Rivers,state,4,crops,16.049,185,dynamic_world_mode_v1
+2020,Rivers,state,5,shrub_and_scrub,36.583,185,dynamic_world_mode_v1
+2020,Rivers,state,6,built,165.671,185,dynamic_world_mode_v1
+2020,Rivers,state,7,bare,40.914,185,dynamic_world_mode_v1
+2020,Rivers,state,8,snow_and_ice,14.602,185,dynamic_world_mode_v1
+2021,Ayetoro,city,0,water,158.154,209,dynamic_world_mode_v1
+2021,Ayetoro,city,1,trees,75.608,209,dynamic_world_mode_v1
+2021,Ayetoro,city,2,grass,2.45,209,dynamic_world_mode_v1
+2021,Ayetoro,city,3,flooded_vegetation,5.073,209,dynamic_world_mode_v1
+2021,Ayetoro,city,4,crops,1.534,209,dynamic_world_mode_v1
+2021,Ayetoro,city,5,shrub_and_scrub,4.138,209,dynamic_world_mode_v1
+2021,Ayetoro,city,6,built,5.225,209,dynamic_world_mode_v1
+2021,Ayetoro,city,7,bare,0.368,209,dynamic_world_mode_v1
+2021,Ayetoro,city,8,snow_and_ice,0.256,209,dynamic_world_mode_v1
+2021,Badagry,city,0,water,124.288,209,dynamic_world_mode_v1
+2021,Badagry,city,1,trees,62.97,209,dynamic_world_mode_v1
+2021,Badagry,city,2,grass,2.793,209,dynamic_world_mode_v1
+2021,Badagry,city,3,flooded_vegetation,3.101,209,dynamic_world_mode_v1
+2021,Badagry,city,4,crops,2.536,209,dynamic_world_mode_v1
+2021,Badagry,city,5,shrub_and_scrub,7.625,209,dynamic_world_mode_v1
+2021,Badagry,city,6,built,40.558,209,dynamic_world_mode_v1
+2021,Badagry,city,7,bare,1.907,209,dynamic_world_mode_v1
+2021,Badagry,city,8,snow_and_ice,0.207,209,dynamic_world_mode_v1
+2021,Bonny,city,0,water,119.359,209,dynamic_world_mode_v1
+2021,Bonny,city,1,trees,51.099,209,dynamic_world_mode_v1
+2021,Bonny,city,2,grass,0.135,209,dynamic_world_mode_v1
+2021,Bonny,city,3,flooded_vegetation,10.206,209,dynamic_world_mode_v1
+2021,Bonny,city,4,crops,0.52,209,dynamic_world_mode_v1
+2021,Bonny,city,5,shrub_and_scrub,0.726,209,dynamic_world_mode_v1
+2021,Bonny,city,6,built,4.741,209,dynamic_world_mode_v1
+2021,Bonny,city,7,bare,3.39,209,dynamic_world_mode_v1
+2021,Bonny,city,8,snow_and_ice,1.472,209,dynamic_world_mode_v1
+2021,Brass,city,0,water,127.268,209,dynamic_world_mode_v1
+2021,Brass,city,1,trees,25.381,209,dynamic_world_mode_v1
+2021,Brass,city,2,grass,0.008,209,dynamic_world_mode_v1
+2021,Brass,city,3,flooded_vegetation,0.472,209,dynamic_world_mode_v1
+2021,Brass,city,4,crops,5.217,209,dynamic_world_mode_v1
+2021,Brass,city,5,shrub_and_scrub,0.035,209,dynamic_world_mode_v1
+2021,Brass,city,6,built,4.112,209,dynamic_world_mode_v1
+2021,Brass,city,7,bare,0.554,209,dynamic_world_mode_v1
+2021,Brass,city,8,snow_and_ice,0.643,209,dynamic_world_mode_v1
+2021,Burutu,city,0,water,67.973,209,dynamic_world_mode_v1
+2021,Burutu,city,1,trees,64.351,209,dynamic_world_mode_v1
+2021,Burutu,city,2,grass,0.099,209,dynamic_world_mode_v1
+2021,Burutu,city,3,flooded_vegetation,9.683,209,dynamic_world_mode_v1
+2021,Burutu,city,4,crops,0.048,209,dynamic_world_mode_v1
+2021,Burutu,city,5,shrub_and_scrub,0.065,209,dynamic_world_mode_v1
+2021,Burutu,city,6,built,0.812,209,dynamic_world_mode_v1
+2021,Burutu,city,7,bare,0.563,209,dynamic_world_mode_v1
+2021,Burutu,city,8,snow_and_ice,0.377,209,dynamic_world_mode_v1
+2021,Calabar,city,0,water,1.574,209,dynamic_world_mode_v1
+2021,Calabar,city,1,trees,7.425,209,dynamic_world_mode_v1
+2021,Calabar,city,2,grass,0.044,209,dynamic_world_mode_v1
+2021,Calabar,city,3,flooded_vegetation,0.334,209,dynamic_world_mode_v1
+2021,Calabar,city,4,crops,0.384,209,dynamic_world_mode_v1
+2021,Calabar,city,5,shrub_and_scrub,0.06,209,dynamic_world_mode_v1
+2021,Calabar,city,6,built,2.034,209,dynamic_world_mode_v1
+2021,Calabar,city,7,bare,0.419,209,dynamic_world_mode_v1
+2021,Calabar,city,8,snow_and_ice,0.155,209,dynamic_world_mode_v1
+2021,Eket,city,0,water,1.748,209,dynamic_world_mode_v1
+2021,Eket,city,1,trees,14.255,209,dynamic_world_mode_v1
+2021,Eket,city,2,grass,0.048,209,dynamic_world_mode_v1
+2021,Eket,city,3,flooded_vegetation,0.093,209,dynamic_world_mode_v1
+2021,Eket,city,4,crops,0.026,209,dynamic_world_mode_v1
+2021,Eket,city,5,shrub_and_scrub,0.277,209,dynamic_world_mode_v1
+2021,Eket,city,6,built,1.194,209,dynamic_world_mode_v1
+2021,Eket,city,7,bare,0.163,209,dynamic_world_mode_v1
+2021,Eket,city,8,snow_and_ice,0.175,209,dynamic_world_mode_v1
+2021,Epe,city,0,water,18.606,209,dynamic_world_mode_v1
+2021,Epe,city,1,trees,64.994,209,dynamic_world_mode_v1
+2021,Epe,city,2,grass,1.061,209,dynamic_world_mode_v1
+2021,Epe,city,3,flooded_vegetation,0.093,209,dynamic_world_mode_v1
+2021,Epe,city,4,crops,1.486,209,dynamic_world_mode_v1
+2021,Epe,city,5,shrub_and_scrub,0.723,209,dynamic_world_mode_v1
+2021,Epe,city,6,built,13.597,209,dynamic_world_mode_v1
+2021,Epe,city,7,bare,0.34,209,dynamic_world_mode_v1
+2021,Epe,city,8,snow_and_ice,0.38,209,dynamic_world_mode_v1
+2021,Ibeno,city,0,water,117.58,209,dynamic_world_mode_v1
+2021,Ibeno,city,1,trees,58.116,209,dynamic_world_mode_v1
+2021,Ibeno,city,2,grass,1.159,209,dynamic_world_mode_v1
+2021,Ibeno,city,3,flooded_vegetation,1.975,209,dynamic_world_mode_v1
+2021,Ibeno,city,4,crops,0.902,209,dynamic_world_mode_v1
+2021,Ibeno,city,5,shrub_and_scrub,2.455,209,dynamic_world_mode_v1
+2021,Ibeno,city,6,built,5.287,209,dynamic_world_mode_v1
+2021,Ibeno,city,7,bare,0.767,209,dynamic_world_mode_v1
+2021,Ibeno,city,8,snow_and_ice,0.196,209,dynamic_world_mode_v1
+2021,Igbokoda,city,0,water,0.662,209,dynamic_world_mode_v1
+2021,Igbokoda,city,1,trees,29.127,209,dynamic_world_mode_v1
+2021,Igbokoda,city,2,grass,1.436,209,dynamic_world_mode_v1
+2021,Igbokoda,city,3,flooded_vegetation,0.302,209,dynamic_world_mode_v1
+2021,Igbokoda,city,4,crops,0.746,209,dynamic_world_mode_v1
+2021,Igbokoda,city,5,shrub_and_scrub,0.272,209,dynamic_world_mode_v1
+2021,Igbokoda,city,6,built,3.195,209,dynamic_world_mode_v1
+2021,Igbokoda,city,7,bare,0.078,209,dynamic_world_mode_v1
+2021,Igbokoda,city,8,snow_and_ice,0.401,209,dynamic_world_mode_v1
+2021,Lagos Island,city,0,water,143.827,209,dynamic_world_mode_v1
+2021,Lagos Island,city,1,trees,9.923,209,dynamic_world_mode_v1
+2021,Lagos Island,city,2,grass,0.475,209,dynamic_world_mode_v1
+2021,Lagos Island,city,3,flooded_vegetation,1.985,209,dynamic_world_mode_v1
+2021,Lagos Island,city,4,crops,0.956,209,dynamic_world_mode_v1
+2021,Lagos Island,city,5,shrub_and_scrub,2.444,209,dynamic_world_mode_v1
+2021,Lagos Island,city,6,built,99.838,209,dynamic_world_mode_v1
+2021,Lagos Island,city,7,bare,8.927,209,dynamic_world_mode_v1
+2021,Lagos Island,city,8,snow_and_ice,0.0,209,dynamic_world_mode_v1
+2021,Lekki,city,0,water,135.431,209,dynamic_world_mode_v1
+2021,Lekki,city,1,trees,26.456,209,dynamic_world_mode_v1
+2021,Lekki,city,2,grass,0.704,209,dynamic_world_mode_v1
+2021,Lekki,city,3,flooded_vegetation,1.793,209,dynamic_world_mode_v1
+2021,Lekki,city,4,crops,0.909,209,dynamic_world_mode_v1
+2021,Lekki,city,5,shrub_and_scrub,1.345,209,dynamic_world_mode_v1
+2021,Lekki,city,6,built,75.879,209,dynamic_world_mode_v1
+2021,Lekki,city,7,bare,4.434,209,dynamic_world_mode_v1
+2021,Lekki,city,8,snow_and_ice,0.224,209,dynamic_world_mode_v1
+2021,Oron,city,0,water,6.145,209,dynamic_world_mode_v1
+2021,Oron,city,1,trees,0.825,209,dynamic_world_mode_v1
+2021,Oron,city,2,grass,0.0,209,dynamic_world_mode_v1
+2021,Oron,city,3,flooded_vegetation,0.004,209,dynamic_world_mode_v1
+2021,Oron,city,4,crops,0.141,209,dynamic_world_mode_v1
+2021,Oron,city,5,shrub_and_scrub,0.004,209,dynamic_world_mode_v1
+2021,Oron,city,6,built,0.094,209,dynamic_world_mode_v1
+2021,Oron,city,7,bare,0.305,209,dynamic_world_mode_v1
+2021,Oron,city,8,snow_and_ice,0.03,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,0,water,26.872,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,1,trees,27.625,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,2,grass,0.449,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,3,flooded_vegetation,5.416,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,4,crops,4.949,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,5,shrub_and_scrub,3.388,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,6,built,60.836,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,7,bare,8.768,209,dynamic_world_mode_v1
+2021,Port Harcourt,city,8,snow_and_ice,1.149,209,dynamic_world_mode_v1
+2021,Warri,city,0,water,19.019,209,dynamic_world_mode_v1
+2021,Warri,city,1,trees,111.2,209,dynamic_world_mode_v1
+2021,Warri,city,2,grass,2.025,209,dynamic_world_mode_v1
+2021,Warri,city,3,flooded_vegetation,24.015,209,dynamic_world_mode_v1
+2021,Warri,city,4,crops,4.843,209,dynamic_world_mode_v1
+2021,Warri,city,5,shrub_and_scrub,1.58,209,dynamic_world_mode_v1
+2021,Warri,city,6,built,84.928,209,dynamic_world_mode_v1
+2021,Warri,city,7,bare,1.049,209,dynamic_world_mode_v1
+2021,Warri,city,8,snow_and_ice,0.098,209,dynamic_world_mode_v1
+2021,Yenagoa,city,0,water,0.227,209,dynamic_world_mode_v1
+2021,Yenagoa,city,1,trees,1.592,209,dynamic_world_mode_v1
+2021,Yenagoa,city,2,grass,0.02,209,dynamic_world_mode_v1
+2021,Yenagoa,city,3,flooded_vegetation,0.019,209,dynamic_world_mode_v1
+2021,Yenagoa,city,4,crops,0.177,209,dynamic_world_mode_v1
+2021,Yenagoa,city,5,shrub_and_scrub,0.018,209,dynamic_world_mode_v1
+2021,Yenagoa,city,6,built,0.184,209,dynamic_world_mode_v1
+2021,Yenagoa,city,7,bare,0.026,209,dynamic_world_mode_v1
+2021,Yenagoa,city,8,snow_and_ice,0.008,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,0,water,44.349,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,1,trees,1080.759,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,2,grass,13.897,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,3,flooded_vegetation,9.932,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,4,crops,48.844,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,5,shrub_and_scrub,45.709,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,6,built,184.858,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,7,bare,9.486,209,dynamic_world_mode_v1
+2021,Akwa Ibom,state,8,snow_and_ice,3.793,209,dynamic_world_mode_v1
+2021,Bayelsa,state,0,water,259.224,209,dynamic_world_mode_v1
+2021,Bayelsa,state,1,trees,916.073,209,dynamic_world_mode_v1
+2021,Bayelsa,state,2,grass,3.987,209,dynamic_world_mode_v1
+2021,Bayelsa,state,3,flooded_vegetation,104.745,209,dynamic_world_mode_v1
+2021,Bayelsa,state,4,crops,12.787,209,dynamic_world_mode_v1
+2021,Bayelsa,state,5,shrub_and_scrub,2.517,209,dynamic_world_mode_v1
+2021,Bayelsa,state,6,built,15.54,209,dynamic_world_mode_v1
+2021,Bayelsa,state,7,bare,13.384,209,dynamic_world_mode_v1
+2021,Bayelsa,state,8,snow_and_ice,8.297,209,dynamic_world_mode_v1
+2021,Cross River,state,0,water,68.449,209,dynamic_world_mode_v1
+2021,Cross River,state,1,trees,5719.772,209,dynamic_world_mode_v1
+2021,Cross River,state,2,grass,56.415,209,dynamic_world_mode_v1
+2021,Cross River,state,3,flooded_vegetation,15.056,209,dynamic_world_mode_v1
+2021,Cross River,state,4,crops,119.001,209,dynamic_world_mode_v1
+2021,Cross River,state,5,shrub_and_scrub,202.153,209,dynamic_world_mode_v1
+2021,Cross River,state,6,built,170.796,209,dynamic_world_mode_v1
+2021,Cross River,state,7,bare,47.153,209,dynamic_world_mode_v1
+2021,Cross River,state,8,snow_and_ice,27.618,209,dynamic_world_mode_v1
+2021,Delta,state,0,water,650.025,209,dynamic_world_mode_v1
+2021,Delta,state,1,trees,5712.458,209,dynamic_world_mode_v1
+2021,Delta,state,2,grass,135.851,209,dynamic_world_mode_v1
+2021,Delta,state,3,flooded_vegetation,355.882,209,dynamic_world_mode_v1
+2021,Delta,state,4,crops,224.907,209,dynamic_world_mode_v1
+2021,Delta,state,5,shrub_and_scrub,297.862,209,dynamic_world_mode_v1
+2021,Delta,state,6,built,565.855,209,dynamic_world_mode_v1
+2021,Delta,state,7,bare,27.845,209,dynamic_world_mode_v1
+2021,Delta,state,8,snow_and_ice,22.489,209,dynamic_world_mode_v1
+2021,Lagos,state,0,water,655.14,209,dynamic_world_mode_v1
+2021,Lagos,state,1,trees,744.652,209,dynamic_world_mode_v1
+2021,Lagos,state,2,grass,20.012,209,dynamic_world_mode_v1
+2021,Lagos,state,3,flooded_vegetation,42.403,209,dynamic_world_mode_v1
+2021,Lagos,state,4,crops,25.358,209,dynamic_world_mode_v1
+2021,Lagos,state,5,shrub_and_scrub,55.157,209,dynamic_world_mode_v1
+2021,Lagos,state,6,built,515.038,209,dynamic_world_mode_v1
+2021,Lagos,state,7,bare,26.678,209,dynamic_world_mode_v1
+2021,Lagos,state,8,snow_and_ice,3.007,209,dynamic_world_mode_v1
+2021,Ogun,state,0,water,48.968,209,dynamic_world_mode_v1
+2021,Ogun,state,1,trees,2883.67,209,dynamic_world_mode_v1
+2021,Ogun,state,2,grass,386.133,209,dynamic_world_mode_v1
+2021,Ogun,state,3,flooded_vegetation,3.522,209,dynamic_world_mode_v1
+2021,Ogun,state,4,crops,656.406,209,dynamic_world_mode_v1
+2021,Ogun,state,5,shrub_and_scrub,83.147,209,dynamic_world_mode_v1
+2021,Ogun,state,6,built,335.71,209,dynamic_world_mode_v1
+2021,Ogun,state,7,bare,6.684,209,dynamic_world_mode_v1
+2021,Ogun,state,8,snow_and_ice,21.011,209,dynamic_world_mode_v1
+2021,Ondo,state,0,water,178.817,209,dynamic_world_mode_v1
+2021,Ondo,state,1,trees,9170.031,209,dynamic_world_mode_v1
+2021,Ondo,state,2,grass,96.684,209,dynamic_world_mode_v1
+2021,Ondo,state,3,flooded_vegetation,67.359,209,dynamic_world_mode_v1
+2021,Ondo,state,4,crops,230.752,209,dynamic_world_mode_v1
+2021,Ondo,state,5,shrub_and_scrub,206.593,209,dynamic_world_mode_v1
+2021,Ondo,state,6,built,519.919,209,dynamic_world_mode_v1
+2021,Ondo,state,7,bare,20.272,209,dynamic_world_mode_v1
+2021,Ondo,state,8,snow_and_ice,35.915,209,dynamic_world_mode_v1
+2021,Rivers,state,0,water,648.691,209,dynamic_world_mode_v1
+2021,Rivers,state,1,trees,3614.923,209,dynamic_world_mode_v1
+2021,Rivers,state,2,grass,17.348,209,dynamic_world_mode_v1
+2021,Rivers,state,3,flooded_vegetation,146.919,209,dynamic_world_mode_v1
+2021,Rivers,state,4,crops,163.381,209,dynamic_world_mode_v1
+2021,Rivers,state,5,shrub_and_scrub,68.481,209,dynamic_world_mode_v1
+2021,Rivers,state,6,built,309.106,209,dynamic_world_mode_v1
+2021,Rivers,state,7,bare,64.83,209,dynamic_world_mode_v1
+2021,Rivers,state,8,snow_and_ice,34.908,209,dynamic_world_mode_v1
+2022,Ayetoro,city,0,water,159.45,221,dynamic_world_mode_v1
+2022,Ayetoro,city,1,trees,40.104,221,dynamic_world_mode_v1
+2022,Ayetoro,city,2,grass,3.044,221,dynamic_world_mode_v1
+2022,Ayetoro,city,3,flooded_vegetation,9.158,221,dynamic_world_mode_v1
+2022,Ayetoro,city,4,crops,1.429,221,dynamic_world_mode_v1
+2022,Ayetoro,city,5,shrub_and_scrub,2.313,221,dynamic_world_mode_v1
+2022,Ayetoro,city,6,built,3.852,221,dynamic_world_mode_v1
+2022,Ayetoro,city,7,bare,0.181,221,dynamic_world_mode_v1
+2022,Ayetoro,city,8,snow_and_ice,0.116,221,dynamic_world_mode_v1
+2022,Badagry,city,0,water,122.455,221,dynamic_world_mode_v1
+2022,Badagry,city,1,trees,46.311,221,dynamic_world_mode_v1
+2022,Badagry,city,2,grass,2.741,221,dynamic_world_mode_v1
+2022,Badagry,city,3,flooded_vegetation,3.107,221,dynamic_world_mode_v1
+2022,Badagry,city,4,crops,3.762,221,dynamic_world_mode_v1
+2022,Badagry,city,5,shrub_and_scrub,6.35,221,dynamic_world_mode_v1
+2022,Badagry,city,6,built,33.653,221,dynamic_world_mode_v1
+2022,Badagry,city,7,bare,1.395,221,dynamic_world_mode_v1
+2022,Badagry,city,8,snow_and_ice,0.095,221,dynamic_world_mode_v1
+2022,Bonny,city,0,water,122.153,221,dynamic_world_mode_v1
+2022,Bonny,city,1,trees,68.532,221,dynamic_world_mode_v1
+2022,Bonny,city,2,grass,0.332,221,dynamic_world_mode_v1
+2022,Bonny,city,3,flooded_vegetation,7.475,221,dynamic_world_mode_v1
+2022,Bonny,city,4,crops,3.831,221,dynamic_world_mode_v1
+2022,Bonny,city,5,shrub_and_scrub,0.408,221,dynamic_world_mode_v1
+2022,Bonny,city,6,built,6.107,221,dynamic_world_mode_v1
+2022,Bonny,city,7,bare,1.138,221,dynamic_world_mode_v1
+2022,Bonny,city,8,snow_and_ice,1.191,221,dynamic_world_mode_v1
+2022,Brass,city,0,water,105.038,221,dynamic_world_mode_v1
+2022,Brass,city,1,trees,19.627,221,dynamic_world_mode_v1
+2022,Brass,city,2,grass,0.073,221,dynamic_world_mode_v1
+2022,Brass,city,3,flooded_vegetation,1.123,221,dynamic_world_mode_v1
+2022,Brass,city,4,crops,0.179,221,dynamic_world_mode_v1
+2022,Brass,city,5,shrub_and_scrub,0.089,221,dynamic_world_mode_v1
+2022,Brass,city,6,built,1.658,221,dynamic_world_mode_v1
+2022,Brass,city,7,bare,1.721,221,dynamic_world_mode_v1
+2022,Brass,city,8,snow_and_ice,0.243,221,dynamic_world_mode_v1
+2022,Burutu,city,0,water,60.018,221,dynamic_world_mode_v1
+2022,Burutu,city,1,trees,34.73,221,dynamic_world_mode_v1
+2022,Burutu,city,2,grass,0.131,221,dynamic_world_mode_v1
+2022,Burutu,city,3,flooded_vegetation,4.577,221,dynamic_world_mode_v1
+2022,Burutu,city,4,crops,0.005,221,dynamic_world_mode_v1
+2022,Burutu,city,5,shrub_and_scrub,0.08,221,dynamic_world_mode_v1
+2022,Burutu,city,6,built,0.163,221,dynamic_world_mode_v1
+2022,Burutu,city,7,bare,0.684,221,dynamic_world_mode_v1
+2022,Burutu,city,8,snow_and_ice,0.205,221,dynamic_world_mode_v1
+2022,Calabar,city,0,water,7.437,221,dynamic_world_mode_v1
+2022,Calabar,city,1,trees,13.509,221,dynamic_world_mode_v1
+2022,Calabar,city,2,grass,0.004,221,dynamic_world_mode_v1
+2022,Calabar,city,3,flooded_vegetation,0.099,221,dynamic_world_mode_v1
+2022,Calabar,city,4,crops,0.137,221,dynamic_world_mode_v1
+2022,Calabar,city,5,shrub_and_scrub,0.038,221,dynamic_world_mode_v1
+2022,Calabar,city,6,built,2.08,221,dynamic_world_mode_v1
+2022,Calabar,city,7,bare,0.066,221,dynamic_world_mode_v1
+2022,Calabar,city,8,snow_and_ice,0.079,221,dynamic_world_mode_v1
+2022,Eket,city,0,water,1.366,221,dynamic_world_mode_v1
+2022,Eket,city,1,trees,10.266,221,dynamic_world_mode_v1
+2022,Eket,city,2,grass,0.191,221,dynamic_world_mode_v1
+2022,Eket,city,3,flooded_vegetation,0.0,221,dynamic_world_mode_v1
+2022,Eket,city,4,crops,0.679,221,dynamic_world_mode_v1
+2022,Eket,city,5,shrub_and_scrub,0.366,221,dynamic_world_mode_v1
+2022,Eket,city,6,built,1.474,221,dynamic_world_mode_v1
+2022,Eket,city,7,bare,0.028,221,dynamic_world_mode_v1
+2022,Eket,city,8,snow_and_ice,0.172,221,dynamic_world_mode_v1
+2022,Epe,city,0,water,13.445,221,dynamic_world_mode_v1
+2022,Epe,city,1,trees,42.436,221,dynamic_world_mode_v1
+2022,Epe,city,2,grass,1.184,221,dynamic_world_mode_v1
+2022,Epe,city,3,flooded_vegetation,0.129,221,dynamic_world_mode_v1
+2022,Epe,city,4,crops,1.893,221,dynamic_world_mode_v1
+2022,Epe,city,5,shrub_and_scrub,0.825,221,dynamic_world_mode_v1
+2022,Epe,city,6,built,9.094,221,dynamic_world_mode_v1
+2022,Epe,city,7,bare,0.119,221,dynamic_world_mode_v1
+2022,Epe,city,8,snow_and_ice,0.247,221,dynamic_world_mode_v1
+2022,Ibeno,city,0,water,115.704,221,dynamic_world_mode_v1
+2022,Ibeno,city,1,trees,25.635,221,dynamic_world_mode_v1
+2022,Ibeno,city,2,grass,0.703,221,dynamic_world_mode_v1
+2022,Ibeno,city,3,flooded_vegetation,0.41,221,dynamic_world_mode_v1
+2022,Ibeno,city,4,crops,0.411,221,dynamic_world_mode_v1
+2022,Ibeno,city,5,shrub_and_scrub,0.719,221,dynamic_world_mode_v1
+2022,Ibeno,city,6,built,4.546,221,dynamic_world_mode_v1
+2022,Ibeno,city,7,bare,0.809,221,dynamic_world_mode_v1
+2022,Ibeno,city,8,snow_and_ice,0.465,221,dynamic_world_mode_v1
+2022,Igbokoda,city,0,water,1.924,221,dynamic_world_mode_v1
+2022,Igbokoda,city,1,trees,45.75,221,dynamic_world_mode_v1
+2022,Igbokoda,city,2,grass,3.001,221,dynamic_world_mode_v1
+2022,Igbokoda,city,3,flooded_vegetation,1.702,221,dynamic_world_mode_v1
+2022,Igbokoda,city,4,crops,0.124,221,dynamic_world_mode_v1
+2022,Igbokoda,city,5,shrub_and_scrub,0.857,221,dynamic_world_mode_v1
+2022,Igbokoda,city,6,built,2.207,221,dynamic_world_mode_v1
+2022,Igbokoda,city,7,bare,9.152,221,dynamic_world_mode_v1
+2022,Igbokoda,city,8,snow_and_ice,4.329,221,dynamic_world_mode_v1
+2022,Lagos Island,city,0,water,99.733,221,dynamic_world_mode_v1
+2022,Lagos Island,city,1,trees,8.235,221,dynamic_world_mode_v1
+2022,Lagos Island,city,2,grass,0.436,221,dynamic_world_mode_v1
+2022,Lagos Island,city,3,flooded_vegetation,2.143,221,dynamic_world_mode_v1
+2022,Lagos Island,city,4,crops,0.805,221,dynamic_world_mode_v1
+2022,Lagos Island,city,5,shrub_and_scrub,1.465,221,dynamic_world_mode_v1
+2022,Lagos Island,city,6,built,49.53,221,dynamic_world_mode_v1
+2022,Lagos Island,city,7,bare,9.264,221,dynamic_world_mode_v1
+2022,Lagos Island,city,8,snow_and_ice,0.003,221,dynamic_world_mode_v1
+2022,Lekki,city,0,water,122.123,221,dynamic_world_mode_v1
+2022,Lekki,city,1,trees,14.978,221,dynamic_world_mode_v1
+2022,Lekki,city,2,grass,0.474,221,dynamic_world_mode_v1
+2022,Lekki,city,3,flooded_vegetation,1.163,221,dynamic_world_mode_v1
+2022,Lekki,city,4,crops,1.028,221,dynamic_world_mode_v1
+2022,Lekki,city,5,shrub_and_scrub,0.887,221,dynamic_world_mode_v1
+2022,Lekki,city,6,built,36.863,221,dynamic_world_mode_v1
+2022,Lekki,city,7,bare,2.173,221,dynamic_world_mode_v1
+2022,Lekki,city,8,snow_and_ice,0.093,221,dynamic_world_mode_v1
+2022,Oron,city,0,water,58.822,221,dynamic_world_mode_v1
+2022,Oron,city,1,trees,59.765,221,dynamic_world_mode_v1
+2022,Oron,city,2,grass,0.616,221,dynamic_world_mode_v1
+2022,Oron,city,3,flooded_vegetation,0.274,221,dynamic_world_mode_v1
+2022,Oron,city,4,crops,0.453,221,dynamic_world_mode_v1
+2022,Oron,city,5,shrub_and_scrub,0.218,221,dynamic_world_mode_v1
+2022,Oron,city,6,built,3.68,221,dynamic_world_mode_v1
+2022,Oron,city,7,bare,0.214,221,dynamic_world_mode_v1
+2022,Oron,city,8,snow_and_ice,0.144,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,0,water,6.835,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,1,trees,9.98,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,2,grass,0.15,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,3,flooded_vegetation,0.845,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,4,crops,0.469,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,5,shrub_and_scrub,0.388,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,6,built,13.815,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,7,bare,0.85,221,dynamic_world_mode_v1
+2022,Port Harcourt,city,8,snow_and_ice,0.16,221,dynamic_world_mode_v1
+2022,Warri,city,0,water,9.867,221,dynamic_world_mode_v1
+2022,Warri,city,1,trees,56.559,221,dynamic_world_mode_v1
+2022,Warri,city,2,grass,0.225,221,dynamic_world_mode_v1
+2022,Warri,city,3,flooded_vegetation,10.381,221,dynamic_world_mode_v1
+2022,Warri,city,4,crops,0.944,221,dynamic_world_mode_v1
+2022,Warri,city,5,shrub_and_scrub,0.472,221,dynamic_world_mode_v1
+2022,Warri,city,6,built,11.492,221,dynamic_world_mode_v1
+2022,Warri,city,7,bare,3.305,221,dynamic_world_mode_v1
+2022,Warri,city,8,snow_and_ice,0.271,221,dynamic_world_mode_v1
+2022,Yenagoa,city,0,water,1.619,221,dynamic_world_mode_v1
+2022,Yenagoa,city,1,trees,20.517,221,dynamic_world_mode_v1
+2022,Yenagoa,city,2,grass,0.715,221,dynamic_world_mode_v1
+2022,Yenagoa,city,3,flooded_vegetation,0.374,221,dynamic_world_mode_v1
+2022,Yenagoa,city,4,crops,1.03,221,dynamic_world_mode_v1
+2022,Yenagoa,city,5,shrub_and_scrub,1.811,221,dynamic_world_mode_v1
+2022,Yenagoa,city,6,built,2.939,221,dynamic_world_mode_v1
+2022,Yenagoa,city,7,bare,0.105,221,dynamic_world_mode_v1
+2022,Yenagoa,city,8,snow_and_ice,0.252,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,0,water,92.524,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,1,trees,956.198,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,2,grass,21.66,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,3,flooded_vegetation,13.71,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,4,crops,24.177,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,5,shrub_and_scrub,38.345,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,6,built,108.897,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,7,bare,4.657,221,dynamic_world_mode_v1
+2022,Akwa Ibom,state,8,snow_and_ice,5.554,221,dynamic_world_mode_v1
+2022,Bayelsa,state,0,water,159.172,221,dynamic_world_mode_v1
+2022,Bayelsa,state,1,trees,501.192,221,dynamic_world_mode_v1
+2022,Bayelsa,state,2,grass,2.596,221,dynamic_world_mode_v1
+2022,Bayelsa,state,3,flooded_vegetation,44.134,221,dynamic_world_mode_v1
+2022,Bayelsa,state,4,crops,7.557,221,dynamic_world_mode_v1
+2022,Bayelsa,state,5,shrub_and_scrub,6.057,221,dynamic_world_mode_v1
+2022,Bayelsa,state,6,built,15.268,221,dynamic_world_mode_v1
+2022,Bayelsa,state,7,bare,13.533,221,dynamic_world_mode_v1
+2022,Bayelsa,state,8,snow_and_ice,7.547,221,dynamic_world_mode_v1
+2022,Cross River,state,0,water,185.825,221,dynamic_world_mode_v1
+2022,Cross River,state,1,trees,13558.468,221,dynamic_world_mode_v1
+2022,Cross River,state,2,grass,75.859,221,dynamic_world_mode_v1
+2022,Cross River,state,3,flooded_vegetation,58.672,221,dynamic_world_mode_v1
+2022,Cross River,state,4,crops,45.393,221,dynamic_world_mode_v1
+2022,Cross River,state,5,shrub_and_scrub,783.475,221,dynamic_world_mode_v1
+2022,Cross River,state,6,built,321.711,221,dynamic_world_mode_v1
+2022,Cross River,state,7,bare,7.931,221,dynamic_world_mode_v1
+2022,Cross River,state,8,snow_and_ice,11.703,221,dynamic_world_mode_v1
+2022,Delta,state,0,water,373.861,221,dynamic_world_mode_v1
+2022,Delta,state,1,trees,1144.463,221,dynamic_world_mode_v1
+2022,Delta,state,2,grass,6.615,221,dynamic_world_mode_v1
+2022,Delta,state,3,flooded_vegetation,145.908,221,dynamic_world_mode_v1
+2022,Delta,state,4,crops,35.487,221,dynamic_world_mode_v1
+2022,Delta,state,5,shrub_and_scrub,69.679,221,dynamic_world_mode_v1
+2022,Delta,state,6,built,81.02,221,dynamic_world_mode_v1
+2022,Delta,state,7,bare,71.888,221,dynamic_world_mode_v1
+2022,Delta,state,8,snow_and_ice,19.016,221,dynamic_world_mode_v1
+2022,Lagos,state,0,water,516.215,221,dynamic_world_mode_v1
+2022,Lagos,state,1,trees,432.398,221,dynamic_world_mode_v1
+2022,Lagos,state,2,grass,19.254,221,dynamic_world_mode_v1
+2022,Lagos,state,3,flooded_vegetation,33.426,221,dynamic_world_mode_v1
+2022,Lagos,state,4,crops,27.159,221,dynamic_world_mode_v1
+2022,Lagos,state,5,shrub_and_scrub,39.651,221,dynamic_world_mode_v1
+2022,Lagos,state,6,built,270.202,221,dynamic_world_mode_v1
+2022,Lagos,state,7,bare,19.697,221,dynamic_world_mode_v1
+2022,Lagos,state,8,snow_and_ice,2.546,221,dynamic_world_mode_v1
+2022,Ogun,state,0,water,37.982,221,dynamic_world_mode_v1
+2022,Ogun,state,1,trees,3246.508,221,dynamic_world_mode_v1
+2022,Ogun,state,2,grass,327.142,221,dynamic_world_mode_v1
+2022,Ogun,state,3,flooded_vegetation,8.319,221,dynamic_world_mode_v1
+2022,Ogun,state,4,crops,622.795,221,dynamic_world_mode_v1
+2022,Ogun,state,5,shrub_and_scrub,290.131,221,dynamic_world_mode_v1
+2022,Ogun,state,6,built,339.853,221,dynamic_world_mode_v1
+2022,Ogun,state,7,bare,6.975,221,dynamic_world_mode_v1
+2022,Ogun,state,8,snow_and_ice,14.427,221,dynamic_world_mode_v1
+2022,Ondo,state,0,water,81.969,221,dynamic_world_mode_v1
+2022,Ondo,state,1,trees,3068.601,221,dynamic_world_mode_v1
+2022,Ondo,state,2,grass,24.677,221,dynamic_world_mode_v1
+2022,Ondo,state,3,flooded_vegetation,50.472,221,dynamic_world_mode_v1
+2022,Ondo,state,4,crops,16.288,221,dynamic_world_mode_v1
+2022,Ondo,state,5,shrub_and_scrub,67.697,221,dynamic_world_mode_v1
+2022,Ondo,state,6,built,314.545,221,dynamic_world_mode_v1
+2022,Ondo,state,7,bare,19.934,221,dynamic_world_mode_v1
+2022,Ondo,state,8,snow_and_ice,21.659,221,dynamic_world_mode_v1
+2022,Rivers,state,0,water,594.355,221,dynamic_world_mode_v1
+2022,Rivers,state,1,trees,1570.477,221,dynamic_world_mode_v1
+2022,Rivers,state,2,grass,17.965,221,dynamic_world_mode_v1
+2022,Rivers,state,3,flooded_vegetation,121.22,221,dynamic_world_mode_v1
+2022,Rivers,state,4,crops,24.593,221,dynamic_world_mode_v1
+2022,Rivers,state,5,shrub_and_scrub,33.336,221,dynamic_world_mode_v1
+2022,Rivers,state,6,built,93.187,221,dynamic_world_mode_v1
+2022,Rivers,state,7,bare,58.56,221,dynamic_world_mode_v1
+2022,Rivers,state,8,snow_and_ice,19.833,221,dynamic_world_mode_v1
+2023,Ayetoro,city,0,water,162.355,111,dynamic_world_mode_v1
+2023,Ayetoro,city,1,trees,45.731,111,dynamic_world_mode_v1
+2023,Ayetoro,city,2,grass,1.436,111,dynamic_world_mode_v1
+2023,Ayetoro,city,3,flooded_vegetation,9.947,111,dynamic_world_mode_v1
+2023,Ayetoro,city,4,crops,1.141,111,dynamic_world_mode_v1
+2023,Ayetoro,city,5,shrub_and_scrub,2.149,111,dynamic_world_mode_v1
+2023,Ayetoro,city,6,built,4.299,111,dynamic_world_mode_v1
+2023,Ayetoro,city,7,bare,6.906,111,dynamic_world_mode_v1
+2023,Ayetoro,city,8,snow_and_ice,2.333,111,dynamic_world_mode_v1
+2023,Badagry,city,0,water,123.322,111,dynamic_world_mode_v1
+2023,Badagry,city,1,trees,60.699,111,dynamic_world_mode_v1
+2023,Badagry,city,2,grass,5.718,111,dynamic_world_mode_v1
+2023,Badagry,city,3,flooded_vegetation,5.049,111,dynamic_world_mode_v1
+2023,Badagry,city,4,crops,1.452,111,dynamic_world_mode_v1
+2023,Badagry,city,5,shrub_and_scrub,4.981,111,dynamic_world_mode_v1
+2023,Badagry,city,6,built,40.957,111,dynamic_world_mode_v1
+2023,Badagry,city,7,bare,1.675,111,dynamic_world_mode_v1
+2023,Badagry,city,8,snow_and_ice,0.466,111,dynamic_world_mode_v1
+2023,Bonny,city,0,water,41.071,111,dynamic_world_mode_v1
+2023,Bonny,city,1,trees,16.294,111,dynamic_world_mode_v1
+2023,Bonny,city,2,grass,0.0,111,dynamic_world_mode_v1
+2023,Bonny,city,3,flooded_vegetation,1.01,111,dynamic_world_mode_v1
+2023,Bonny,city,4,crops,0.018,111,dynamic_world_mode_v1
+2023,Bonny,city,5,shrub_and_scrub,0.013,111,dynamic_world_mode_v1
+2023,Bonny,city,6,built,0.106,111,dynamic_world_mode_v1
+2023,Bonny,city,7,bare,0.092,111,dynamic_world_mode_v1
+2023,Bonny,city,8,snow_and_ice,1.66,111,dynamic_world_mode_v1
+2023,Brass,city,0,water,120.16,111,dynamic_world_mode_v1
+2023,Brass,city,1,trees,56.935,111,dynamic_world_mode_v1
+2023,Brass,city,2,grass,0.05,111,dynamic_world_mode_v1
+2023,Brass,city,3,flooded_vegetation,1.298,111,dynamic_world_mode_v1
+2023,Brass,city,4,crops,0.264,111,dynamic_world_mode_v1
+2023,Brass,city,5,shrub_and_scrub,0.112,111,dynamic_world_mode_v1
+2023,Brass,city,6,built,4.321,111,dynamic_world_mode_v1
+2023,Brass,city,7,bare,1.415,111,dynamic_world_mode_v1
+2023,Brass,city,8,snow_and_ice,0.697,111,dynamic_world_mode_v1
+2023,Burutu,city,0,water,51.083,111,dynamic_world_mode_v1
+2023,Burutu,city,1,trees,25.936,111,dynamic_world_mode_v1
+2023,Burutu,city,2,grass,0.273,111,dynamic_world_mode_v1
+2023,Burutu,city,3,flooded_vegetation,2.086,111,dynamic_world_mode_v1
+2023,Burutu,city,4,crops,0.38,111,dynamic_world_mode_v1
+2023,Burutu,city,5,shrub_and_scrub,0.017,111,dynamic_world_mode_v1
+2023,Burutu,city,6,built,0.196,111,dynamic_world_mode_v1
+2023,Burutu,city,7,bare,1.162,111,dynamic_world_mode_v1
+2023,Burutu,city,8,snow_and_ice,0.112,111,dynamic_world_mode_v1
+2023,Calabar,city,0,water,6.66,111,dynamic_world_mode_v1
+2023,Calabar,city,1,trees,23.89,111,dynamic_world_mode_v1
+2023,Calabar,city,2,grass,0.02,111,dynamic_world_mode_v1
+2023,Calabar,city,3,flooded_vegetation,0.088,111,dynamic_world_mode_v1
+2023,Calabar,city,4,crops,0.976,111,dynamic_world_mode_v1
+2023,Calabar,city,5,shrub_and_scrub,0.012,111,dynamic_world_mode_v1
+2023,Calabar,city,6,built,0.474,111,dynamic_world_mode_v1
+2023,Calabar,city,7,bare,0.33,111,dynamic_world_mode_v1
+2023,Calabar,city,8,snow_and_ice,0.562,111,dynamic_world_mode_v1
+2023,Eket,city,0,water,0.0,111,dynamic_world_mode_v1
+2023,Eket,city,1,trees,0.0,111,dynamic_world_mode_v1
+2023,Eket,city,2,grass,0.0,111,dynamic_world_mode_v1
+2023,Eket,city,3,flooded_vegetation,0.0,111,dynamic_world_mode_v1
+2023,Eket,city,4,crops,0.0,111,dynamic_world_mode_v1
+2023,Eket,city,5,shrub_and_scrub,0.0,111,dynamic_world_mode_v1
+2023,Eket,city,6,built,0.0,111,dynamic_world_mode_v1
+2023,Eket,city,7,bare,0.0,111,dynamic_world_mode_v1
+2023,Eket,city,8,snow_and_ice,0.0,111,dynamic_world_mode_v1
+2023,Epe,city,0,water,4.031,111,dynamic_world_mode_v1
+2023,Epe,city,1,trees,23.598,111,dynamic_world_mode_v1
+2023,Epe,city,2,grass,0.462,111,dynamic_world_mode_v1
+2023,Epe,city,3,flooded_vegetation,0.056,111,dynamic_world_mode_v1
+2023,Epe,city,4,crops,0.47,111,dynamic_world_mode_v1
+2023,Epe,city,5,shrub_and_scrub,0.269,111,dynamic_world_mode_v1
+2023,Epe,city,6,built,10.885,111,dynamic_world_mode_v1
+2023,Epe,city,7,bare,0.144,111,dynamic_world_mode_v1
+2023,Epe,city,8,snow_and_ice,0.09,111,dynamic_world_mode_v1
+2023,Ibeno,city,0,water,0.124,111,dynamic_world_mode_v1
+2023,Ibeno,city,1,trees,0.0,111,dynamic_world_mode_v1
+2023,Ibeno,city,2,grass,0.0,111,dynamic_world_mode_v1
+2023,Ibeno,city,3,flooded_vegetation,0.0,111,dynamic_world_mode_v1
+2023,Ibeno,city,4,crops,0.0,111,dynamic_world_mode_v1
+2023,Ibeno,city,5,shrub_and_scrub,0.0,111,dynamic_world_mode_v1
+2023,Ibeno,city,6,built,0.0,111,dynamic_world_mode_v1
+2023,Ibeno,city,7,bare,0.002,111,dynamic_world_mode_v1
+2023,Ibeno,city,8,snow_and_ice,0.0,111,dynamic_world_mode_v1
+2023,Igbokoda,city,0,water,2.937,111,dynamic_world_mode_v1
+2023,Igbokoda,city,1,trees,44.244,111,dynamic_world_mode_v1
+2023,Igbokoda,city,2,grass,1.762,111,dynamic_world_mode_v1
+2023,Igbokoda,city,3,flooded_vegetation,3.712,111,dynamic_world_mode_v1
+2023,Igbokoda,city,4,crops,0.184,111,dynamic_world_mode_v1
+2023,Igbokoda,city,5,shrub_and_scrub,0.455,111,dynamic_world_mode_v1
+2023,Igbokoda,city,6,built,1.368,111,dynamic_world_mode_v1
+2023,Igbokoda,city,7,bare,7.412,111,dynamic_world_mode_v1
+2023,Igbokoda,city,8,snow_and_ice,4.251,111,dynamic_world_mode_v1
+2023,Lagos Island,city,0,water,140.714,111,dynamic_world_mode_v1
+2023,Lagos Island,city,1,trees,10.637,111,dynamic_world_mode_v1
+2023,Lagos Island,city,2,grass,0.662,111,dynamic_world_mode_v1
+2023,Lagos Island,city,3,flooded_vegetation,2.438,111,dynamic_world_mode_v1
+2023,Lagos Island,city,4,crops,0.591,111,dynamic_world_mode_v1
+2023,Lagos Island,city,5,shrub_and_scrub,3.035,111,dynamic_world_mode_v1
+2023,Lagos Island,city,6,built,76.086,111,dynamic_world_mode_v1
+2023,Lagos Island,city,7,bare,7.358,111,dynamic_world_mode_v1
+2023,Lagos Island,city,8,snow_and_ice,0.003,111,dynamic_world_mode_v1
+2023,Lekki,city,0,water,140.708,111,dynamic_world_mode_v1
+2023,Lekki,city,1,trees,20.036,111,dynamic_world_mode_v1
+2023,Lekki,city,2,grass,1.269,111,dynamic_world_mode_v1
+2023,Lekki,city,3,flooded_vegetation,2.007,111,dynamic_world_mode_v1
+2023,Lekki,city,4,crops,0.841,111,dynamic_world_mode_v1
+2023,Lekki,city,5,shrub_and_scrub,1.363,111,dynamic_world_mode_v1
+2023,Lekki,city,6,built,73.988,111,dynamic_world_mode_v1
+2023,Lekki,city,7,bare,4.067,111,dynamic_world_mode_v1
+2023,Lekki,city,8,snow_and_ice,0.097,111,dynamic_world_mode_v1
+2023,Oron,city,0,water,62.689,111,dynamic_world_mode_v1
+2023,Oron,city,1,trees,33.019,111,dynamic_world_mode_v1
+2023,Oron,city,2,grass,0.133,111,dynamic_world_mode_v1
+2023,Oron,city,3,flooded_vegetation,0.027,111,dynamic_world_mode_v1
+2023,Oron,city,4,crops,1.655,111,dynamic_world_mode_v1
+2023,Oron,city,5,shrub_and_scrub,0.023,111,dynamic_world_mode_v1
+2023,Oron,city,6,built,4.231,111,dynamic_world_mode_v1
+2023,Oron,city,7,bare,0.18,111,dynamic_world_mode_v1
+2023,Oron,city,8,snow_and_ice,0.175,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,0,water,13.565,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,1,trees,11.368,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,2,grass,0.26,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,3,flooded_vegetation,1.083,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,4,crops,0.332,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,5,shrub_and_scrub,0.288,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,6,built,14.399,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,7,bare,2.441,111,dynamic_world_mode_v1
+2023,Port Harcourt,city,8,snow_and_ice,0.443,111,dynamic_world_mode_v1
+2023,Warri,city,0,water,2.974,111,dynamic_world_mode_v1
+2023,Warri,city,1,trees,7.695,111,dynamic_world_mode_v1
+2023,Warri,city,2,grass,0.424,111,dynamic_world_mode_v1
+2023,Warri,city,3,flooded_vegetation,1.575,111,dynamic_world_mode_v1
+2023,Warri,city,4,crops,1.176,111,dynamic_world_mode_v1
+2023,Warri,city,5,shrub_and_scrub,0.148,111,dynamic_world_mode_v1
+2023,Warri,city,6,built,8.442,111,dynamic_world_mode_v1
+2023,Warri,city,7,bare,0.176,111,dynamic_world_mode_v1
+2023,Warri,city,8,snow_and_ice,0.071,111,dynamic_world_mode_v1
+2023,Yenagoa,city,0,water,3.7,111,dynamic_world_mode_v1
+2023,Yenagoa,city,1,trees,26.984,111,dynamic_world_mode_v1
+2023,Yenagoa,city,2,grass,0.5,111,dynamic_world_mode_v1
+2023,Yenagoa,city,3,flooded_vegetation,1.124,111,dynamic_world_mode_v1
+2023,Yenagoa,city,4,crops,1.109,111,dynamic_world_mode_v1
+2023,Yenagoa,city,5,shrub_and_scrub,0.277,111,dynamic_world_mode_v1
+2023,Yenagoa,city,6,built,0.681,111,dynamic_world_mode_v1
+2023,Yenagoa,city,7,bare,0.549,111,dynamic_world_mode_v1
+2023,Yenagoa,city,8,snow_and_ice,1.344,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,0,water,64.391,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,1,trees,109.711,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,2,grass,2.568,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,3,flooded_vegetation,2.122,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,4,crops,5.621,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,5,shrub_and_scrub,0.818,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,6,built,6.723,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,7,bare,0.317,111,dynamic_world_mode_v1
+2023,Akwa Ibom,state,8,snow_and_ice,1.099,111,dynamic_world_mode_v1
+2023,Bayelsa,state,0,water,175.774,111,dynamic_world_mode_v1
+2023,Bayelsa,state,1,trees,565.519,111,dynamic_world_mode_v1
+2023,Bayelsa,state,2,grass,2.636,111,dynamic_world_mode_v1
+2023,Bayelsa,state,3,flooded_vegetation,24.205,111,dynamic_world_mode_v1
+2023,Bayelsa,state,4,crops,17.037,111,dynamic_world_mode_v1
+2023,Bayelsa,state,5,shrub_and_scrub,1.043,111,dynamic_world_mode_v1
+2023,Bayelsa,state,6,built,9.247,111,dynamic_world_mode_v1
+2023,Bayelsa,state,7,bare,6.373,111,dynamic_world_mode_v1
+2023,Bayelsa,state,8,snow_and_ice,6.725,111,dynamic_world_mode_v1
+2023,Cross River,state,0,water,59.65,111,dynamic_world_mode_v1
+2023,Cross River,state,1,trees,1706.828,111,dynamic_world_mode_v1
+2023,Cross River,state,2,grass,46.73,111,dynamic_world_mode_v1
+2023,Cross River,state,3,flooded_vegetation,1.66,111,dynamic_world_mode_v1
+2023,Cross River,state,4,crops,17.441,111,dynamic_world_mode_v1
+2023,Cross River,state,5,shrub_and_scrub,35.125,111,dynamic_world_mode_v1
+2023,Cross River,state,6,built,53.43,111,dynamic_world_mode_v1
+2023,Cross River,state,7,bare,6.174,111,dynamic_world_mode_v1
+2023,Cross River,state,8,snow_and_ice,18.973,111,dynamic_world_mode_v1
+2023,Delta,state,0,water,350.931,111,dynamic_world_mode_v1
+2023,Delta,state,1,trees,1209.07,111,dynamic_world_mode_v1
+2023,Delta,state,2,grass,30.263,111,dynamic_world_mode_v1
+2023,Delta,state,3,flooded_vegetation,97.966,111,dynamic_world_mode_v1
+2023,Delta,state,4,crops,100.545,111,dynamic_world_mode_v1
+2023,Delta,state,5,shrub_and_scrub,23.665,111,dynamic_world_mode_v1
+2023,Delta,state,6,built,74.364,111,dynamic_world_mode_v1
+2023,Delta,state,7,bare,15.985,111,dynamic_world_mode_v1
+2023,Delta,state,8,snow_and_ice,9.377,111,dynamic_world_mode_v1
+2023,Lagos,state,0,water,495.875,111,dynamic_world_mode_v1
+2023,Lagos,state,1,trees,617.612,111,dynamic_world_mode_v1
+2023,Lagos,state,2,grass,28.961,111,dynamic_world_mode_v1
+2023,Lagos,state,3,flooded_vegetation,48.154,111,dynamic_world_mode_v1
+2023,Lagos,state,4,crops,16.068,111,dynamic_world_mode_v1
+2023,Lagos,state,5,shrub_and_scrub,40.991,111,dynamic_world_mode_v1
+2023,Lagos,state,6,built,504.009,111,dynamic_world_mode_v1
+2023,Lagos,state,7,bare,26.356,111,dynamic_world_mode_v1
+2023,Lagos,state,8,snow_and_ice,3.233,111,dynamic_world_mode_v1
+2023,Ogun,state,0,water,10.737,111,dynamic_world_mode_v1
+2023,Ogun,state,1,trees,614.735,111,dynamic_world_mode_v1
+2023,Ogun,state,2,grass,40.117,111,dynamic_world_mode_v1
+2023,Ogun,state,3,flooded_vegetation,15.273,111,dynamic_world_mode_v1
+2023,Ogun,state,4,crops,46.875,111,dynamic_world_mode_v1
+2023,Ogun,state,5,shrub_and_scrub,20.24,111,dynamic_world_mode_v1
+2023,Ogun,state,6,built,67.916,111,dynamic_world_mode_v1
+2023,Ogun,state,7,bare,4.25,111,dynamic_world_mode_v1
+2023,Ogun,state,8,snow_and_ice,14.217,111,dynamic_world_mode_v1
+2023,Ondo,state,0,water,93.202,111,dynamic_world_mode_v1
+2023,Ondo,state,1,trees,4661.306,111,dynamic_world_mode_v1
+2023,Ondo,state,2,grass,82.255,111,dynamic_world_mode_v1
+2023,Ondo,state,3,flooded_vegetation,61.111,111,dynamic_world_mode_v1
+2023,Ondo,state,4,crops,109.02,111,dynamic_world_mode_v1
+2023,Ondo,state,5,shrub_and_scrub,134.691,111,dynamic_world_mode_v1
+2023,Ondo,state,6,built,515.027,111,dynamic_world_mode_v1
+2023,Ondo,state,7,bare,51.002,111,dynamic_world_mode_v1
+2023,Ondo,state,8,snow_and_ice,43.395,111,dynamic_world_mode_v1
+2023,Rivers,state,0,water,340.477,111,dynamic_world_mode_v1
+2023,Rivers,state,1,trees,800.152,111,dynamic_world_mode_v1
+2023,Rivers,state,2,grass,17.098,111,dynamic_world_mode_v1
+2023,Rivers,state,3,flooded_vegetation,46.243,111,dynamic_world_mode_v1
+2023,Rivers,state,4,crops,18.125,111,dynamic_world_mode_v1
+2023,Rivers,state,5,shrub_and_scrub,18.38,111,dynamic_world_mode_v1
+2023,Rivers,state,6,built,50.678,111,dynamic_world_mode_v1
+2023,Rivers,state,7,bare,33.281,111,dynamic_world_mode_v1
+2023,Rivers,state,8,snow_and_ice,36.036,111,dynamic_world_mode_v1
+2024,Ayetoro,city,0,water,172.518,213,dynamic_world_mode_v1
+2024,Ayetoro,city,1,trees,109.984,213,dynamic_world_mode_v1
+2024,Ayetoro,city,2,grass,0.572,213,dynamic_world_mode_v1
+2024,Ayetoro,city,3,flooded_vegetation,21.99,213,dynamic_world_mode_v1
+2024,Ayetoro,city,4,crops,0.397,213,dynamic_world_mode_v1
+2024,Ayetoro,city,5,shrub_and_scrub,1.746,213,dynamic_world_mode_v1
+2024,Ayetoro,city,6,built,5.344,213,dynamic_world_mode_v1
+2024,Ayetoro,city,7,bare,0.261,213,dynamic_world_mode_v1
+2024,Ayetoro,city,8,snow_and_ice,0.065,213,dynamic_world_mode_v1
+2024,Badagry,city,0,water,130.822,213,dynamic_world_mode_v1
+2024,Badagry,city,1,trees,92.005,213,dynamic_world_mode_v1
+2024,Badagry,city,2,grass,4.742,213,dynamic_world_mode_v1
+2024,Badagry,city,3,flooded_vegetation,1.774,213,dynamic_world_mode_v1
+2024,Badagry,city,4,crops,8.715,213,dynamic_world_mode_v1
+2024,Badagry,city,5,shrub_and_scrub,11.647,213,dynamic_world_mode_v1
+2024,Badagry,city,6,built,61.865,213,dynamic_world_mode_v1
+2024,Badagry,city,7,bare,1.476,213,dynamic_world_mode_v1
+2024,Badagry,city,8,snow_and_ice,0.012,213,dynamic_world_mode_v1
+2024,Bonny,city,0,water,87.978,213,dynamic_world_mode_v1
+2024,Bonny,city,1,trees,38.03,213,dynamic_world_mode_v1
+2024,Bonny,city,2,grass,0.207,213,dynamic_world_mode_v1
+2024,Bonny,city,3,flooded_vegetation,4.492,213,dynamic_world_mode_v1
+2024,Bonny,city,4,crops,0.015,213,dynamic_world_mode_v1
+2024,Bonny,city,5,shrub_and_scrub,0.082,213,dynamic_world_mode_v1
+2024,Bonny,city,6,built,2.029,213,dynamic_world_mode_v1
+2024,Bonny,city,7,bare,1.166,213,dynamic_world_mode_v1
+2024,Bonny,city,8,snow_and_ice,1.001,213,dynamic_world_mode_v1
+2024,Brass,city,0,water,144.586,213,dynamic_world_mode_v1
+2024,Brass,city,1,trees,67.066,213,dynamic_world_mode_v1
+2024,Brass,city,2,grass,0.022,213,dynamic_world_mode_v1
+2024,Brass,city,3,flooded_vegetation,1.382,213,dynamic_world_mode_v1
+2024,Brass,city,4,crops,0.145,213,dynamic_world_mode_v1
+2024,Brass,city,5,shrub_and_scrub,0.11,213,dynamic_world_mode_v1
+2024,Brass,city,6,built,5.154,213,dynamic_world_mode_v1
+2024,Brass,city,7,bare,2.164,213,dynamic_world_mode_v1
+2024,Brass,city,8,snow_and_ice,0.601,213,dynamic_world_mode_v1
+2024,Burutu,city,0,water,64.189,213,dynamic_world_mode_v1
+2024,Burutu,city,1,trees,45.529,213,dynamic_world_mode_v1
+2024,Burutu,city,2,grass,0.072,213,dynamic_world_mode_v1
+2024,Burutu,city,3,flooded_vegetation,5.623,213,dynamic_world_mode_v1
+2024,Burutu,city,4,crops,4.307,213,dynamic_world_mode_v1
+2024,Burutu,city,5,shrub_and_scrub,0.041,213,dynamic_world_mode_v1
+2024,Burutu,city,6,built,0.895,213,dynamic_world_mode_v1
+2024,Burutu,city,7,bare,0.584,213,dynamic_world_mode_v1
+2024,Burutu,city,8,snow_and_ice,0.471,213,dynamic_world_mode_v1
+2024,Calabar,city,0,water,30.325,213,dynamic_world_mode_v1
+2024,Calabar,city,1,trees,170.138,213,dynamic_world_mode_v1
+2024,Calabar,city,2,grass,0.653,213,dynamic_world_mode_v1
+2024,Calabar,city,3,flooded_vegetation,1.757,213,dynamic_world_mode_v1
+2024,Calabar,city,4,crops,2.834,213,dynamic_world_mode_v1
+2024,Calabar,city,5,shrub_and_scrub,0.804,213,dynamic_world_mode_v1
+2024,Calabar,city,6,built,59.043,213,dynamic_world_mode_v1
+2024,Calabar,city,7,bare,0.146,213,dynamic_world_mode_v1
+2024,Calabar,city,8,snow_and_ice,0.006,213,dynamic_world_mode_v1
+2024,Eket,city,0,water,0.066,213,dynamic_world_mode_v1
+2024,Eket,city,1,trees,1.638,213,dynamic_world_mode_v1
+2024,Eket,city,2,grass,0.091,213,dynamic_world_mode_v1
+2024,Eket,city,3,flooded_vegetation,0.0,213,dynamic_world_mode_v1
+2024,Eket,city,4,crops,0.001,213,dynamic_world_mode_v1
+2024,Eket,city,5,shrub_and_scrub,0.006,213,dynamic_world_mode_v1
+2024,Eket,city,6,built,0.303,213,dynamic_world_mode_v1
+2024,Eket,city,7,bare,0.002,213,dynamic_world_mode_v1
+2024,Eket,city,8,snow_and_ice,0.029,213,dynamic_world_mode_v1
+2024,Epe,city,0,water,44.481,213,dynamic_world_mode_v1
+2024,Epe,city,1,trees,204.564,213,dynamic_world_mode_v1
+2024,Epe,city,2,grass,4.871,213,dynamic_world_mode_v1
+2024,Epe,city,3,flooded_vegetation,0.443,213,dynamic_world_mode_v1
+2024,Epe,city,4,crops,5.132,213,dynamic_world_mode_v1
+2024,Epe,city,5,shrub_and_scrub,5.283,213,dynamic_world_mode_v1
+2024,Epe,city,6,built,47.203,213,dynamic_world_mode_v1
+2024,Epe,city,7,bare,1.188,213,dynamic_world_mode_v1
+2024,Epe,city,8,snow_and_ice,0.0,213,dynamic_world_mode_v1
+2024,Ibeno,city,0,water,102.371,213,dynamic_world_mode_v1
+2024,Ibeno,city,1,trees,11.35,213,dynamic_world_mode_v1
+2024,Ibeno,city,2,grass,0.22,213,dynamic_world_mode_v1
+2024,Ibeno,city,3,flooded_vegetation,0.554,213,dynamic_world_mode_v1
+2024,Ibeno,city,4,crops,0.093,213,dynamic_world_mode_v1
+2024,Ibeno,city,5,shrub_and_scrub,0.424,213,dynamic_world_mode_v1
+2024,Ibeno,city,6,built,0.828,213,dynamic_world_mode_v1
+2024,Ibeno,city,7,bare,0.647,213,dynamic_world_mode_v1
+2024,Ibeno,city,8,snow_and_ice,0.345,213,dynamic_world_mode_v1
+2024,Igbokoda,city,0,water,2.539,213,dynamic_world_mode_v1
+2024,Igbokoda,city,1,trees,268.821,213,dynamic_world_mode_v1
+2024,Igbokoda,city,2,grass,12.602,213,dynamic_world_mode_v1
+2024,Igbokoda,city,3,flooded_vegetation,0.146,213,dynamic_world_mode_v1
+2024,Igbokoda,city,4,crops,0.14,213,dynamic_world_mode_v1
+2024,Igbokoda,city,5,shrub_and_scrub,10.742,213,dynamic_world_mode_v1
+2024,Igbokoda,city,6,built,18.024,213,dynamic_world_mode_v1
+2024,Igbokoda,city,7,bare,0.007,213,dynamic_world_mode_v1
+2024,Igbokoda,city,8,snow_and_ice,0.004,213,dynamic_world_mode_v1
+2024,Lagos Island,city,0,water,144.988,213,dynamic_world_mode_v1
+2024,Lagos Island,city,1,trees,8.563,213,dynamic_world_mode_v1
+2024,Lagos Island,city,2,grass,0.693,213,dynamic_world_mode_v1
+2024,Lagos Island,city,3,flooded_vegetation,2.814,213,dynamic_world_mode_v1
+2024,Lagos Island,city,4,crops,1.602,213,dynamic_world_mode_v1
+2024,Lagos Island,city,5,shrub_and_scrub,2.443,213,dynamic_world_mode_v1
+2024,Lagos Island,city,6,built,141.657,213,dynamic_world_mode_v1
+2024,Lagos Island,city,7,bare,10.324,213,dynamic_world_mode_v1
+2024,Lagos Island,city,8,snow_and_ice,0.0,213,dynamic_world_mode_v1
+2024,Lekki,city,0,water,164.576,213,dynamic_world_mode_v1
+2024,Lekki,city,1,trees,29.893,213,dynamic_world_mode_v1
+2024,Lekki,city,2,grass,1.309,213,dynamic_world_mode_v1
+2024,Lekki,city,3,flooded_vegetation,3.408,213,dynamic_world_mode_v1
+2024,Lekki,city,4,crops,2.998,213,dynamic_world_mode_v1
+2024,Lekki,city,5,shrub_and_scrub,1.235,213,dynamic_world_mode_v1
+2024,Lekki,city,6,built,105.482,213,dynamic_world_mode_v1
+2024,Lekki,city,7,bare,4.191,213,dynamic_world_mode_v1
+2024,Lekki,city,8,snow_and_ice,0.0,213,dynamic_world_mode_v1
+2024,Oron,city,0,water,59.494,213,dynamic_world_mode_v1
+2024,Oron,city,1,trees,56.234,213,dynamic_world_mode_v1
+2024,Oron,city,2,grass,0.394,213,dynamic_world_mode_v1
+2024,Oron,city,3,flooded_vegetation,0.197,213,dynamic_world_mode_v1
+2024,Oron,city,4,crops,0.085,213,dynamic_world_mode_v1
+2024,Oron,city,5,shrub_and_scrub,0.232,213,dynamic_world_mode_v1
+2024,Oron,city,6,built,1.451,213,dynamic_world_mode_v1
+2024,Oron,city,7,bare,0.043,213,dynamic_world_mode_v1
+2024,Oron,city,8,snow_and_ice,0.101,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,0,water,1.852,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,1,trees,5.667,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,2,grass,0.464,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,3,flooded_vegetation,0.162,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,4,crops,0.102,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,5,shrub_and_scrub,0.443,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,6,built,5.659,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,7,bare,1.34,213,dynamic_world_mode_v1
+2024,Port Harcourt,city,8,snow_and_ice,0.344,213,dynamic_world_mode_v1
+2024,Warri,city,0,water,6.27,213,dynamic_world_mode_v1
+2024,Warri,city,1,trees,17.389,213,dynamic_world_mode_v1
+2024,Warri,city,2,grass,1.034,213,dynamic_world_mode_v1
+2024,Warri,city,3,flooded_vegetation,2.769,213,dynamic_world_mode_v1
+2024,Warri,city,4,crops,1.152,213,dynamic_world_mode_v1
+2024,Warri,city,5,shrub_and_scrub,0.362,213,dynamic_world_mode_v1
+2024,Warri,city,6,built,22.337,213,dynamic_world_mode_v1
+2024,Warri,city,7,bare,0.844,213,dynamic_world_mode_v1
+2024,Warri,city,8,snow_and_ice,0.283,213,dynamic_world_mode_v1
+2024,Yenagoa,city,0,water,5.257,213,dynamic_world_mode_v1
+2024,Yenagoa,city,1,trees,18.606,213,dynamic_world_mode_v1
+2024,Yenagoa,city,2,grass,0.579,213,dynamic_world_mode_v1
+2024,Yenagoa,city,3,flooded_vegetation,3.255,213,dynamic_world_mode_v1
+2024,Yenagoa,city,4,crops,0.185,213,dynamic_world_mode_v1
+2024,Yenagoa,city,5,shrub_and_scrub,0.128,213,dynamic_world_mode_v1
+2024,Yenagoa,city,6,built,2.654,213,dynamic_world_mode_v1
+2024,Yenagoa,city,7,bare,0.336,213,dynamic_world_mode_v1
+2024,Yenagoa,city,8,snow_and_ice,0.234,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,0,water,86.372,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,1,trees,342.594,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,2,grass,7.798,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,3,flooded_vegetation,10.546,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,4,crops,5.642,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,5,shrub_and_scrub,6.979,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,6,built,26.178,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,7,bare,2.873,213,dynamic_world_mode_v1
+2024,Akwa Ibom,state,8,snow_and_ice,3.188,213,dynamic_world_mode_v1
+2024,Bayelsa,state,0,water,327.273,213,dynamic_world_mode_v1
+2024,Bayelsa,state,1,trees,1381.314,213,dynamic_world_mode_v1
+2024,Bayelsa,state,2,grass,5.05,213,dynamic_world_mode_v1
+2024,Bayelsa,state,3,flooded_vegetation,98.145,213,dynamic_world_mode_v1
+2024,Bayelsa,state,4,crops,4.046,213,dynamic_world_mode_v1
+2024,Bayelsa,state,5,shrub_and_scrub,3.743,213,dynamic_world_mode_v1
+2024,Bayelsa,state,6,built,35.066,213,dynamic_world_mode_v1
+2024,Bayelsa,state,7,bare,26.815,213,dynamic_world_mode_v1
+2024,Bayelsa,state,8,snow_and_ice,12.26,213,dynamic_world_mode_v1
+2024,Cross River,state,0,water,260.717,213,dynamic_world_mode_v1
+2024,Cross River,state,1,trees,16589.81,213,dynamic_world_mode_v1
+2024,Cross River,state,2,grass,67.957,213,dynamic_world_mode_v1
+2024,Cross River,state,3,flooded_vegetation,47.875,213,dynamic_world_mode_v1
+2024,Cross River,state,4,crops,49.414,213,dynamic_world_mode_v1
+2024,Cross River,state,5,shrub_and_scrub,967.06,213,dynamic_world_mode_v1
+2024,Cross River,state,6,built,499.493,213,dynamic_world_mode_v1
+2024,Cross River,state,7,bare,9.286,213,dynamic_world_mode_v1
+2024,Cross River,state,8,snow_and_ice,3.973,213,dynamic_world_mode_v1
+2024,Delta,state,0,water,564.521,213,dynamic_world_mode_v1
+2024,Delta,state,1,trees,4033.893,213,dynamic_world_mode_v1
+2024,Delta,state,2,grass,87.817,213,dynamic_world_mode_v1
+2024,Delta,state,3,flooded_vegetation,598.156,213,dynamic_world_mode_v1
+2024,Delta,state,4,crops,187.711,213,dynamic_world_mode_v1
+2024,Delta,state,5,shrub_and_scrub,373.44,213,dynamic_world_mode_v1
+2024,Delta,state,6,built,499.713,213,dynamic_world_mode_v1
+2024,Delta,state,7,bare,30.018,213,dynamic_world_mode_v1
+2024,Delta,state,8,snow_and_ice,22.475,213,dynamic_world_mode_v1
+2024,Lagos,state,0,water,804.579,213,dynamic_world_mode_v1
+2024,Lagos,state,1,trees,1331.561,213,dynamic_world_mode_v1
+2024,Lagos,state,2,grass,36.319,213,dynamic_world_mode_v1
+2024,Lagos,state,3,flooded_vegetation,44.855,213,dynamic_world_mode_v1
+2024,Lagos,state,4,crops,65.97,213,dynamic_world_mode_v1
+2024,Lagos,state,5,shrub_and_scrub,93.412,213,dynamic_world_mode_v1
+2024,Lagos,state,6,built,1262.124,213,dynamic_world_mode_v1
+2024,Lagos,state,7,bare,34.335,213,dynamic_world_mode_v1
+2024,Lagos,state,8,snow_and_ice,0.089,213,dynamic_world_mode_v1
+2024,Ogun,state,0,water,110.452,213,dynamic_world_mode_v1
+2024,Ogun,state,1,trees,12318.412,213,dynamic_world_mode_v1
+2024,Ogun,state,2,grass,444.348,213,dynamic_world_mode_v1
+2024,Ogun,state,3,flooded_vegetation,26.0,213,dynamic_world_mode_v1
+2024,Ogun,state,4,crops,1019.316,213,dynamic_world_mode_v1
+2024,Ogun,state,5,shrub_and_scrub,834.393,213,dynamic_world_mode_v1
+2024,Ogun,state,6,built,2120.671,213,dynamic_world_mode_v1
+2024,Ogun,state,7,bare,12.341,213,dynamic_world_mode_v1
+2024,Ogun,state,8,snow_and_ice,0.027,213,dynamic_world_mode_v1
+2024,Ondo,state,0,water,141.215,213,dynamic_world_mode_v1
+2024,Ondo,state,1,trees,12413.714,213,dynamic_world_mode_v1
+2024,Ondo,state,2,grass,90.848,213,dynamic_world_mode_v1
+2024,Ondo,state,3,flooded_vegetation,119.823,213,dynamic_world_mode_v1
+2024,Ondo,state,4,crops,98.93,213,dynamic_world_mode_v1
+2024,Ondo,state,5,shrub_and_scrub,420.623,213,dynamic_world_mode_v1
+2024,Ondo,state,6,built,763.617,213,dynamic_world_mode_v1
+2024,Ondo,state,7,bare,2.666,213,dynamic_world_mode_v1
+2024,Ondo,state,8,snow_and_ice,2.26,213,dynamic_world_mode_v1
+2024,Rivers,state,0,water,341.666,213,dynamic_world_mode_v1
+2024,Rivers,state,1,trees,1125.329,213,dynamic_world_mode_v1
+2024,Rivers,state,2,grass,12.272,213,dynamic_world_mode_v1
+2024,Rivers,state,3,flooded_vegetation,80.328,213,dynamic_world_mode_v1
+2024,Rivers,state,4,crops,12.055,213,dynamic_world_mode_v1
+2024,Rivers,state,5,shrub_and_scrub,19.525,213,dynamic_world_mode_v1
+2024,Rivers,state,6,built,70.061,213,dynamic_world_mode_v1
+2024,Rivers,state,7,bare,32.458,213,dynamic_world_mode_v1
+2024,Rivers,state,8,snow_and_ice,20.449,213,dynamic_world_mode_v1
+2025,Ayetoro,city,0,water,179.625,241,dynamic_world_mode_v1
+2025,Ayetoro,city,1,trees,39.763,241,dynamic_world_mode_v1
+2025,Ayetoro,city,2,grass,0.176,241,dynamic_world_mode_v1
+2025,Ayetoro,city,3,flooded_vegetation,17.014,241,dynamic_world_mode_v1
+2025,Ayetoro,city,4,crops,0.046,241,dynamic_world_mode_v1
+2025,Ayetoro,city,5,shrub_and_scrub,0.511,241,dynamic_world_mode_v1
+2025,Ayetoro,city,6,built,3.705,241,dynamic_world_mode_v1
+2025,Ayetoro,city,7,bare,5.194,241,dynamic_world_mode_v1
+2025,Ayetoro,city,8,snow_and_ice,2.446,241,dynamic_world_mode_v1
+2025,Badagry,city,0,water,119.934,241,dynamic_world_mode_v1
+2025,Badagry,city,1,trees,34.482,241,dynamic_world_mode_v1
+2025,Badagry,city,2,grass,2.491,241,dynamic_world_mode_v1
+2025,Badagry,city,3,flooded_vegetation,1.375,241,dynamic_world_mode_v1
+2025,Badagry,city,4,crops,1.611,241,dynamic_world_mode_v1
+2025,Badagry,city,5,shrub_and_scrub,7.15,241,dynamic_world_mode_v1
+2025,Badagry,city,6,built,19.261,241,dynamic_world_mode_v1
+2025,Badagry,city,7,bare,1.528,241,dynamic_world_mode_v1
+2025,Badagry,city,8,snow_and_ice,0.351,241,dynamic_world_mode_v1
+2025,Bonny,city,0,water,81.55,241,dynamic_world_mode_v1
+2025,Bonny,city,1,trees,38.646,241,dynamic_world_mode_v1
+2025,Bonny,city,2,grass,0.501,241,dynamic_world_mode_v1
+2025,Bonny,city,3,flooded_vegetation,3.212,241,dynamic_world_mode_v1
+2025,Bonny,city,4,crops,0.296,241,dynamic_world_mode_v1
+2025,Bonny,city,5,shrub_and_scrub,0.374,241,dynamic_world_mode_v1
+2025,Bonny,city,6,built,4.038,241,dynamic_world_mode_v1
+2025,Bonny,city,7,bare,1.977,241,dynamic_world_mode_v1
+2025,Bonny,city,8,snow_and_ice,1.059,241,dynamic_world_mode_v1
+2025,Brass,city,0,water,148.311,241,dynamic_world_mode_v1
+2025,Brass,city,1,trees,92.536,241,dynamic_world_mode_v1
+2025,Brass,city,2,grass,0.046,241,dynamic_world_mode_v1
+2025,Brass,city,3,flooded_vegetation,0.967,241,dynamic_world_mode_v1
+2025,Brass,city,4,crops,0.136,241,dynamic_world_mode_v1
+2025,Brass,city,5,shrub_and_scrub,0.198,241,dynamic_world_mode_v1
+2025,Brass,city,6,built,5.046,241,dynamic_world_mode_v1
+2025,Brass,city,7,bare,0.774,241,dynamic_world_mode_v1
+2025,Brass,city,8,snow_and_ice,1.026,241,dynamic_world_mode_v1
+2025,Burutu,city,0,water,54.091,241,dynamic_world_mode_v1
+2025,Burutu,city,1,trees,29.923,241,dynamic_world_mode_v1
+2025,Burutu,city,2,grass,0.369,241,dynamic_world_mode_v1
+2025,Burutu,city,3,flooded_vegetation,2.953,241,dynamic_world_mode_v1
+2025,Burutu,city,4,crops,0.031,241,dynamic_world_mode_v1
+2025,Burutu,city,5,shrub_and_scrub,0.121,241,dynamic_world_mode_v1
+2025,Burutu,city,6,built,0.698,241,dynamic_world_mode_v1
+2025,Burutu,city,7,bare,0.159,241,dynamic_world_mode_v1
+2025,Burutu,city,8,snow_and_ice,0.082,241,dynamic_world_mode_v1
+2025,Calabar,city,0,water,4.958,241,dynamic_world_mode_v1
+2025,Calabar,city,1,trees,18.843,241,dynamic_world_mode_v1
+2025,Calabar,city,2,grass,0.174,241,dynamic_world_mode_v1
+2025,Calabar,city,3,flooded_vegetation,0.0,241,dynamic_world_mode_v1
+2025,Calabar,city,4,crops,0.013,241,dynamic_world_mode_v1
+2025,Calabar,city,5,shrub_and_scrub,0.039,241,dynamic_world_mode_v1
+2025,Calabar,city,6,built,4.635,241,dynamic_world_mode_v1
+2025,Calabar,city,7,bare,0.154,241,dynamic_world_mode_v1
+2025,Calabar,city,8,snow_and_ice,0.146,241,dynamic_world_mode_v1
+2025,Eket,city,0,water,0.213,241,dynamic_world_mode_v1
+2025,Eket,city,1,trees,1.424,241,dynamic_world_mode_v1
+2025,Eket,city,2,grass,0.223,241,dynamic_world_mode_v1
+2025,Eket,city,3,flooded_vegetation,0.0,241,dynamic_world_mode_v1
+2025,Eket,city,4,crops,0.0,241,dynamic_world_mode_v1
+2025,Eket,city,5,shrub_and_scrub,0.01,241,dynamic_world_mode_v1
+2025,Eket,city,6,built,0.058,241,dynamic_world_mode_v1
+2025,Eket,city,7,bare,0.0,241,dynamic_world_mode_v1
+2025,Eket,city,8,snow_and_ice,0.018,241,dynamic_world_mode_v1
+2025,Epe,city,0,water,22.673,241,dynamic_world_mode_v1
+2025,Epe,city,1,trees,44.247,241,dynamic_world_mode_v1
+2025,Epe,city,2,grass,1.028,241,dynamic_world_mode_v1
+2025,Epe,city,3,flooded_vegetation,0.58,241,dynamic_world_mode_v1
+2025,Epe,city,4,crops,0.938,241,dynamic_world_mode_v1
+2025,Epe,city,5,shrub_and_scrub,0.148,241,dynamic_world_mode_v1
+2025,Epe,city,6,built,8.645,241,dynamic_world_mode_v1
+2025,Epe,city,7,bare,0.212,241,dynamic_world_mode_v1
+2025,Epe,city,8,snow_and_ice,0.411,241,dynamic_world_mode_v1
+2025,Ibeno,city,0,water,98.807,241,dynamic_world_mode_v1
+2025,Ibeno,city,1,trees,31.974,241,dynamic_world_mode_v1
+2025,Ibeno,city,2,grass,0.877,241,dynamic_world_mode_v1
+2025,Ibeno,city,3,flooded_vegetation,0.3,241,dynamic_world_mode_v1
+2025,Ibeno,city,4,crops,0.024,241,dynamic_world_mode_v1
+2025,Ibeno,city,5,shrub_and_scrub,0.906,241,dynamic_world_mode_v1
+2025,Ibeno,city,6,built,3.526,241,dynamic_world_mode_v1
+2025,Ibeno,city,7,bare,1.344,241,dynamic_world_mode_v1
+2025,Ibeno,city,8,snow_and_ice,1.036,241,dynamic_world_mode_v1
+2025,Igbokoda,city,0,water,1.031,241,dynamic_world_mode_v1
+2025,Igbokoda,city,1,trees,49.532,241,dynamic_world_mode_v1
+2025,Igbokoda,city,2,grass,3.38,241,dynamic_world_mode_v1
+2025,Igbokoda,city,3,flooded_vegetation,2.14,241,dynamic_world_mode_v1
+2025,Igbokoda,city,4,crops,0.432,241,dynamic_world_mode_v1
+2025,Igbokoda,city,5,shrub_and_scrub,0.74,241,dynamic_world_mode_v1
+2025,Igbokoda,city,6,built,1.307,241,dynamic_world_mode_v1
+2025,Igbokoda,city,7,bare,3.652,241,dynamic_world_mode_v1
+2025,Igbokoda,city,8,snow_and_ice,3.486,241,dynamic_world_mode_v1
+2025,Lagos Island,city,0,water,122.187,241,dynamic_world_mode_v1
+2025,Lagos Island,city,1,trees,8.876,241,dynamic_world_mode_v1
+2025,Lagos Island,city,2,grass,0.427,241,dynamic_world_mode_v1
+2025,Lagos Island,city,3,flooded_vegetation,2.074,241,dynamic_world_mode_v1
+2025,Lagos Island,city,4,crops,0.784,241,dynamic_world_mode_v1
+2025,Lagos Island,city,5,shrub_and_scrub,2.487,241,dynamic_world_mode_v1
+2025,Lagos Island,city,6,built,82.458,241,dynamic_world_mode_v1
+2025,Lagos Island,city,7,bare,9.054,241,dynamic_world_mode_v1
+2025,Lagos Island,city,8,snow_and_ice,0.015,241,dynamic_world_mode_v1
+2025,Lekki,city,0,water,135.014,241,dynamic_world_mode_v1
+2025,Lekki,city,1,trees,17.018,241,dynamic_world_mode_v1
+2025,Lekki,city,2,grass,0.291,241,dynamic_world_mode_v1
+2025,Lekki,city,3,flooded_vegetation,1.76,241,dynamic_world_mode_v1
+2025,Lekki,city,4,crops,1.225,241,dynamic_world_mode_v1
+2025,Lekki,city,5,shrub_and_scrub,0.339,241,dynamic_world_mode_v1
+2025,Lekki,city,6,built,47.226,241,dynamic_world_mode_v1
+2025,Lekki,city,7,bare,4.743,241,dynamic_world_mode_v1
+2025,Lekki,city,8,snow_and_ice,0.026,241,dynamic_world_mode_v1
+2025,Oron,city,0,water,58.727,241,dynamic_world_mode_v1
+2025,Oron,city,1,trees,35.783,241,dynamic_world_mode_v1
+2025,Oron,city,2,grass,0.042,241,dynamic_world_mode_v1
+2025,Oron,city,3,flooded_vegetation,0.0,241,dynamic_world_mode_v1
+2025,Oron,city,4,crops,0.057,241,dynamic_world_mode_v1
+2025,Oron,city,5,shrub_and_scrub,0.023,241,dynamic_world_mode_v1
+2025,Oron,city,6,built,1.424,241,dynamic_world_mode_v1
+2025,Oron,city,7,bare,0.26,241,dynamic_world_mode_v1
+2025,Oron,city,8,snow_and_ice,0.333,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,0,water,1.553,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,1,trees,5.682,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,2,grass,0.346,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,3,flooded_vegetation,0.05,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,4,crops,0.119,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,5,shrub_and_scrub,0.121,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,6,built,6.003,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,7,bare,0.075,241,dynamic_world_mode_v1
+2025,Port Harcourt,city,8,snow_and_ice,0.112,241,dynamic_world_mode_v1
+2025,Warri,city,0,water,7.186,241,dynamic_world_mode_v1
+2025,Warri,city,1,trees,21.566,241,dynamic_world_mode_v1
+2025,Warri,city,2,grass,0.957,241,dynamic_world_mode_v1
+2025,Warri,city,3,flooded_vegetation,3.369,241,dynamic_world_mode_v1
+2025,Warri,city,4,crops,0.916,241,dynamic_world_mode_v1
+2025,Warri,city,5,shrub_and_scrub,0.857,241,dynamic_world_mode_v1
+2025,Warri,city,6,built,15.546,241,dynamic_world_mode_v1
+2025,Warri,city,7,bare,0.474,241,dynamic_world_mode_v1
+2025,Warri,city,8,snow_and_ice,0.096,241,dynamic_world_mode_v1
+2025,Yenagoa,city,0,water,5.729,241,dynamic_world_mode_v1
+2025,Yenagoa,city,1,trees,50.696,241,dynamic_world_mode_v1
+2025,Yenagoa,city,2,grass,0.936,241,dynamic_world_mode_v1
+2025,Yenagoa,city,3,flooded_vegetation,3.349,241,dynamic_world_mode_v1
+2025,Yenagoa,city,4,crops,0.533,241,dynamic_world_mode_v1
+2025,Yenagoa,city,5,shrub_and_scrub,0.694,241,dynamic_world_mode_v1
+2025,Yenagoa,city,6,built,3.245,241,dynamic_world_mode_v1
+2025,Yenagoa,city,7,bare,0.752,241,dynamic_world_mode_v1
+2025,Yenagoa,city,8,snow_and_ice,0.618,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,0,water,81.419,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,1,trees,245.508,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,2,grass,5.711,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,3,flooded_vegetation,3.834,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,4,crops,2.096,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,5,shrub_and_scrub,6.54,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,6,built,17.076,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,7,bare,5.64,241,dynamic_world_mode_v1
+2025,Akwa Ibom,state,8,snow_and_ice,3.387,241,dynamic_world_mode_v1
+2025,Bayelsa,state,0,water,257.139,241,dynamic_world_mode_v1
+2025,Bayelsa,state,1,trees,960.846,241,dynamic_world_mode_v1
+2025,Bayelsa,state,2,grass,3.821,241,dynamic_world_mode_v1
+2025,Bayelsa,state,3,flooded_vegetation,35.807,241,dynamic_world_mode_v1
+2025,Bayelsa,state,4,crops,5.598,241,dynamic_world_mode_v1
+2025,Bayelsa,state,5,shrub_and_scrub,4.395,241,dynamic_world_mode_v1
+2025,Bayelsa,state,6,built,19.571,241,dynamic_world_mode_v1
+2025,Bayelsa,state,7,bare,10.778,241,dynamic_world_mode_v1
+2025,Bayelsa,state,8,snow_and_ice,9.804,241,dynamic_world_mode_v1
+2025,Cross River,state,0,water,74.327,241,dynamic_world_mode_v1
+2025,Cross River,state,1,trees,2320.77,241,dynamic_world_mode_v1
+2025,Cross River,state,2,grass,35.723,241,dynamic_world_mode_v1
+2025,Cross River,state,3,flooded_vegetation,9.232,241,dynamic_world_mode_v1
+2025,Cross River,state,4,crops,25.363,241,dynamic_world_mode_v1
+2025,Cross River,state,5,shrub_and_scrub,52.567,241,dynamic_world_mode_v1
+2025,Cross River,state,6,built,50.327,241,dynamic_world_mode_v1
+2025,Cross River,state,7,bare,12.882,241,dynamic_world_mode_v1
+2025,Cross River,state,8,snow_and_ice,25.028,241,dynamic_world_mode_v1
+2025,Delta,state,0,water,356.603,241,dynamic_world_mode_v1
+2025,Delta,state,1,trees,1391.642,241,dynamic_world_mode_v1
+2025,Delta,state,2,grass,84.055,241,dynamic_world_mode_v1
+2025,Delta,state,3,flooded_vegetation,176.752,241,dynamic_world_mode_v1
+2025,Delta,state,4,crops,178.604,241,dynamic_world_mode_v1
+2025,Delta,state,5,shrub_and_scrub,93.078,241,dynamic_world_mode_v1
+2025,Delta,state,6,built,155.308,241,dynamic_world_mode_v1
+2025,Delta,state,7,bare,27.664,241,dynamic_world_mode_v1
+2025,Delta,state,8,snow_and_ice,15.221,241,dynamic_world_mode_v1
+2025,Lagos,state,0,water,624.179,241,dynamic_world_mode_v1
+2025,Lagos,state,1,trees,442.047,241,dynamic_world_mode_v1
+2025,Lagos,state,2,grass,14.96,241,dynamic_world_mode_v1
+2025,Lagos,state,3,flooded_vegetation,37.362,241,dynamic_world_mode_v1
+2025,Lagos,state,4,crops,17.645,241,dynamic_world_mode_v1
+2025,Lagos,state,5,shrub_and_scrub,32.332,241,dynamic_world_mode_v1
+2025,Lagos,state,6,built,359.019,241,dynamic_world_mode_v1
+2025,Lagos,state,7,bare,23.184,241,dynamic_world_mode_v1
+2025,Lagos,state,8,snow_and_ice,3.097,241,dynamic_world_mode_v1
+2025,Ogun,state,0,water,41.393,241,dynamic_world_mode_v1
+2025,Ogun,state,1,trees,2090.418,241,dynamic_world_mode_v1
+2025,Ogun,state,2,grass,94.035,241,dynamic_world_mode_v1
+2025,Ogun,state,3,flooded_vegetation,5.129,241,dynamic_world_mode_v1
+2025,Ogun,state,4,crops,145.619,241,dynamic_world_mode_v1
+2025,Ogun,state,5,shrub_and_scrub,120.486,241,dynamic_world_mode_v1
+2025,Ogun,state,6,built,239.487,241,dynamic_world_mode_v1
+2025,Ogun,state,7,bare,20.014,241,dynamic_world_mode_v1
+2025,Ogun,state,8,snow_and_ice,54.144,241,dynamic_world_mode_v1
+2025,Ondo,state,0,water,129.33,241,dynamic_world_mode_v1
+2025,Ondo,state,1,trees,4977.141,241,dynamic_world_mode_v1
+2025,Ondo,state,2,grass,50.224,241,dynamic_world_mode_v1
+2025,Ondo,state,3,flooded_vegetation,76.369,241,dynamic_world_mode_v1
+2025,Ondo,state,4,crops,57.288,241,dynamic_world_mode_v1
+2025,Ondo,state,5,shrub_and_scrub,113.123,241,dynamic_world_mode_v1
+2025,Ondo,state,6,built,434.504,241,dynamic_world_mode_v1
+2025,Ondo,state,7,bare,29.228,241,dynamic_world_mode_v1
+2025,Ondo,state,8,snow_and_ice,38.196,241,dynamic_world_mode_v1
+2025,Rivers,state,0,water,358.646,241,dynamic_world_mode_v1
+2025,Rivers,state,1,trees,880.023,241,dynamic_world_mode_v1
+2025,Rivers,state,2,grass,12.219,241,dynamic_world_mode_v1
+2025,Rivers,state,3,flooded_vegetation,81.981,241,dynamic_world_mode_v1
+2025,Rivers,state,4,crops,18.47,241,dynamic_world_mode_v1
+2025,Rivers,state,5,shrub_and_scrub,17.582,241,dynamic_world_mode_v1
+2025,Rivers,state,6,built,71.76,241,dynamic_world_mode_v1
+2025,Rivers,state,7,bare,18.82,241,dynamic_world_mode_v1
+2025,Rivers,state,8,snow_and_ice,21.303,241,dynamic_world_mode_v1
+2026,Ayetoro,city,0,water,179.219,264,dynamic_world_mode_v1
+2026,Ayetoro,city,1,trees,26.779,264,dynamic_world_mode_v1
+2026,Ayetoro,city,2,grass,0.099,264,dynamic_world_mode_v1
+2026,Ayetoro,city,3,flooded_vegetation,19.129,264,dynamic_world_mode_v1
+2026,Ayetoro,city,4,crops,0.021,264,dynamic_world_mode_v1
+2026,Ayetoro,city,5,shrub_and_scrub,0.261,264,dynamic_world_mode_v1
+2026,Ayetoro,city,6,built,3.597,264,dynamic_world_mode_v1
+2026,Ayetoro,city,7,bare,0.421,264,dynamic_world_mode_v1
+2026,Ayetoro,city,8,snow_and_ice,0.348,264,dynamic_world_mode_v1
+2026,Badagry,city,0,water,122.695,264,dynamic_world_mode_v1
+2026,Badagry,city,1,trees,50.609,264,dynamic_world_mode_v1
+2026,Badagry,city,2,grass,4.867,264,dynamic_world_mode_v1
+2026,Badagry,city,3,flooded_vegetation,2.088,264,dynamic_world_mode_v1
+2026,Badagry,city,4,crops,2.136,264,dynamic_world_mode_v1
+2026,Badagry,city,5,shrub_and_scrub,7.037,264,dynamic_world_mode_v1
+2026,Badagry,city,6,built,33.85,264,dynamic_world_mode_v1
+2026,Badagry,city,7,bare,1.419,264,dynamic_world_mode_v1
+2026,Badagry,city,8,snow_and_ice,0.337,264,dynamic_world_mode_v1
+2026,Bonny,city,0,water,117.546,264,dynamic_world_mode_v1
+2026,Bonny,city,1,trees,87.129,264,dynamic_world_mode_v1
+2026,Bonny,city,2,grass,1.267,264,dynamic_world_mode_v1
+2026,Bonny,city,3,flooded_vegetation,8.393,264,dynamic_world_mode_v1
+2026,Bonny,city,4,crops,7.735,264,dynamic_world_mode_v1
+2026,Bonny,city,5,shrub_and_scrub,0.868,264,dynamic_world_mode_v1
+2026,Bonny,city,6,built,8.971,264,dynamic_world_mode_v1
+2026,Bonny,city,7,bare,1.414,264,dynamic_world_mode_v1
+2026,Bonny,city,8,snow_and_ice,1.699,264,dynamic_world_mode_v1
+2026,Brass,city,0,water,121.104,264,dynamic_world_mode_v1
+2026,Brass,city,1,trees,65.131,264,dynamic_world_mode_v1
+2026,Brass,city,2,grass,0.493,264,dynamic_world_mode_v1
+2026,Brass,city,3,flooded_vegetation,0.455,264,dynamic_world_mode_v1
+2026,Brass,city,4,crops,0.452,264,dynamic_world_mode_v1
+2026,Brass,city,5,shrub_and_scrub,0.152,264,dynamic_world_mode_v1
+2026,Brass,city,6,built,4.166,264,dynamic_world_mode_v1
+2026,Brass,city,7,bare,1.266,264,dynamic_world_mode_v1
+2026,Brass,city,8,snow_and_ice,0.546,264,dynamic_world_mode_v1
+2026,Burutu,city,0,water,72.834,264,dynamic_world_mode_v1
+2026,Burutu,city,1,trees,68.214,264,dynamic_world_mode_v1
+2026,Burutu,city,2,grass,1.169,264,dynamic_world_mode_v1
+2026,Burutu,city,3,flooded_vegetation,3.723,264,dynamic_world_mode_v1
+2026,Burutu,city,4,crops,0.032,264,dynamic_world_mode_v1
+2026,Burutu,city,5,shrub_and_scrub,0.189,264,dynamic_world_mode_v1
+2026,Burutu,city,6,built,0.937,264,dynamic_world_mode_v1
+2026,Burutu,city,7,bare,0.394,264,dynamic_world_mode_v1
+2026,Burutu,city,8,snow_and_ice,0.123,264,dynamic_world_mode_v1
+2026,Calabar,city,0,water,3.444,264,dynamic_world_mode_v1
+2026,Calabar,city,1,trees,8.734,264,dynamic_world_mode_v1
+2026,Calabar,city,2,grass,0.132,264,dynamic_world_mode_v1
+2026,Calabar,city,3,flooded_vegetation,0.007,264,dynamic_world_mode_v1
+2026,Calabar,city,4,crops,0.052,264,dynamic_world_mode_v1
+2026,Calabar,city,5,shrub_and_scrub,0.028,264,dynamic_world_mode_v1
+2026,Calabar,city,6,built,2.18,264,dynamic_world_mode_v1
+2026,Calabar,city,7,bare,0.111,264,dynamic_world_mode_v1
+2026,Calabar,city,8,snow_and_ice,0.082,264,dynamic_world_mode_v1
+2026,Eket,city,0,water,1.086,264,dynamic_world_mode_v1
+2026,Eket,city,1,trees,5.392,264,dynamic_world_mode_v1
+2026,Eket,city,2,grass,0.031,264,dynamic_world_mode_v1
+2026,Eket,city,3,flooded_vegetation,0.0,264,dynamic_world_mode_v1
+2026,Eket,city,4,crops,0.134,264,dynamic_world_mode_v1
+2026,Eket,city,5,shrub_and_scrub,0.052,264,dynamic_world_mode_v1
+2026,Eket,city,6,built,0.989,264,dynamic_world_mode_v1
+2026,Eket,city,7,bare,0.013,264,dynamic_world_mode_v1
+2026,Eket,city,8,snow_and_ice,0.207,264,dynamic_world_mode_v1
+2026,Epe,city,0,water,8.198,264,dynamic_world_mode_v1
+2026,Epe,city,1,trees,14.957,264,dynamic_world_mode_v1
+2026,Epe,city,2,grass,0.253,264,dynamic_world_mode_v1
+2026,Epe,city,3,flooded_vegetation,0.014,264,dynamic_world_mode_v1
+2026,Epe,city,4,crops,0.201,264,dynamic_world_mode_v1
+2026,Epe,city,5,shrub_and_scrub,0.227,264,dynamic_world_mode_v1
+2026,Epe,city,6,built,4.081,264,dynamic_world_mode_v1
+2026,Epe,city,7,bare,0.046,264,dynamic_world_mode_v1
+2026,Epe,city,8,snow_and_ice,0.038,264,dynamic_world_mode_v1
+2026,Ibeno,city,0,water,116.188,264,dynamic_world_mode_v1
+2026,Ibeno,city,1,trees,27.712,264,dynamic_world_mode_v1
+2026,Ibeno,city,2,grass,1.509,264,dynamic_world_mode_v1
+2026,Ibeno,city,3,flooded_vegetation,1.147,264,dynamic_world_mode_v1
+2026,Ibeno,city,4,crops,4.43,264,dynamic_world_mode_v1
+2026,Ibeno,city,5,shrub_and_scrub,0.575,264,dynamic_world_mode_v1
+2026,Ibeno,city,6,built,3.11,264,dynamic_world_mode_v1
+2026,Ibeno,city,7,bare,1.474,264,dynamic_world_mode_v1
+2026,Ibeno,city,8,snow_and_ice,0.476,264,dynamic_world_mode_v1
+2026,Igbokoda,city,0,water,1.438,264,dynamic_world_mode_v1
+2026,Igbokoda,city,1,trees,50.388,264,dynamic_world_mode_v1
+2026,Igbokoda,city,2,grass,0.994,264,dynamic_world_mode_v1
+2026,Igbokoda,city,3,flooded_vegetation,4.091,264,dynamic_world_mode_v1
+2026,Igbokoda,city,4,crops,0.088,264,dynamic_world_mode_v1
+2026,Igbokoda,city,5,shrub_and_scrub,1.064,264,dynamic_world_mode_v1
+2026,Igbokoda,city,6,built,0.934,264,dynamic_world_mode_v1
+2026,Igbokoda,city,7,bare,1.178,264,dynamic_world_mode_v1
+2026,Igbokoda,city,8,snow_and_ice,0.782,264,dynamic_world_mode_v1
+2026,Lagos Island,city,0,water,103.961,264,dynamic_world_mode_v1
+2026,Lagos Island,city,1,trees,9.818,264,dynamic_world_mode_v1
+2026,Lagos Island,city,2,grass,0.373,264,dynamic_world_mode_v1
+2026,Lagos Island,city,3,flooded_vegetation,1.384,264,dynamic_world_mode_v1
+2026,Lagos Island,city,4,crops,0.845,264,dynamic_world_mode_v1
+2026,Lagos Island,city,5,shrub_and_scrub,3.012,264,dynamic_world_mode_v1
+2026,Lagos Island,city,6,built,59.17,264,dynamic_world_mode_v1
+2026,Lagos Island,city,7,bare,10.982,264,dynamic_world_mode_v1
+2026,Lagos Island,city,8,snow_and_ice,0.1,264,dynamic_world_mode_v1
+2026,Lekki,city,0,water,128.734,264,dynamic_world_mode_v1
+2026,Lekki,city,1,trees,18.013,264,dynamic_world_mode_v1
+2026,Lekki,city,2,grass,0.769,264,dynamic_world_mode_v1
+2026,Lekki,city,3,flooded_vegetation,1.09,264,dynamic_world_mode_v1
+2026,Lekki,city,4,crops,1.042,264,dynamic_world_mode_v1
+2026,Lekki,city,5,shrub_and_scrub,0.822,264,dynamic_world_mode_v1
+2026,Lekki,city,6,built,58.656,264,dynamic_world_mode_v1
+2026,Lekki,city,7,bare,3.982,264,dynamic_world_mode_v1
+2026,Lekki,city,8,snow_and_ice,0.034,264,dynamic_world_mode_v1
+2026,Oron,city,0,water,55.522,264,dynamic_world_mode_v1
+2026,Oron,city,1,trees,41.957,264,dynamic_world_mode_v1
+2026,Oron,city,2,grass,0.444,264,dynamic_world_mode_v1
+2026,Oron,city,3,flooded_vegetation,0.002,264,dynamic_world_mode_v1
+2026,Oron,city,4,crops,2.147,264,dynamic_world_mode_v1
+2026,Oron,city,5,shrub_and_scrub,0.036,264,dynamic_world_mode_v1
+2026,Oron,city,6,built,2.117,264,dynamic_world_mode_v1
+2026,Oron,city,7,bare,0.209,264,dynamic_world_mode_v1
+2026,Oron,city,8,snow_and_ice,0.245,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,0,water,28.532,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,1,trees,33.36,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,2,grass,5.405,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,3,flooded_vegetation,6.42,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,4,crops,8.152,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,5,shrub_and_scrub,0.628,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,6,built,117.156,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,7,bare,1.47,264,dynamic_world_mode_v1
+2026,Port Harcourt,city,8,snow_and_ice,0.037,264,dynamic_world_mode_v1
+2026,Warri,city,0,water,5.109,264,dynamic_world_mode_v1
+2026,Warri,city,1,trees,28.582,264,dynamic_world_mode_v1
+2026,Warri,city,2,grass,1.134,264,dynamic_world_mode_v1
+2026,Warri,city,3,flooded_vegetation,7.235,264,dynamic_world_mode_v1
+2026,Warri,city,4,crops,0.342,264,dynamic_world_mode_v1
+2026,Warri,city,5,shrub_and_scrub,0.274,264,dynamic_world_mode_v1
+2026,Warri,city,6,built,20.626,264,dynamic_world_mode_v1
+2026,Warri,city,7,bare,0.215,264,dynamic_world_mode_v1
+2026,Warri,city,8,snow_and_ice,0.275,264,dynamic_world_mode_v1
+2026,Yenagoa,city,0,water,9.07,264,dynamic_world_mode_v1
+2026,Yenagoa,city,1,trees,45.507,264,dynamic_world_mode_v1
+2026,Yenagoa,city,2,grass,2.11,264,dynamic_world_mode_v1
+2026,Yenagoa,city,3,flooded_vegetation,6.937,264,dynamic_world_mode_v1
+2026,Yenagoa,city,4,crops,0.793,264,dynamic_world_mode_v1
+2026,Yenagoa,city,5,shrub_and_scrub,1.002,264,dynamic_world_mode_v1
+2026,Yenagoa,city,6,built,10.138,264,dynamic_world_mode_v1
+2026,Yenagoa,city,7,bare,0.271,264,dynamic_world_mode_v1
+2026,Yenagoa,city,8,snow_and_ice,0.263,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,0,water,107.282,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,1,trees,666.822,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,2,grass,32.616,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,3,flooded_vegetation,7.037,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,4,crops,103.705,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,5,shrub_and_scrub,8.306,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,6,built,55.074,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,7,bare,8.398,264,dynamic_world_mode_v1
+2026,Akwa Ibom,state,8,snow_and_ice,12.456,264,dynamic_world_mode_v1
+2026,Bayelsa,state,0,water,291.554,264,dynamic_world_mode_v1
+2026,Bayelsa,state,1,trees,1509.239,264,dynamic_world_mode_v1
+2026,Bayelsa,state,2,grass,10.585,264,dynamic_world_mode_v1
+2026,Bayelsa,state,3,flooded_vegetation,57.809,264,dynamic_world_mode_v1
+2026,Bayelsa,state,4,crops,6.837,264,dynamic_world_mode_v1
+2026,Bayelsa,state,5,shrub_and_scrub,4.757,264,dynamic_world_mode_v1
+2026,Bayelsa,state,6,built,38.96,264,dynamic_world_mode_v1
+2026,Bayelsa,state,7,bare,9.711,264,dynamic_world_mode_v1
+2026,Bayelsa,state,8,snow_and_ice,13.169,264,dynamic_world_mode_v1
+2026,Cross River,state,0,water,103.209,264,dynamic_world_mode_v1
+2026,Cross River,state,1,trees,4099.791,264,dynamic_world_mode_v1
+2026,Cross River,state,2,grass,48.714,264,dynamic_world_mode_v1
+2026,Cross River,state,3,flooded_vegetation,14.626,264,dynamic_world_mode_v1
+2026,Cross River,state,4,crops,14.659,264,dynamic_world_mode_v1
+2026,Cross River,state,5,shrub_and_scrub,102.219,264,dynamic_world_mode_v1
+2026,Cross River,state,6,built,91.322,264,dynamic_world_mode_v1
+2026,Cross River,state,7,bare,23.447,264,dynamic_world_mode_v1
+2026,Cross River,state,8,snow_and_ice,29.735,264,dynamic_world_mode_v1
+2026,Delta,state,0,water,350.266,264,dynamic_world_mode_v1
+2026,Delta,state,1,trees,2391.43,264,dynamic_world_mode_v1
+2026,Delta,state,2,grass,126.051,264,dynamic_world_mode_v1
+2026,Delta,state,3,flooded_vegetation,212.924,264,dynamic_world_mode_v1
+2026,Delta,state,4,crops,117.763,264,dynamic_world_mode_v1
+2026,Delta,state,5,shrub_and_scrub,96.867,264,dynamic_world_mode_v1
+2026,Delta,state,6,built,228.779,264,dynamic_world_mode_v1
+2026,Delta,state,7,bare,26.856,264,dynamic_world_mode_v1
+2026,Delta,state,8,snow_and_ice,22.586,264,dynamic_world_mode_v1
+2026,Lagos,state,0,water,510.02,264,dynamic_world_mode_v1
+2026,Lagos,state,1,trees,457.333,264,dynamic_world_mode_v1
+2026,Lagos,state,2,grass,21.243,264,dynamic_world_mode_v1
+2026,Lagos,state,3,flooded_vegetation,22.691,264,dynamic_world_mode_v1
+2026,Lagos,state,4,crops,12.683,264,dynamic_world_mode_v1
+2026,Lagos,state,5,shrub_and_scrub,39.649,264,dynamic_world_mode_v1
+2026,Lagos,state,6,built,383.98,264,dynamic_world_mode_v1
+2026,Lagos,state,7,bare,24.536,264,dynamic_world_mode_v1
+2026,Lagos,state,8,snow_and_ice,1.901,264,dynamic_world_mode_v1
+2026,Ogun,state,0,water,28.834,264,dynamic_world_mode_v1
+2026,Ogun,state,1,trees,2728.097,264,dynamic_world_mode_v1
+2026,Ogun,state,2,grass,311.321,264,dynamic_world_mode_v1
+2026,Ogun,state,3,flooded_vegetation,3.6,264,dynamic_world_mode_v1
+2026,Ogun,state,4,crops,75.976,264,dynamic_world_mode_v1
+2026,Ogun,state,5,shrub_and_scrub,106.661,264,dynamic_world_mode_v1
+2026,Ogun,state,6,built,151.251,264,dynamic_world_mode_v1
+2026,Ogun,state,7,bare,4.569,264,dynamic_world_mode_v1
+2026,Ogun,state,8,snow_and_ice,11.782,264,dynamic_world_mode_v1
+2026,Ondo,state,0,water,123.924,264,dynamic_world_mode_v1
+2026,Ondo,state,1,trees,5217.918,264,dynamic_world_mode_v1
+2026,Ondo,state,2,grass,47.992,264,dynamic_world_mode_v1
+2026,Ondo,state,3,flooded_vegetation,80.832,264,dynamic_world_mode_v1
+2026,Ondo,state,4,crops,21.244,264,dynamic_world_mode_v1
+2026,Ondo,state,5,shrub_and_scrub,140.962,264,dynamic_world_mode_v1
+2026,Ondo,state,6,built,398.002,264,dynamic_world_mode_v1
+2026,Ondo,state,7,bare,21.432,264,dynamic_world_mode_v1
+2026,Ondo,state,8,snow_and_ice,41.033,264,dynamic_world_mode_v1
+2026,Rivers,state,0,water,632.346,264,dynamic_world_mode_v1
+2026,Rivers,state,1,trees,2229.482,264,dynamic_world_mode_v1
+2026,Rivers,state,2,grass,102.589,264,dynamic_world_mode_v1
+2026,Rivers,state,3,flooded_vegetation,173.816,264,dynamic_world_mode_v1
+2026,Rivers,state,4,crops,122.706,264,dynamic_world_mode_v1
+2026,Rivers,state,5,shrub_and_scrub,20.197,264,dynamic_world_mode_v1
+2026,Rivers,state,6,built,296.448,264,dynamic_world_mode_v1
+2026,Rivers,state,7,bare,23.525,264,dynamic_world_mode_v1
+2026,Rivers,state,8,snow_and_ice,31.613,264,dynamic_world_mode_v1
