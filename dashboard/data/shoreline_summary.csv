@@ -1,0 +1,25 @@
+id,kind,baseline_year,baseline_water_km2,latest_year,latest_water_km2,change_km2,annual_change_km2,coastline_km,confidence
+Akwa Ibom,state,2017,0.0,2026,364.954,364.954,41.385,97.9,standard
+Ayetoro,city,2017,42.25,2026,84.22,41.97,6.038,0,standard
+Badagry,city,2017,61.014,2026,60.796,-0.218,2.802,0,standard
+Bayelsa,state,2017,0.0,2026,678.19,678.19,69.307,179.1,standard
+Bonny,city,2017,0.0,2026,59.352,59.352,6.771,0,standard
+Brass,city,2017,0.0,2026,60.096,60.096,6.878,0,standard
+Burutu,city,2017,0.0,2026,0.0,0.0,0.0,0,standard
+Calabar,city,2017,0.0,2026,0.0,0.0,0.0,0,standard
+Cross River,state,2017,0.0,2026,63.231,63.231,7.031,9.8,low
+Delta,state,2017,0.0,2026,373.976,373.976,39.672,91.9,standard
+Eket,city,2017,0.0,2026,0.173,0.173,0.064,0,standard
+Epe,city,2017,0.0,2026,0.0,0.0,0.0,0,standard
+Ibeno,city,2017,0.0,2026,59.29,59.29,7.152,0,standard
+Igbokoda,city,2017,0.0,2026,0.0,0.0,0.0,0,standard
+Lagos,state,2017,146.8,2026,639.006,492.206,58.18,180.8,standard
+Lagos Island,city,2017,0.0,2026,50.942,50.942,5.547,0,standard
+Lekki,city,2017,0.0,2026,50.599,50.599,5.735,0,standard
+Ogun,state,2017,5.151,2026,43.667,38.516,4.605,11.0,low
+Ondo,state,2017,109.47,2026,285.64,176.17,23.766,75.0,standard
+Oron,city,2017,0.0,2026,0.0,0.0,0.0,0,standard
+Port Harcourt,city,2017,0.0,2026,0.0,0.0,0.0,0,standard
+Rivers,state,2017,0.0,2026,500.698,500.698,54.824,111.0,standard
+Warri,city,2017,0.0,2026,0.0,0.0,0.0,0,standard
+Yenagoa,city,2017,0.0,2026,0.0,0.0,0.0,0,standard

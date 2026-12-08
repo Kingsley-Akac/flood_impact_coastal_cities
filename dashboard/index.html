@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore coastal flood exposure, shoreline water extent, and land-cover change across Nigeria.">
+  <title>Nigeria Coastal Change & Flood Impact</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Coastal change dashboard home">
+      <span class="brand-mark" aria-hidden="true">≈</span>
+      <span>Nigeria <strong>Coastal Observatory</strong></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#explore">Explore</a>
+      <a href="#trends">Trends</a>
+      <a href="#about">Methods</a>
+    </nav>
+    <span class="live-badge"><span></span> Satellite analysis · 2000–2026</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow">COASTAL RISK · NIGERIA</p>
+        <h1>See how the coast is changing.</h1>
+        <p class="intro-copy">Explore flood extent, coastal water area, and land-cover change across Nigeria’s coastal states and cities.</p>
+      </div>
+      <div class="intro-note">
+        <span class="note-icon" aria-hidden="true">i</span>
+        <span>Satellite-derived estimates are indicators, not official disaster records.</span>
+      </div>
+    </section>
+
+    <section id="explore" class="explorer">
+      <div class="map-column">
+        <div class="map-toolbar">
+          <div>
+            <p class="eyebrow">INTERACTIVE MAP</p>
+            <h2>Coastal states & cities</h2>
+          </div>
+          <label class="year-control" for="map-year">
+            Flood layer
+            <select id="map-year" aria-label="Year for map flood layer"></select>
+          </label>
+        </div>
+        <div id="map" role="application" aria-label="Map of Nigerian states and coastal cities"></div>
+        <div class="map-footer">
+          <span><i class="legend-swatch low"></i>Lower flood share</span>
+          <span><i class="legend-swatch mid"></i>Moderate</span>
+          <span><i class="legend-swatch high"></i>Higher</span>
+          <span><i class="legend-swatch none"></i>No estimate</span>
+          <span class="map-hint">Select a state or city marker to explore its data</span>
+        </div>
+      </div>
+
+      <aside class="detail-column" aria-live="polite">
+        <div class="detail-heading">
+          <div>
+            <p class="eyebrow" id="region-type">COASTAL STATE</p>
+            <h2 id="region-name">Lagos</h2>
+          </div>
+          <div class="region-actions">
+            <label class="sr-only" for="region-picker">Choose a state or city</label>
+            <select id="region-picker" aria-label="Choose a state or city"></select>
+            <button type="button" id="share-selection" class="share-button">Copy link</button>
+          </div>
+        </div>
+        <p id="region-description" class="region-description">Choose a state boundary or city marker on the map.</p>
+
+        <div class="metric-grid">
+          <article class="metric">
+            <span>Latest flood extent</span>
+            <strong id="metric-flood">—</strong>
+            <small id="metric-flood-year">—</small>
+          </article>
+          <article class="metric">
+            <span>Coastal water area</span>
+            <strong id="metric-shore">—</strong>
+            <small>within the 3 km coastal strip</small>
+          </article>
+          <article class="metric">
+            <span>Shoreline length</span>
+            <strong id="metric-coast">—</strong>
+            <small>open-sea coastline</small>
+          </article>
+          <article class="metric">
+            <span>Built-up land change</span>
+            <strong id="metric-built">—</strong>
+            <small id="metric-built-years">2016–2026</small>
+          </article>
+        </div>
+
+        <div class="chart-stack" id="trends">
+          <article class="chart-card">
+            <div class="chart-heading">
+              <div><h3>Annual flood extent</h3><p>Flooded area · July–November</p></div>
+              <span class="chart-unit">km²</span>
+            </div>
+            <div class="chart-wrap"><canvas id="flood-chart" aria-label="Annual flood extent chart"></canvas></div>
+            <p class="chart-footnote" id="flood-note">Gaps indicate years without a reliable estimate.</p>
+          </article>
+          <article class="chart-card">
+            <div class="chart-heading">
+              <div><h3>Coastal water-area trend</h3><p>Water area inside the coastal strip, not erosion distance</p></div>
+              <span class="chart-unit">km²</span>
+            </div>
+            <div class="chart-wrap"><canvas id="shore-chart" aria-label="Annual coastal water-area chart"></canvas></div>
+            <p class="chart-footnote">Annual water area is a shoreline-change indicator; it is not a measured shoreline-retreat rate.</p>
+          </article>
+          <article class="chart-card">
+            <div class="chart-heading">
+              <div><h3>Land cover through time</h3><p>Annual dominant class area · Dynamic World</p></div>
+              <span class="chart-unit">km²</span>
+            </div>
+            <div class="chart-wrap chart-wrap-tall"><canvas id="lulc-chart" aria-label="Annual land-cover chart"></canvas></div>
+          </article>
+          <article class="chart-card">
+            <div class="chart-heading">
+              <div><h3>Flood exposure by land cover</h3><p>Land-cover classes intersecting the flood mask</p></div>
+              <span class="chart-unit">km²</span>
+            </div>
+            <div class="chart-wrap chart-wrap-tall"><canvas id="impact-chart" aria-label="Annual flood exposure by land-cover class chart"></canvas></div>
+          </article>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="methodology">
+      <div>
+        <p class="eyebrow">HOW TO READ THIS</p>
+        <h2>Evidence from multiple satellites.</h2>
+      </div>
+      <div class="method-grid">
+        <article><span class="method-number">01</span><h3>Flood extent</h3><p>Annual July–November estimates prioritize Sentinel-1 radar from 2015 onward, with Landsat and MODIS for earlier years. Harmonization and coverage gaps are shown in the source-quality note.</p></article>
+        <article><span class="method-number">02</span><h3>Coastal water</h3><p>Sentinel-2 estimates the water area inside a 3 km coastal strip. This is not a direct shoreline-position measurement or a surveyed erosion rate.</p></article>
+        <article><span class="method-number">03</span><h3>Land cover & exposure</h3><p>Dynamic World provides annual dominant land-cover classes. Flood exposure shows the mapped class composition intersecting the radar-derived flood mask; it is not a count of people or damage.</p></article>
+      </div>
+      <p class="source-line">Sources: FAO GAUL 2025, Sentinel-1, Sentinel-2, JRC Global Surface Water, MODIS, and Google Dynamic World. Map tiles © OpenStreetMap contributors.</p>
+    </section>
+  </main>
+  <footer>
+    <span>Nigeria Coastal Observatory</span>
+    <span>For research and planning · Verify critical decisions with local data.</span>
+  </footer>
+</body>
+</html>

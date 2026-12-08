@@ -1,0 +1,649 @@
+year,id,kind,flood_km2,source,source_flood_km2,calibration_factor,calibration_n,calibration_status,nodata_km2,n_images
+2000,Akwa Ibom,state,,modis,2.879,,0,low_coverage,4437.07,19
+2000,Ayetoro,city,2.823,modis,2.47,1.142919,12,median_ratio,7.09,19
+2000,Badagry,city,7.683,modis,1.974,3.892065,12,median_ratio,0,19
+2000,Bayelsa,state,51.45,modis,15.163,3.393096,12,median_ratio,2624.2,19
+2000,Bonny,city,3.047,modis,3.789,0.804262,12,median_ratio,21.068,19
+2000,Brass,city,2.017,modis,2.214,0.910997,12,median_ratio,53.196,19
+2000,Burutu,city,3.194,modis,3.242,0.985116,12,median_ratio,80.37,19
+2000,Calabar,city,1.764,modis,0.247,7.141414,6,median_ratio,65.509,19
+2000,Cross River,state,94.115,modis,11.34,8.299348,11,median_ratio,5515.086,19
+2000,Delta,state,137.479,modis,65.647,2.094223,11,median_ratio,3522.851,19
+2000,Eket,city,,modis,0.0,,0,low_coverage,239.124,19
+2000,Epe,city,1.364,modis,3.079,0.442948,12,median_ratio,44.8,19
+2000,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,88.483,19
+2000,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,24.265,19
+2000,Lagos,state,64.205,modis,70.438,0.911511,12,median_ratio,161.642,19
+2000,Lagos Island,city,8.353,modis,7.719,1.082109,12,median_ratio,6.185,19
+2000,Lekki,city,4.783,modis,8.097,0.590674,12,median_ratio,5.125,19
+2000,Ogun,state,42.846,modis,12.166,3.521759,12,median_ratio,502.884,19
+2000,Ondo,state,38.015,modis,13.87,2.740813,12,median_ratio,412.98,19
+2000,Oron,city,0.575,modis,0.89,0.645841,10,median_ratio,145.855,19
+2000,Port Harcourt,city,,modis,0.0,,0,low_coverage,170.321,19
+2000,Rivers,state,54.539,modis,30.436,1.791939,12,median_ratio,3943.253,19
+2000,Warri,city,0.0,modis,0.0,7.152834,6,median_ratio,130.564,19
+2000,Yenagoa,city,4.214,modis,0.247,17.062626,5,median_ratio,64.735,19
+2001,Akwa Ibom,state,,modis,4.796,,0,low_coverage,3740.746,19
+2001,Ayetoro,city,2.54,modis,2.222,1.142919,12,median_ratio,9.135,19
+2001,Badagry,city,7.235,modis,1.859,3.892065,12,median_ratio,21.164,19
+2001,Bayelsa,state,82.052,modis,24.182,3.393096,12,median_ratio,2681.621,19
+2001,Bonny,city,2.911,modis,3.619,0.804262,12,median_ratio,20.183,19
+2001,Brass,city,1.805,modis,1.981,0.910997,12,median_ratio,58.691,19
+2001,Burutu,city,3.194,modis,3.242,0.985116,12,median_ratio,22.014,19
+2001,Calabar,city,2.807,modis,0.393,7.141414,6,median_ratio,109.629,19
+2001,Cross River,state,59.008,modis,7.11,8.299348,11,median_ratio,5096.454,19
+2001,Delta,state,160.436,modis,76.609,2.094223,11,median_ratio,3604.31,19
+2001,Eket,city,,modis,0.0,,0,low_coverage,232.248,19
+2001,Epe,city,2.972,modis,6.709,0.442948,12,median_ratio,33.978,19
+2001,Ibeno,city,2.039,modis,0.248,8.221774,3,median_ratio,85.378,19
+2001,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,156.312,19
+2001,Lagos,state,73.864,modis,81.035,0.911511,12,median_ratio,723.449,19
+2001,Lagos Island,city,8.921,modis,8.244,1.082109,12,median_ratio,80.507,19
+2001,Lekki,city,4.96,modis,8.398,0.590674,12,median_ratio,18.284,19
+2001,Ogun,state,31.245,modis,8.872,3.521759,12,median_ratio,3920.106,19
+2001,Ondo,state,36.412,modis,13.285,2.740813,12,median_ratio,2504.772,19
+2001,Oron,city,0.734,modis,1.137,0.645841,10,median_ratio,117.457,19
+2001,Port Harcourt,city,0.847,modis,0.247,3.428634,4,median_ratio,68.536,19
+2001,Rivers,state,70.21,modis,39.181,1.791939,12,median_ratio,2510.557,19
+2001,Warri,city,1.767,modis,0.247,7.152834,6,median_ratio,92.467,19
+2001,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,65.846,19
+2002,Akwa Ibom,state,12.174,modis,3.878,3.139161,8,median_ratio,3334.299,19
+2002,Ayetoro,city,3.668,modis,3.209,1.142919,12,median_ratio,18.036,19
+2002,Badagry,city,10.567,modis,2.715,3.892065,12,median_ratio,18.046,19
+2002,Bayelsa,state,51.561,modis,15.196,3.393096,12,median_ratio,2289.36,19
+2002,Bonny,city,2.052,modis,2.551,0.804262,12,median_ratio,42.407,19
+2002,Brass,city,1.354,modis,1.486,0.910997,12,median_ratio,14.335,19
+2002,Burutu,city,1.975,modis,2.005,0.985116,12,median_ratio,72.495,19
+2002,Calabar,city,1.764,modis,0.247,7.141414,6,median_ratio,59.774,19
+2002,Cross River,state,44.642,modis,5.379,8.299348,11,median_ratio,4493.091,19
+2002,Delta,state,113.287,modis,54.095,2.094223,11,median_ratio,6014.826,19
+2002,Eket,city,,modis,0.0,,0,insufficient_overlap,118.997,19
+2002,Epe,city,2.669,modis,6.026,0.442948,12,median_ratio,44.918,19
+2002,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,70.095,19
+2002,Igbokoda,city,,modis,0.0,,0,low_coverage,159.147,19
+2002,Lagos,state,71.332,modis,78.257,0.911511,12,median_ratio,555.761,19
+2002,Lagos Island,city,11.452,modis,10.583,1.082109,12,median_ratio,49.275,19
+2002,Lekki,city,4.377,modis,7.411,0.590674,12,median_ratio,6.901,19
+2002,Ogun,state,29.766,modis,8.452,3.521759,12,median_ratio,2185.916,19
+2002,Ondo,state,24.925,modis,9.094,2.740813,12,median_ratio,1255.935,19
+2002,Oron,city,0.799,modis,1.237,0.645841,10,median_ratio,95.13,19
+2002,Port Harcourt,city,0.0,modis,0.0,3.428634,4,median_ratio,118.077,19
+2002,Rivers,state,56.695,modis,31.639,1.791939,12,median_ratio,3308.333,19
+2002,Warri,city,0.0,modis,0.0,7.152834,6,median_ratio,121.546,19
+2002,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,73.694,19
+2003,Akwa Ibom,state,6.727,modis,2.143,3.139161,8,median_ratio,3197.381,19
+2003,Ayetoro,city,6.491,modis,5.679,1.142919,12,median_ratio,13.392,19
+2003,Badagry,city,15.358,modis,3.946,3.892065,12,median_ratio,0.662,19
+2003,Bayelsa,state,72.711,modis,21.429,3.393096,12,median_ratio,1039.932,19
+2003,Bonny,city,3.047,modis,3.789,0.804262,12,median_ratio,27.037,19
+2003,Brass,city,2.256,modis,2.476,0.910997,12,median_ratio,13.047,19
+2003,Burutu,city,2.219,modis,2.253,0.985116,12,median_ratio,2.643,19
+2003,Calabar,city,0.0,modis,0.0,7.141414,6,median_ratio,74.919,19
+2003,Cross River,state,91.658,modis,11.044,8.299348,11,median_ratio,4738.082,19
+2003,Delta,state,126.009,modis,60.17,2.094223,11,median_ratio,1657.053,19
+2003,Eket,city,,modis,0.0,,0,insufficient_overlap,110.219,19
+2003,Epe,city,1.773,modis,4.003,0.442948,12,median_ratio,20.115,19
+2003,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,44.91,19
+2003,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,23.721,19
+2003,Lagos,state,58.503,modis,64.182,0.911511,12,median_ratio,160.34,19
+2003,Lagos Island,city,10.702,modis,9.89,1.082109,12,median_ratio,14.356,19
+2003,Lekki,city,5.981,modis,10.126,0.590674,12,median_ratio,2.961,19
+2003,Ogun,state,30.999,modis,8.802,3.521759,12,median_ratio,1155.121,19
+2003,Ondo,state,32.692,modis,11.928,2.740813,12,median_ratio,954.3,19
+2003,Oron,city,0.959,modis,1.485,0.645841,10,median_ratio,82.68,19
+2003,Port Harcourt,city,0.0,modis,0.0,3.428634,4,median_ratio,92.669,19
+2003,Rivers,state,66.773,modis,37.263,1.791939,12,median_ratio,1472.168,19
+2003,Warri,city,0.0,modis,0.0,7.152834,6,median_ratio,9.888,19
+2003,Yenagoa,city,4.214,modis,0.247,17.062626,5,median_ratio,33.13,19
+2004,Akwa Ibom,state,14.955,modis,4.764,3.139161,8,median_ratio,1353.256,19
+2004,Ayetoro,city,5.783,modis,5.06,1.142919,12,median_ratio,15.781,19
+2004,Badagry,city,9.606,modis,2.468,3.892065,12,median_ratio,4.592,19
+2004,Bayelsa,state,43.605,modis,12.851,3.393096,12,median_ratio,1617.135,19
+2004,Bonny,city,3.047,modis,3.789,0.804262,12,median_ratio,9.853,19
+2004,Brass,city,3.384,modis,3.715,0.910997,12,median_ratio,26.165,19
+2004,Burutu,city,1.732,modis,1.758,0.985116,12,median_ratio,0.247,19
+2004,Calabar,city,1.764,modis,0.247,7.141414,6,median_ratio,4.52,19
+2004,Cross River,state,46.153,modis,5.561,8.299348,11,median_ratio,1797.13,19
+2004,Delta,state,79.386,modis,37.907,2.094223,11,median_ratio,1554.755,19
+2004,Eket,city,,modis,0.0,,0,insufficient_overlap,40.519,19
+2004,Epe,city,1.366,modis,3.084,0.442948,12,median_ratio,44.567,19
+2004,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,54.12,19
+2004,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,9.215,19
+2004,Lagos,state,49.245,modis,54.026,0.911511,12,median_ratio,768.038,19
+2004,Lagos Island,city,7.211,modis,6.664,1.082109,12,median_ratio,84.912,19
+2004,Lekki,city,4.082,modis,6.91,0.590674,12,median_ratio,28.932,19
+2004,Ogun,state,17.862,modis,5.072,3.521759,12,median_ratio,3435.884,19
+2004,Ondo,state,30.47,modis,11.117,2.740813,12,median_ratio,272.186,19
+2004,Oron,city,0.329,modis,0.509,0.645841,10,median_ratio,48.414,19
+2004,Port Harcourt,city,,modis,0.0,,0,low_coverage,216.166,19
+2004,Rivers,state,36.29,modis,20.252,1.791939,12,median_ratio,2002.173,19
+2004,Warri,city,0.0,modis,0.0,7.152834,6,median_ratio,26.728,19
+2004,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,25.97,19
+2005,Akwa Ibom,state,15.611,modis,4.973,3.139161,8,median_ratio,3193.799,19
+2005,Ayetoro,city,6.208,modis,5.432,1.142919,12,median_ratio,7.214,19
+2005,Badagry,city,9.594,modis,2.465,3.892065,12,median_ratio,6.174,19
+2005,Bayelsa,state,103.442,modis,30.486,3.393096,12,median_ratio,1170.879,19
+2005,Bonny,city,4.312,modis,5.361,0.804262,12,median_ratio,30.312,19
+2005,Brass,city,3.597,modis,3.948,0.910997,12,median_ratio,25.26,19
+2005,Burutu,city,3.437,modis,3.489,0.985116,12,median_ratio,30.02,19
+2005,Calabar,city,4.249,modis,0.595,7.141414,6,median_ratio,127.525,19
+2005,Cross River,state,152.534,modis,18.379,8.299348,11,median_ratio,4412.062,19
+2005,Delta,state,134.696,modis,64.318,2.094223,11,median_ratio,2136.624,19
+2005,Eket,city,,modis,0.0,,0,low_coverage,163.573,19
+2005,Epe,city,2.552,modis,5.761,0.442948,12,median_ratio,7.389,19
+2005,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,88.628,19
+2005,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,51.162,19
+2005,Lagos,state,62.7,modis,68.787,0.911511,12,median_ratio,310.58,19
+2005,Lagos Island,city,11.163,modis,10.316,1.082109,12,median_ratio,8.034,19
+2005,Lekki,city,4.524,modis,7.659,0.590674,12,median_ratio,5.461,19
+2005,Ogun,state,51.492,modis,14.621,3.521759,12,median_ratio,2684.314,19
+2005,Ondo,state,35.743,modis,13.041,2.740813,12,median_ratio,922.34,19
+2005,Oron,city,1.77,modis,2.741,0.645841,10,median_ratio,125.337,19
+2005,Port Harcourt,city,2.544,modis,0.742,3.428634,4,median_ratio,99.044,19
+2005,Rivers,state,76.84,modis,42.881,1.791939,12,median_ratio,2001.348,19
+2005,Warri,city,0.0,modis,0.0,7.152834,6,median_ratio,34.549,19
+2005,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,21.834,19
+2006,Akwa Ibom,state,,modis,3.45,,0,low_coverage,4040.713,19
+2006,Ayetoro,city,3.386,modis,2.963,1.142919,12,median_ratio,39.658,19
+2006,Badagry,city,4.803,modis,1.234,3.892065,12,median_ratio,15.895,19
+2006,Bayelsa,state,61.259,modis,18.054,3.393096,12,median_ratio,3081.861,19
+2006,Bonny,city,2.052,modis,2.551,0.804262,12,median_ratio,109.685,19
+2006,Brass,city,1.579,modis,1.733,0.910997,12,median_ratio,44.526,19
+2006,Burutu,city,3.924,modis,3.983,0.985116,12,median_ratio,66.397,19
+2006,Calabar,city,0.0,modis,0.0,7.141414,6,median_ratio,105.169,19
+2006,Cross River,state,107.211,modis,12.918,8.299348,11,median_ratio,2822.498,19
+2006,Delta,state,189.364,modis,90.422,2.094223,11,median_ratio,3206.131,19
+2006,Eket,city,,modis,0.0,,0,low_coverage,185.723,19
+2006,Epe,city,1.4,modis,3.161,0.442948,12,median_ratio,38.464,19
+2006,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,104.958,19
+2006,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,120.618,19
+2006,Lagos,state,41.099,modis,45.089,0.911511,12,median_ratio,599.017,19
+2006,Lagos Island,city,7.478,modis,6.911,1.082109,12,median_ratio,75.888,19
+2006,Lekki,city,3.644,modis,6.17,0.590674,12,median_ratio,54.469,19
+2006,Ogun,state,27.1,modis,7.695,3.521759,12,median_ratio,1601.439,19
+2006,Ondo,state,31.55,modis,11.511,2.740813,12,median_ratio,1536.999,19
+2006,Oron,city,0.32,modis,0.495,0.645841,10,median_ratio,146.828,19
+2006,Port Harcourt,city,,modis,0.0,,0,low_coverage,173.658,19
+2006,Rivers,state,54.495,modis,30.411,1.791939,12,median_ratio,4089.836,19
+2006,Warri,city,0.0,modis,0.0,7.152834,6,median_ratio,74.929,19
+2006,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,104.412,19
+2007,Akwa Ibom,state,20.866,modis,6.647,3.139161,8,median_ratio,3366.102,19
+2007,Ayetoro,city,3.951,modis,3.457,1.142919,12,median_ratio,24.589,19
+2007,Badagry,city,7.683,modis,1.974,3.892065,12,median_ratio,6.416,19
+2007,Bayelsa,state,76.867,modis,22.654,3.393096,12,median_ratio,1391.731,19
+2007,Bonny,city,4.043,modis,5.027,0.804262,12,median_ratio,38.928,19
+2007,Brass,city,4.887,modis,5.364,0.910997,12,median_ratio,1.994,19
+2007,Burutu,city,3.437,modis,3.489,0.985116,12,median_ratio,30.823,19
+2007,Calabar,city,4.078,modis,0.571,7.141414,6,median_ratio,58.007,19
+2007,Cross River,state,152.185,modis,18.337,8.299348,11,median_ratio,3621.721,19
+2007,Delta,state,115.752,modis,55.272,2.094223,11,median_ratio,3031.26,19
+2007,Eket,city,,modis,0.0,,0,low_coverage,188.03,19
+2007,Epe,city,1.118,modis,2.523,0.442948,12,median_ratio,74.35,19
+2007,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,89.211,19
+2007,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,88.631,19
+2007,Lagos,state,44.078,modis,48.357,0.911511,12,median_ratio,858.871,19
+2007,Lagos Island,city,5.521,modis,5.102,1.082109,12,median_ratio,49.459,19
+2007,Lekki,city,3.613,modis,6.116,0.590674,12,median_ratio,30.063,19
+2007,Ogun,state,32.749,modis,9.299,3.521759,12,median_ratio,4472.392,19
+2007,Ondo,state,22.856,modis,8.339,2.740813,12,median_ratio,3246.354,19
+2007,Oron,city,1.383,modis,2.141,0.645841,10,median_ratio,118.446,19
+2007,Port Harcourt,city,,modis,0.0,,0,low_coverage,173.661,19
+2007,Rivers,state,60.05,modis,33.511,1.791939,12,median_ratio,2689.037,19
+2007,Warri,city,3.534,modis,0.494,7.152834,6,median_ratio,104.429,19
+2007,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,42.997,19
+2008,Akwa Ibom,state,24.303,modis,7.742,3.139161,8,median_ratio,2338.396,19
+2008,Ayetoro,city,3.95,modis,3.456,1.142919,12,median_ratio,24.18,19
+2008,Badagry,city,1.424,modis,0.366,3.892065,12,median_ratio,7.18,19
+2008,Bayelsa,state,98.461,modis,29.018,3.393096,12,median_ratio,2207.12,19
+2008,Bonny,city,5.96,modis,7.411,0.804262,12,median_ratio,50.176,19
+2008,Brass,city,4.286,modis,4.705,0.910997,12,median_ratio,40.821,19
+2008,Burutu,city,4.168,modis,4.231,0.985116,12,median_ratio,75.62,19
+2008,Calabar,city,2.807,modis,0.393,7.141414,6,median_ratio,40.284,19
+2008,Cross River,state,132.491,modis,15.964,8.299348,11,median_ratio,2405.849,19
+2008,Delta,state,160.034,modis,76.417,2.094223,11,median_ratio,3956.793,19
+2008,Eket,city,,modis,0.0,,0,insufficient_overlap,76.748,19
+2008,Epe,city,2.056,modis,4.642,0.442948,12,median_ratio,26.815,19
+2008,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,55.15,19
+2008,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,98.362,19
+2008,Lagos,state,55.604,modis,61.002,0.911511,12,median_ratio,470.996,19
+2008,Lagos Island,city,10.449,modis,9.656,1.082109,12,median_ratio,86.122,19
+2008,Lekki,city,4.346,modis,7.357,0.590674,12,median_ratio,19.266,19
+2008,Ogun,state,34.084,modis,9.678,3.521759,12,median_ratio,919.414,19
+2008,Ondo,state,27.885,modis,10.174,2.740813,12,median_ratio,1694.825,19
+2008,Oron,city,1.693,modis,2.622,0.645841,10,median_ratio,19.171,19
+2008,Port Harcourt,city,4.852,modis,1.415,3.428634,4,median_ratio,141.187,19
+2008,Rivers,state,90.547,modis,50.53,1.791939,12,median_ratio,2655.848,19
+2008,Warri,city,0.0,modis,0.0,7.152834,6,median_ratio,119.408,19
+2008,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,52.05,19
+2009,Akwa Ibom,state,10.739,modis,3.421,3.139161,8,median_ratio,2137.602,19
+2009,Ayetoro,city,3.104,modis,2.716,1.142919,12,median_ratio,2.716,19
+2009,Badagry,city,6.227,modis,1.6,3.892065,12,median_ratio,0.549,19
+2009,Bayelsa,state,70.295,modis,20.717,3.393096,12,median_ratio,723.221,19
+2009,Bonny,city,1.852,modis,2.303,0.804262,12,median_ratio,87.053,19
+2009,Brass,city,1.579,modis,1.733,0.910997,12,median_ratio,23.565,19
+2009,Burutu,city,2.252,modis,2.286,0.985116,12,median_ratio,17.376,19
+2009,Calabar,city,0.0,modis,0.0,7.141414,6,median_ratio,60.916,19
+2009,Cross River,state,47.73,modis,5.751,8.299348,11,median_ratio,1142.642,19
+2009,Delta,state,132.062,modis,63.06,2.094223,11,median_ratio,652.748,19
+2009,Eket,city,,modis,0.0,,0,insufficient_overlap,125.789,19
+2009,Epe,city,0.819,modis,1.85,0.442948,12,median_ratio,40.635,19
+2009,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,114.846,19
+2009,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,1.935,19
+2009,Lagos,state,45.623,modis,50.052,0.911511,12,median_ratio,214.9,19
+2009,Lagos Island,city,8.474,modis,7.831,1.082109,12,median_ratio,46.899,19
+2009,Lekki,city,3.617,modis,6.123,0.590674,12,median_ratio,7.431,19
+2009,Ogun,state,24.962,modis,7.088,3.521759,12,median_ratio,149.464,19
+2009,Ondo,state,17.171,modis,6.265,2.740813,12,median_ratio,41.511,19
+2009,Oron,city,0.32,modis,0.495,0.645841,10,median_ratio,96.619,19
+2009,Port Harcourt,city,0.847,modis,0.247,3.428634,4,median_ratio,124.542,19
+2009,Rivers,state,41.51,modis,23.165,1.791939,12,median_ratio,1292.992,19
+2009,Warri,city,0.0,modis,0.0,7.152834,6,median_ratio,78.26,19
+2009,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,20.927,19
+2010,Akwa Ibom,state,,modis,4.969,,0,low_coverage,3938.44,19
+2010,Ayetoro,city,2.822,modis,2.469,1.142919,12,median_ratio,7.778,19
+2010,Badagry,city,9.606,modis,2.468,3.892065,12,median_ratio,14.174,19
+2010,Bayelsa,state,92.991,modis,27.406,3.393096,12,median_ratio,2726.394,19
+2010,Bonny,city,6.648,modis,8.266,0.804262,12,median_ratio,43.78,19
+2010,Brass,city,2.226,modis,2.444,0.910997,12,median_ratio,46.495,19
+2010,Burutu,city,2.949,modis,2.994,0.985116,12,median_ratio,86.502,19
+2010,Calabar,city,1.764,modis,0.247,7.141414,6,median_ratio,23.09,19
+2010,Cross River,state,47.074,modis,5.672,8.299348,11,median_ratio,6650.491,19
+2010,Delta,state,118.104,modis,56.395,2.094223,11,median_ratio,6226.851,19
+2010,Eket,city,,modis,0.0,,0,low_coverage,194.314,19
+2010,Epe,city,2.978,modis,6.723,0.442948,12,median_ratio,25.671,19
+2010,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,111.055,19
+2010,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,58.255,19
+2010,Lagos,state,75.733,modis,83.085,0.911511,12,median_ratio,838.62,19
+2010,Lagos Island,city,9.755,modis,9.015,1.082109,12,median_ratio,91.314,19
+2010,Lekki,city,3.936,modis,6.663,0.590674,12,median_ratio,38.135,19
+2010,Ogun,state,41.536,modis,11.794,3.521759,12,median_ratio,1784.159,19
+2010,Ondo,state,21.8,modis,7.954,2.740813,12,median_ratio,3145.676,19
+2010,Oron,city,0.255,modis,0.395,0.645841,10,median_ratio,48.529,19
+2010,Port Harcourt,city,,modis,0.742,,0,low_coverage,188.025,19
+2010,Rivers,state,95.415,modis,53.247,1.791939,12,median_ratio,3207.807,19
+2010,Warri,city,,modis,0.0,,0,low_coverage,178.394,19
+2010,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,77.678,19
+2011,Akwa Ibom,state,,modis,4.985,,0,low_coverage,3637.547,19
+2011,Ayetoro,city,3.104,modis,2.716,1.142919,12,median_ratio,10.572,19
+2011,Badagry,city,5.752,modis,1.478,3.892065,12,median_ratio,0.454,19
+2011,Bayelsa,state,73.657,modis,21.708,3.393096,12,median_ratio,2119.483,19
+2011,Bonny,city,11.861,modis,14.748,0.804262,12,median_ratio,70.282,19
+2011,Brass,city,1.579,modis,1.733,0.910997,12,median_ratio,29.027,19
+2011,Burutu,city,2.621,modis,2.661,0.985116,12,median_ratio,47.137,19
+2011,Calabar,city,3.535,modis,0.495,7.141414,6,median_ratio,129.688,19
+2011,Cross River,state,189.3,modis,22.809,8.299348,11,median_ratio,6090.652,19
+2011,Delta,state,157.961,modis,75.427,2.094223,11,median_ratio,3689.215,19
+2011,Eket,city,,modis,0.0,,0,insufficient_overlap,129.01,19
+2011,Epe,city,1.633,modis,3.687,0.442948,12,median_ratio,37.323,19
+2011,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,85.702,19
+2011,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,16.59,19
+2011,Lagos,state,69.043,modis,75.746,0.911511,12,median_ratio,344.268,19
+2011,Lagos Island,city,4.167,modis,3.851,1.082109,12,median_ratio,36.641,19
+2011,Lekki,city,4.519,modis,7.65,0.590674,12,median_ratio,18.211,19
+2011,Ogun,state,40.926,modis,11.621,3.521759,12,median_ratio,1544.224,19
+2011,Ondo,state,35.91,modis,13.102,2.740813,12,median_ratio,561.338,19
+2011,Oron,city,0.808,modis,1.251,0.645841,10,median_ratio,119.7,19
+2011,Port Harcourt,city,,modis,0.178,,0,low_coverage,186.843,19
+2011,Rivers,state,101.062,modis,56.398,1.791939,12,median_ratio,3015.256,19
+2011,Warri,city,5.307,modis,0.742,7.152834,6,median_ratio,116.282,19
+2011,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,43.107,19
+2012,Akwa Ibom,state,,modis,8.601,,0,low_coverage,4285.654,19
+2012,Ayetoro,city,4.372,modis,3.825,1.142919,12,median_ratio,51.675,19
+2012,Badagry,city,7.683,modis,1.974,3.892065,12,median_ratio,18.106,19
+2012,Bayelsa,state,94.403,modis,27.822,3.393096,12,median_ratio,2325.982,19
+2012,Bonny,city,6.653,modis,8.272,0.804262,12,median_ratio,64.181,19
+2012,Brass,city,1.354,modis,1.486,0.910997,12,median_ratio,56.542,19
+2012,Burutu,city,4.411,modis,4.478,0.985116,12,median_ratio,25.107,19
+2012,Calabar,city,6.342,modis,0.888,7.141414,6,median_ratio,151.089,19
+2012,Cross River,state,300.345,modis,36.189,8.299348,11,median_ratio,8954.348,19
+2012,Delta,state,233.364,modis,111.432,2.094223,11,median_ratio,4807.541,19
+2012,Eket,city,,modis,0.0,,0,low_coverage,199.008,19
+2012,Epe,city,2.474,modis,5.586,0.442948,12,median_ratio,55.622,19
+2012,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,60.59,19
+2012,Igbokoda,city,,modis,0.0,,0,low_coverage,215.928,19
+2012,Lagos,state,56.172,modis,61.625,0.911511,12,median_ratio,1084.025,19
+2012,Lagos Island,city,5.943,modis,5.492,1.082109,12,median_ratio,108.341,19
+2012,Lekki,city,3.471,modis,5.876,0.590674,12,median_ratio,70.69,19
+2012,Ogun,state,40.18,modis,11.409,3.521759,12,median_ratio,4443.269,19
+2012,Ondo,state,28.137,modis,10.266,2.740813,12,median_ratio,4496.361,19
+2012,Oron,city,1.395,modis,2.16,0.645841,10,median_ratio,130.297,19
+2012,Port Harcourt,city,,modis,1.303,,0,low_coverage,211.832,19
+2012,Rivers,state,141.689,modis,79.07,1.791939,12,median_ratio,3402.647,19
+2012,Warri,city,3.534,modis,0.494,7.152834,6,median_ratio,73.547,19
+2012,Yenagoa,city,8.446,modis,0.495,17.062626,5,median_ratio,67.598,19
+2013,Akwa Ibom,state,,modis,4.425,,0,low_coverage,5905.43,19
+2013,Ayetoro,city,4.676,modis,4.091,1.142919,12,median_ratio,9.62,19
+2013,Badagry,city,10.555,modis,2.712,3.892065,12,median_ratio,0.598,19
+2013,Bayelsa,state,152.452,modis,44.93,3.393096,12,median_ratio,4170.94,19
+2013,Bonny,city,10.87,modis,13.515,0.804262,12,median_ratio,26.047,19
+2013,Brass,city,5.64,modis,6.191,0.910997,12,median_ratio,32.138,19
+2013,Burutu,city,5.142,modis,5.22,0.985116,12,median_ratio,93.252,19
+2013,Calabar,city,,modis,0.247,,0,low_coverage,226.246,19
+2013,Cross River,state,,modis,7.687,,0,low_coverage,12160.479,19
+2013,Delta,state,208.66,modis,99.636,2.094223,11,median_ratio,7171.46,19
+2013,Eket,city,,modis,0.0,,0,low_coverage,247.385,19
+2013,Epe,city,2.635,modis,5.948,0.442948,12,median_ratio,34.603,19
+2013,Ibeno,city,0.0,modis,0.0,8.221774,3,median_ratio,151.569,19
+2013,Igbokoda,city,,modis,0.0,,0,insufficient_overlap,137.433,19
+2013,Lagos,state,71.442,modis,78.378,0.911511,12,median_ratio,564.318,19
+2013,Lagos Island,city,4.875,modis,4.505,1.082109,12,median_ratio,46.273,19
+2013,Lekki,city,4.346,modis,7.357,0.590674,12,median_ratio,25.728,19
+2013,Ogun,state,40.891,modis,11.611,3.521759,12,median_ratio,2676.441,19
+2013,Ondo,state,42.806,modis,15.618,2.740813,12,median_ratio,3297.902,19
+2013,Oron,city,,modis,1.98,,0,low_coverage,166.061,19
+2013,Port Harcourt,city,,modis,0.495,,0,low_coverage,205.562,19
+2013,Rivers,state,120.492,modis,67.241,1.791939,12,median_ratio,4485.285,19
+2013,Warri,city,,modis,2.719,,0,low_coverage,197.46,19
+2013,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,148.486,19
+2014,Akwa Ibom,state,,modis,6.037,,0,low_coverage,3691.946,19
+2014,Ayetoro,city,5.415,modis,4.738,1.142919,12,median_ratio,7.462,19
+2014,Badagry,city,3.739,jrc,4.551,0.821584,3,median_ratio,93.03,5
+2014,Bayelsa,state,66.284,modis,19.535,3.393096,12,median_ratio,3728.128,19
+2014,Bonny,city,8.52,modis,10.593,0.804262,12,median_ratio,60.502,19
+2014,Brass,city,3.158,modis,3.467,0.910997,12,median_ratio,78.387,19
+2014,Burutu,city,1.975,modis,2.005,0.985116,12,median_ratio,71.739,19
+2014,Calabar,city,1.764,modis,0.247,7.141414,6,median_ratio,99.073,19
+2014,Cross River,state,150.542,modis,18.139,8.299348,11,median_ratio,4101.984,19
+2014,Delta,state,182.109,modis,86.958,2.094223,11,median_ratio,4793.585,19
+2014,Eket,city,,modis,0.0,,0,low_coverage,175.314,19
+2014,Epe,city,1.663,modis,3.755,0.442948,12,median_ratio,99.003,19
+2014,Ibeno,city,4.07,modis,0.495,8.221774,3,median_ratio,82.736,19
+2014,Igbokoda,city,,modis,0.0,,0,low_coverage,194.345,19
+2014,Lagos,state,50.118,modis,54.983,0.911511,12,median_ratio,1118.964,19
+2014,Lagos Island,city,3.471,modis,3.208,1.082109,12,median_ratio,87.277,19
+2014,Lekki,city,3.79,modis,6.416,0.590674,12,median_ratio,61.087,19
+2014,Ogun,state,30.41,modis,8.635,3.521759,12,median_ratio,6528.792,19
+2014,Ondo,state,37.344,modis,13.625,2.740813,12,median_ratio,3583.31,19
+2014,Oron,city,0.639,modis,0.99,0.645841,10,median_ratio,116.758,19
+2014,Port Harcourt,city,,modis,1.398,,0,low_coverage,186.144,19
+2014,Rivers,state,121.402,modis,67.749,1.791939,12,median_ratio,4077.231,19
+2014,Warri,city,3.534,modis,0.494,7.152834,6,median_ratio,96.323,19
+2014,Yenagoa,city,0.0,modis,0.0,17.062626,5,median_ratio,88.191,19
+2015,Akwa Ibom,state,36.522,s1,36.522,1.0,0,sentinel1,0,88
+2015,Ayetoro,city,3.844,s1,3.844,1.0,0,sentinel1,0,88
+2015,Badagry,city,10.7,s1,10.7,1.0,0,sentinel1,0,88
+2015,Bayelsa,state,115.023,s1,115.023,1.0,0,sentinel1,0,88
+2015,Bonny,city,7.07,s1,7.07,1.0,0,sentinel1,0,88
+2015,Brass,city,5.804,s1,5.804,1.0,0,sentinel1,0,88
+2015,Burutu,city,4.89,s1,4.89,1.0,0,sentinel1,0,88
+2015,Calabar,city,6.534,s1,6.534,1.0,0,sentinel1,0,88
+2015,Cross River,state,155.1,s1,155.1,1.0,0,sentinel1,0,88
+2015,Delta,state,162.409,s1,162.409,1.0,0,sentinel1,0,88
+2015,Eket,city,5.891,s1,5.891,1.0,0,sentinel1,0,88
+2015,Epe,city,12.956,s1,12.956,1.0,0,sentinel1,0,88
+2015,Ibeno,city,4.554,s1,4.554,1.0,0,sentinel1,0,88
+2015,Igbokoda,city,0.49,s1,0.49,1.0,0,sentinel1,0,88
+2015,Lagos,state,130.302,s1,130.302,1.0,0,sentinel1,0,88
+2015,Lagos Island,city,3.646,s1,3.646,1.0,0,sentinel1,0,88
+2015,Lekki,city,3.709,s1,3.709,1.0,0,sentinel1,0,88
+2015,Ogun,state,41.785,s1,41.785,1.0,0,sentinel1,0,88
+2015,Ondo,state,37.302,s1,37.302,1.0,0,sentinel1,0,88
+2015,Oron,city,2.358,s1,2.358,1.0,0,sentinel1,0,88
+2015,Port Harcourt,city,2.244,s1,2.244,1.0,0,sentinel1,0,88
+2015,Rivers,state,143.991,s1,143.991,1.0,0,sentinel1,0,88
+2015,Warri,city,2.112,s1,2.112,1.0,0,sentinel1,0,88
+2015,Yenagoa,city,2.56,s1,2.56,1.0,0,sentinel1,0,88
+2016,Akwa Ibom,state,10.566,s1,10.566,1.0,0,sentinel1,0,113
+2016,Ayetoro,city,4.09,s1,4.09,1.0,0,sentinel1,0,113
+2016,Badagry,city,5.04,s1,5.04,1.0,0,sentinel1,0,113
+2016,Bayelsa,state,61.912,s1,61.912,1.0,0,sentinel1,0,113
+2016,Bonny,city,10.253,s1,10.253,1.0,0,sentinel1,0,113
+2016,Brass,city,2.11,s1,2.11,1.0,0,sentinel1,0,113
+2016,Burutu,city,1.814,s1,1.814,1.0,0,sentinel1,0,113
+2016,Calabar,city,2.067,s1,2.067,1.0,0,sentinel1,0,113
+2016,Cross River,state,83.314,s1,83.314,1.0,0,sentinel1,0,113
+2016,Delta,state,122.344,s1,122.344,1.0,0,sentinel1,0,113
+2016,Eket,city,0.719,s1,0.719,1.0,0,sentinel1,0,113
+2016,Epe,city,1.673,s1,1.673,1.0,0,sentinel1,0,113
+2016,Ibeno,city,1.117,s1,1.117,1.0,0,sentinel1,0,113
+2016,Igbokoda,city,0.683,s1,0.683,1.0,0,sentinel1,0,113
+2016,Lagos,state,56.343,s1,56.343,1.0,0,sentinel1,0,113
+2016,Lagos Island,city,3.385,s1,3.385,1.0,0,sentinel1,0,113
+2016,Lekki,city,2.771,s1,2.771,1.0,0,sentinel1,0,113
+2016,Ogun,state,26.906,s1,26.906,1.0,0,sentinel1,0,113
+2016,Ondo,state,34.996,s1,34.996,1.0,0,sentinel1,0,113
+2016,Oron,city,0.655,s1,0.655,1.0,0,sentinel1,0,113
+2016,Port Harcourt,city,4.575,s1,4.575,1.0,0,sentinel1,0,113
+2016,Rivers,state,110.804,s1,110.804,1.0,0,sentinel1,0,113
+2016,Warri,city,1.881,s1,1.881,1.0,0,sentinel1,0,113
+2016,Yenagoa,city,1.838,s1,1.838,1.0,0,sentinel1,0,113
+2017,Akwa Ibom,state,15.671,s1,15.671,1.0,0,sentinel1,0,139
+2017,Ayetoro,city,3.942,s1,3.942,1.0,0,sentinel1,0,139
+2017,Badagry,city,3.17,s1,3.17,1.0,0,sentinel1,0,139
+2017,Bayelsa,state,69.515,s1,69.515,1.0,0,sentinel1,0,139
+2017,Bonny,city,11.418,s1,11.418,1.0,0,sentinel1,0,139
+2017,Brass,city,2.06,s1,2.06,1.0,0,sentinel1,0,139
+2017,Burutu,city,3.149,s1,3.149,1.0,0,sentinel1,0,139
+2017,Calabar,city,3.412,s1,3.412,1.0,0,sentinel1,0,139
+2017,Cross River,state,90.563,s1,90.563,1.0,0,sentinel1,0,139
+2017,Delta,state,155.674,s1,155.674,1.0,0,sentinel1,0,139
+2017,Eket,city,1.147,s1,1.147,1.0,0,sentinel1,0,139
+2017,Epe,city,1.388,s1,1.388,1.0,0,sentinel1,0,139
+2017,Ibeno,city,1.648,s1,1.648,1.0,0,sentinel1,0,139
+2017,Igbokoda,city,0.66,s1,0.66,1.0,0,sentinel1,0,139
+2017,Lagos,state,44.031,s1,44.031,1.0,0,sentinel1,0,139
+2017,Lagos Island,city,2.461,s1,2.461,1.0,0,sentinel1,0,139
+2017,Lekki,city,2.198,s1,2.198,1.0,0,sentinel1,0,139
+2017,Ogun,state,16.95,s1,16.95,1.0,0,sentinel1,0,139
+2017,Ondo,state,35.358,s1,35.358,1.0,0,sentinel1,0,139
+2017,Oron,city,1.068,s1,1.068,1.0,0,sentinel1,0,139
+2017,Port Harcourt,city,6.408,s1,6.408,1.0,0,sentinel1,0,139
+2017,Rivers,state,158.036,s1,158.036,1.0,0,sentinel1,0,139
+2017,Warri,city,2.843,s1,2.843,1.0,0,sentinel1,0,139
+2017,Yenagoa,city,2.041,s1,2.041,1.0,0,sentinel1,0,139
+2018,Akwa Ibom,state,17.686,s1,17.686,1.0,0,sentinel1,0,190
+2018,Ayetoro,city,4.653,s1,4.653,1.0,0,sentinel1,0,190
+2018,Badagry,city,4.048,s1,4.048,1.0,0,sentinel1,0,190
+2018,Bayelsa,state,105.569,s1,105.569,1.0,0,sentinel1,0,190
+2018,Bonny,city,10.179,s1,10.179,1.0,0,sentinel1,0,190
+2018,Brass,city,2.867,s1,2.867,1.0,0,sentinel1,0,190
+2018,Burutu,city,2.916,s1,2.916,1.0,0,sentinel1,0,190
+2018,Calabar,city,3.448,s1,3.448,1.0,0,sentinel1,0,190
+2018,Cross River,state,95.703,s1,95.703,1.0,0,sentinel1,0,190
+2018,Delta,state,310.965,s1,310.965,1.0,0,sentinel1,0,190
+2018,Eket,city,1.294,s1,1.294,1.0,0,sentinel1,0,190
+2018,Epe,city,2.515,s1,2.515,1.0,0,sentinel1,0,190
+2018,Ibeno,city,1.806,s1,1.806,1.0,0,sentinel1,0,190
+2018,Igbokoda,city,0.97,s1,0.97,1.0,0,sentinel1,0,190
+2018,Lagos,state,59.388,s1,59.388,1.0,0,sentinel1,0,190
+2018,Lagos Island,city,4.855,s1,4.855,1.0,0,sentinel1,0,190
+2018,Lekki,city,3.327,s1,3.327,1.0,0,sentinel1,0,190
+2018,Ogun,state,24.965,s1,24.965,1.0,0,sentinel1,0,190
+2018,Ondo,state,50.642,s1,50.642,1.0,0,sentinel1,0,190
+2018,Oron,city,1.17,s1,1.17,1.0,0,sentinel1,0,190
+2018,Port Harcourt,city,6.823,s1,6.823,1.0,0,sentinel1,0,190
+2018,Rivers,state,173.495,s1,173.495,1.0,0,sentinel1,0,190
+2018,Warri,city,3.619,s1,3.619,1.0,0,sentinel1,0,190
+2018,Yenagoa,city,5.096,s1,5.096,1.0,0,sentinel1,0,190
+2019,Akwa Ibom,state,19.02,s1,19.02,1.0,0,sentinel1,0,189
+2019,Ayetoro,city,5.209,s1,5.209,1.0,0,sentinel1,0,189
+2019,Badagry,city,2.819,s1,2.819,1.0,0,sentinel1,0,189
+2019,Bayelsa,state,107.736,s1,107.736,1.0,0,sentinel1,0,189
+2019,Bonny,city,10.305,s1,10.305,1.0,0,sentinel1,0,189
+2019,Brass,city,2.991,s1,2.991,1.0,0,sentinel1,0,189
+2019,Burutu,city,3.185,s1,3.185,1.0,0,sentinel1,0,189
+2019,Calabar,city,3.622,s1,3.622,1.0,0,sentinel1,0,189
+2019,Cross River,state,81.493,s1,81.493,1.0,0,sentinel1,0,189
+2019,Delta,state,279.916,s1,279.916,1.0,0,sentinel1,0,189
+2019,Eket,city,1.505,s1,1.505,1.0,0,sentinel1,0,189
+2019,Epe,city,2.086,s1,2.086,1.0,0,sentinel1,0,189
+2019,Ibeno,city,1.904,s1,1.904,1.0,0,sentinel1,0,189
+2019,Igbokoda,city,2.336,s1,2.336,1.0,0,sentinel1,0,189
+2019,Lagos,state,45.703,s1,45.703,1.0,0,sentinel1,0,189
+2019,Lagos Island,city,3.215,s1,3.215,1.0,0,sentinel1,0,189
+2019,Lekki,city,2.55,s1,2.55,1.0,0,sentinel1,0,189
+2019,Ogun,state,25.816,s1,25.816,1.0,0,sentinel1,0,189
+2019,Ondo,state,54.509,s1,54.509,1.0,0,sentinel1,0,189
+2019,Oron,city,1.18,s1,1.18,1.0,0,sentinel1,0,189
+2019,Port Harcourt,city,7.466,s1,7.466,1.0,0,sentinel1,0,189
+2019,Rivers,state,187.002,s1,187.002,1.0,0,sentinel1,0,189
+2019,Warri,city,3.99,s1,3.99,1.0,0,sentinel1,0,189
+2019,Yenagoa,city,5.027,s1,5.027,1.0,0,sentinel1,0,189
+2020,Akwa Ibom,state,18.689,s1,18.689,1.0,0,sentinel1,0,379
+2020,Ayetoro,city,4.76,s1,4.76,1.0,0,sentinel1,0,379
+2020,Badagry,city,3.96,s1,3.96,1.0,0,sentinel1,0,379
+2020,Bayelsa,state,109.135,s1,109.135,1.0,0,sentinel1,0,379
+2020,Bonny,city,10.319,s1,10.319,1.0,0,sentinel1,0,379
+2020,Brass,city,2.874,s1,2.874,1.0,0,sentinel1,0,379
+2020,Burutu,city,3.274,s1,3.274,1.0,0,sentinel1,0,379
+2020,Calabar,city,3.874,s1,3.874,1.0,0,sentinel1,0,379
+2020,Cross River,state,130.772,s1,130.772,1.0,0,sentinel1,0,379
+2020,Delta,state,324.098,s1,324.098,1.0,0,sentinel1,0,379
+2020,Eket,city,1.61,s1,1.61,1.0,0,sentinel1,0,379
+2020,Epe,city,2.086,s1,2.086,1.0,0,sentinel1,0,379
+2020,Ibeno,city,1.922,s1,1.922,1.0,0,sentinel1,0,379
+2020,Igbokoda,city,1.16,s1,1.16,1.0,0,sentinel1,0,379
+2020,Lagos,state,48.248,s1,48.248,1.0,0,sentinel1,0,379
+2020,Lagos Island,city,3.258,s1,3.258,1.0,0,sentinel1,0,379
+2020,Lekki,city,2.998,s1,2.998,1.0,0,sentinel1,0,379
+2020,Ogun,state,17.908,s1,17.908,1.0,0,sentinel1,0,379
+2020,Ondo,state,48.49,s1,48.49,1.0,0,sentinel1,0,379
+2020,Oron,city,1.265,s1,1.265,1.0,0,sentinel1,0,379
+2020,Port Harcourt,city,7.554,s1,7.554,1.0,0,sentinel1,0,379
+2020,Rivers,state,193.878,s1,193.878,1.0,0,sentinel1,0,379
+2020,Warri,city,3.824,s1,3.824,1.0,0,sentinel1,0,379
+2020,Yenagoa,city,5.292,s1,5.292,1.0,0,sentinel1,0,379
+2021,Akwa Ibom,state,16.785,s1,16.785,1.0,0,sentinel1,0,189
+2021,Ayetoro,city,7.303,s1,7.303,1.0,0,sentinel1,0,189
+2021,Badagry,city,3.403,s1,3.403,1.0,0,sentinel1,0,189
+2021,Bayelsa,state,91.893,s1,91.893,1.0,0,sentinel1,0,189
+2021,Bonny,city,9.056,s1,9.056,1.0,0,sentinel1,0,189
+2021,Brass,city,3.119,s1,3.119,1.0,0,sentinel1,0,189
+2021,Burutu,city,3.294,s1,3.294,1.0,0,sentinel1,0,189
+2021,Calabar,city,3.448,s1,3.448,1.0,0,sentinel1,0,189
+2021,Cross River,state,69.376,s1,69.376,1.0,0,sentinel1,0,189
+2021,Delta,state,171.797,s1,171.797,1.0,0,sentinel1,0,189
+2021,Eket,city,1.618,s1,1.618,1.0,0,sentinel1,0,189
+2021,Epe,city,1.949,s1,1.949,1.0,0,sentinel1,0,189
+2021,Ibeno,city,2.002,s1,2.002,1.0,0,sentinel1,0,189
+2021,Igbokoda,city,1.024,s1,1.024,1.0,0,sentinel1,0,189
+2021,Lagos,state,55.162,s1,55.162,1.0,0,sentinel1,0,189
+2021,Lagos Island,city,3.152,s1,3.152,1.0,0,sentinel1,0,189
+2021,Lekki,city,2.719,s1,2.719,1.0,0,sentinel1,0,189
+2021,Ogun,state,19.993,s1,19.993,1.0,0,sentinel1,0,189
+2021,Ondo,state,59.431,s1,59.431,1.0,0,sentinel1,0,189
+2021,Oron,city,1.084,s1,1.084,1.0,0,sentinel1,0,189
+2021,Port Harcourt,city,6.827,s1,6.827,1.0,0,sentinel1,0,189
+2021,Rivers,state,171.128,s1,171.128,1.0,0,sentinel1,0,189
+2021,Warri,city,3.893,s1,3.893,1.0,0,sentinel1,0,189
+2021,Yenagoa,city,2.695,s1,2.695,1.0,0,sentinel1,0,189
+2022,Akwa Ibom,state,19.899,s1,19.899,1.0,0,sentinel1,0,186
+2022,Ayetoro,city,8.05,s1,8.05,1.0,0,sentinel1,0,186
+2022,Badagry,city,4.101,s1,4.101,1.0,0,sentinel1,0,186
+2022,Bayelsa,state,129.514,s1,129.514,1.0,0,sentinel1,0,186
+2022,Bonny,city,8.236,s1,8.236,1.0,0,sentinel1,0,186
+2022,Brass,city,3.052,s1,3.052,1.0,0,sentinel1,0,186
+2022,Burutu,city,3.256,s1,3.256,1.0,0,sentinel1,0,186
+2022,Calabar,city,3.43,s1,3.43,1.0,0,sentinel1,0,186
+2022,Cross River,state,106.789,s1,106.789,1.0,0,sentinel1,0,186
+2022,Delta,state,459.883,s1,459.883,1.0,0,sentinel1,0,186
+2022,Eket,city,1.52,s1,1.52,1.0,0,sentinel1,0,186
+2022,Epe,city,2.148,s1,2.148,1.0,0,sentinel1,0,186
+2022,Ibeno,city,1.832,s1,1.832,1.0,0,sentinel1,0,186
+2022,Igbokoda,city,0.813,s1,0.813,1.0,0,sentinel1,0,186
+2022,Lagos,state,51.824,s1,51.824,1.0,0,sentinel1,0,186
+2022,Lagos Island,city,2.696,s1,2.696,1.0,0,sentinel1,0,186
+2022,Lekki,city,2.43,s1,2.43,1.0,0,sentinel1,0,186
+2022,Ogun,state,19.699,s1,19.699,1.0,0,sentinel1,0,186
+2022,Ondo,state,59.079,s1,59.079,1.0,0,sentinel1,0,186
+2022,Oron,city,1.169,s1,1.169,1.0,0,sentinel1,0,186
+2022,Port Harcourt,city,7.27,s1,7.27,1.0,0,sentinel1,0,186
+2022,Rivers,state,220.209,s1,220.209,1.0,0,sentinel1,0,186
+2022,Warri,city,3.924,s1,3.924,1.0,0,sentinel1,0,186
+2022,Yenagoa,city,8.446,s1,8.446,1.0,0,sentinel1,0,186
+2023,Akwa Ibom,state,23.681,s1,23.681,1.0,0,sentinel1,0,187
+2023,Ayetoro,city,11.409,s1,11.409,1.0,0,sentinel1,0,187
+2023,Badagry,city,3.923,s1,3.923,1.0,0,sentinel1,0,187
+2023,Bayelsa,state,94.505,s1,94.505,1.0,0,sentinel1,0,187
+2023,Bonny,city,9.088,s1,9.088,1.0,0,sentinel1,0,187
+2023,Brass,city,2.791,s1,2.791,1.0,0,sentinel1,0,187
+2023,Burutu,city,3.303,s1,3.303,1.0,0,sentinel1,0,187
+2023,Calabar,city,3.361,s1,3.361,1.0,0,sentinel1,0,187
+2023,Cross River,state,88.708,s1,88.708,1.0,0,sentinel1,0,187
+2023,Delta,state,211.408,s1,211.408,1.0,0,sentinel1,0,187
+2023,Eket,city,1.534,s1,1.534,1.0,0,sentinel1,0,187
+2023,Epe,city,2.203,s1,2.203,1.0,0,sentinel1,0,187
+2023,Ibeno,city,2.012,s1,2.012,1.0,0,sentinel1,0,187
+2023,Igbokoda,city,1.569,s1,1.569,1.0,0,sentinel1,0,187
+2023,Lagos,state,53.084,s1,53.084,1.0,0,sentinel1,0,187
+2023,Lagos Island,city,2.531,s1,2.531,1.0,0,sentinel1,0,187
+2023,Lekki,city,2.223,s1,2.223,1.0,0,sentinel1,0,187
+2023,Ogun,state,26.868,s1,26.868,1.0,0,sentinel1,0,187
+2023,Ondo,state,69.271,s1,69.271,1.0,0,sentinel1,0,187
+2023,Oron,city,1.197,s1,1.197,1.0,0,sentinel1,0,187
+2023,Port Harcourt,city,7.493,s1,7.493,1.0,0,sentinel1,0,187
+2023,Rivers,state,195.973,s1,195.973,1.0,0,sentinel1,0,187
+2023,Warri,city,3.831,s1,3.831,1.0,0,sentinel1,0,187
+2023,Yenagoa,city,3.147,s1,3.147,1.0,0,sentinel1,0,187
+2024,Akwa Ibom,state,22.405,s1,22.405,1.0,0,sentinel1,0,185
+2024,Ayetoro,city,17.583,s1,17.583,1.0,0,sentinel1,0,185
+2024,Badagry,city,2.903,s1,2.903,1.0,0,sentinel1,0,185
+2024,Bayelsa,state,96.62,s1,96.62,1.0,0,sentinel1,0,185
+2024,Bonny,city,7.723,s1,7.723,1.0,0,sentinel1,0,185
+2024,Brass,city,2.76,s1,2.76,1.0,0,sentinel1,0,185
+2024,Burutu,city,2.911,s1,2.911,1.0,0,sentinel1,0,185
+2024,Calabar,city,2.986,s1,2.986,1.0,0,sentinel1,0,185
+2024,Cross River,state,98.007,s1,98.007,1.0,0,sentinel1,0,185
+2024,Delta,state,266.526,s1,266.526,1.0,0,sentinel1,0,185
+2024,Eket,city,1.343,s1,1.343,1.0,0,sentinel1,0,185
+2024,Epe,city,4.262,s1,4.262,1.0,0,sentinel1,0,185
+2024,Ibeno,city,2.039,s1,2.039,1.0,0,sentinel1,0,185
+2024,Igbokoda,city,0.953,s1,0.953,1.0,0,sentinel1,0,185
+2024,Lagos,state,53.59,s1,53.59,1.0,0,sentinel1,0,185
+2024,Lagos Island,city,3.085,s1,3.085,1.0,0,sentinel1,0,185
+2024,Lekki,city,2.582,s1,2.582,1.0,0,sentinel1,0,185
+2024,Ogun,state,27.801,s1,27.801,1.0,0,sentinel1,0,185
+2024,Ondo,state,73.162,s1,73.162,1.0,0,sentinel1,0,185
+2024,Oron,city,1.004,s1,1.004,1.0,0,sentinel1,0,185
+2024,Port Harcourt,city,6.186,s1,6.186,1.0,0,sentinel1,0,185
+2024,Rivers,state,190.001,s1,190.001,1.0,0,sentinel1,0,185
+2024,Warri,city,3.709,s1,3.709,1.0,0,sentinel1,0,185
+2024,Yenagoa,city,3.57,s1,3.57,1.0,0,sentinel1,0,185
+2025,Akwa Ibom,state,23.927,s1,23.927,1.0,0,sentinel1,0,183
+2025,Ayetoro,city,26.591,s1,26.591,1.0,0,sentinel1,0,183
+2025,Badagry,city,4.574,s1,4.574,1.0,0,sentinel1,0,183
+2025,Bayelsa,state,94.923,s1,94.923,1.0,0,sentinel1,0,183
+2025,Bonny,city,6.516,s1,6.516,1.0,0,sentinel1,0,183
+2025,Brass,city,2.855,s1,2.855,1.0,0,sentinel1,0,183
+2025,Burutu,city,3.082,s1,3.082,1.0,0,sentinel1,0,183
+2025,Calabar,city,3.131,s1,3.131,1.0,0,sentinel1,0,183
+2025,Cross River,state,127.794,s1,127.794,1.0,0,sentinel1,0,183
+2025,Delta,state,219.605,s1,219.605,1.0,0,sentinel1,0,183
+2025,Eket,city,1.347,s1,1.347,1.0,0,sentinel1,0,183
+2025,Epe,city,3.764,s1,3.764,1.0,0,sentinel1,0,183
+2025,Ibeno,city,1.807,s1,1.807,1.0,0,sentinel1,0,183
+2025,Igbokoda,city,1.133,s1,1.133,1.0,0,sentinel1,0,183
+2025,Lagos,state,61.199,s1,61.199,1.0,0,sentinel1,0,183
+2025,Lagos Island,city,2.831,s1,2.831,1.0,0,sentinel1,0,183
+2025,Lekki,city,2.281,s1,2.281,1.0,0,sentinel1,0,183
+2025,Ogun,state,25.604,s1,25.604,1.0,0,sentinel1,0,183
+2025,Ondo,state,87.081,s1,87.081,1.0,0,sentinel1,0,183
+2025,Oron,city,1.174,s1,1.174,1.0,0,sentinel1,0,183
+2025,Port Harcourt,city,6.867,s1,6.867,1.0,0,sentinel1,0,183
+2025,Rivers,state,189.398,s1,189.398,1.0,0,sentinel1,0,183
+2025,Warri,city,4.193,s1,4.193,1.0,0,sentinel1,0,183
+2025,Yenagoa,city,3.365,s1,3.365,1.0,0,sentinel1,0,183
+2026,Akwa Ibom,state,32.556,s1,32.556,1.0,0,sentinel1,0,336
+2026,Ayetoro,city,24.328,s1,24.328,1.0,0,sentinel1,0,336
+2026,Badagry,city,3.622,s1,3.622,1.0,0,sentinel1,0,336
+2026,Bayelsa,state,88.609,s1,88.609,1.0,0,sentinel1,0,336
+2026,Bonny,city,8.079,s1,8.079,1.0,0,sentinel1,0,336
+2026,Brass,city,2.821,s1,2.821,1.0,0,sentinel1,0,336
+2026,Burutu,city,2.506,s1,2.506,1.0,0,sentinel1,0,336
+2026,Calabar,city,2.952,s1,2.952,1.0,0,sentinel1,0,336
+2026,Cross River,state,137.073,s1,137.073,1.0,0,sentinel1,0,336
+2026,Delta,state,187.961,s1,187.961,1.0,0,sentinel1,0,336
+2026,Eket,city,1.547,s1,1.547,1.0,0,sentinel1,0,336
+2026,Epe,city,2.542,s1,2.542,1.0,0,sentinel1,0,336
+2026,Ibeno,city,2.586,s1,2.586,1.0,0,sentinel1,0,336
+2026,Igbokoda,city,4.981,s1,4.981,1.0,0,sentinel1,0,336
+2026,Lagos,state,58.277,s1,58.277,1.0,0,sentinel1,0,336
+2026,Lagos Island,city,3.612,s1,3.612,1.0,0,sentinel1,0,336
+2026,Lekki,city,2.403,s1,2.403,1.0,0,sentinel1,0,336
+2026,Ogun,state,26.74,s1,26.74,1.0,0,sentinel1,0,336
+2026,Ondo,state,89.973,s1,89.973,1.0,0,sentinel1,0,336
+2026,Oron,city,1.011,s1,1.011,1.0,0,sentinel1,0,336
+2026,Port Harcourt,city,8.215,s1,8.215,1.0,0,sentinel1,0,336
+2026,Rivers,state,209.278,s1,209.278,1.0,0,sentinel1,0,336
+2026,Warri,city,4.494,s1,4.494,1.0,0,sentinel1,0,336
+2026,Yenagoa,city,2.656,s1,2.656,1.0,0,sentinel1,0,336
