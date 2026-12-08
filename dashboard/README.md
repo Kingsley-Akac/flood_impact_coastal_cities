@@ -23,7 +23,8 @@ Settings → Pages and select **GitHub Actions** as the build and deployment
 source. Push to `main` to deploy; the workflow can also be started manually
 from the Actions tab (Actions → Deploy coastal dashboard → Run workflow),
 including after the first-time Pages setup. The public site URL is shown in
-the workflow deployment output.
+the workflow deployment output. For this repository, the expected URL is
+https://kingsley-akac.github.io/flood_impact_coastal_cities/.
 
 The shared page is static and public. It uses OpenStreetMap tiles and loads
 Leaflet, Chart.js, and fonts from public CDNs, so those services must be
