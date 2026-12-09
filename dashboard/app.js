@@ -378,18 +378,22 @@
         layer.on("click", () => selectRegion(feature.properties.name, "city"));
       },
     }).addTo(map);
-    // Frame the coast, not the whole country: fit to the open-sea coastline
-    // and the coastal cities, and keep panning/zooming out near that area.
+    // Frame the coastal region, not the whole country: fit to the eight
+    // coastal states (whole, so none is cut off) plus the coastline and cities,
+    // and keep panning/zooming out near that area.
     const coastLayer = coastline
       ? L.geoJSON(coastline, { interactive: false, style: { color: "#7fd3e6", weight: 2, opacity: 0.85 } }).addTo(map)
       : null;
     const focus = cityLayer.getBounds();
     if (coastLayer) focus.extend(coastLayer.getBounds());
+    stateLayer.eachLayer((layer) => {
+      if (layer.feature.properties.coastal) focus.extend(layer.getBounds());
+    });
     if (focus.isValid()) {
-      const fit = () => map.fitBounds(focus, { padding: [24, 24] });
+      const fit = () => map.fitBounds(focus, { padding: [16, 16] });
       fit();
-      map.setMinZoom(Math.max(map.getZoom() - 0.75, 5));
-      map.setMaxBounds(focus.pad(0.35));
+      map.setMinZoom(Math.max(map.getZoom() - 0.5, 5));
+      map.setMaxBounds(focus.pad(0.25));
       const ResetControl = L.Control.extend({
         options: { position: "topleft" },
         onAdd() {
