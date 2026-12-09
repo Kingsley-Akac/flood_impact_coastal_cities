@@ -39,3 +39,9 @@ reachable in the viewer's browser.
   available for the study area.
 - Land-cover and flood-exposure charts cover 2016–2026. Flood exposure is an
   area estimate, not a population or damage estimate.
+- Flood projections for 2030, 2035 and 2040 come from `flood_projection.csv`,
+  built by `python pipeline/projection.py` from `flood_annual.csv`. Each is a
+  Theil–Sen trend fitted to the 2016–2026 Sentinel-1 years only, with an 80%
+  bootstrap range; trends are labelled rising/falling only when a Mann–Kendall
+  test gives p < 0.10. They extend recent conditions and are not climate or
+  sea-level scenarios. Rerun the script whenever `flood_annual.csv` changes.

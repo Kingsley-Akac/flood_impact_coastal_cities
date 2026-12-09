@@ -27,7 +27,7 @@
       <a href="#trends">Trends</a>
       <a href="#about">Methods</a>
     </nav>
-    <span class="live-badge"><span></span> Satellite analysis · 2000–2026</span>
+    <span class="live-badge"><span></span> Satellite analysis 2000–2026 · projections to 2040</span>
   </header>
 
   <main>
@@ -48,20 +48,37 @@
         <div class="map-toolbar">
           <div>
             <p class="eyebrow">INTERACTIVE MAP</p>
-            <h2>Coastal states & cities</h2>
+            <h2>Nigeria's coast: states &amp; cities</h2>
           </div>
-          <label class="year-control" for="map-year">
-            Flood layer
-            <select id="map-year" aria-label="Year for map flood layer"></select>
-          </label>
+          <div class="year-readout" aria-live="polite">
+            <strong id="year-label">2026</strong>
+            <span id="year-badge" class="year-badge observed">Observed</span>
+          </div>
         </div>
-        <div id="map" role="application" aria-label="Map of Nigerian states and coastal cities"></div>
+        <div class="map-wrap">
+          <div id="map" role="application" aria-label="Map of Nigeria's coastal states and cities"></div>
+          <div id="projection-banner" class="projection-banner" hidden>
+            <span>PROJECTION</span> Trend-based estimate from 2016–2026 radar observations
+          </div>
+        </div>
+        <div class="timeline">
+          <button type="button" id="play-button" class="play-button" aria-label="Play timeline from 2000">
+            <span class="play-icon" aria-hidden="true"></span>
+          </button>
+          <div class="timeline-track">
+            <input type="range" id="year-slider" min="2000" max="2040" step="1" value="2026"
+                   aria-label="Map year, 2000 to 2026 observed, then 2030 to 2040 projected">
+            <div class="timeline-ticks" id="timeline-ticks" aria-hidden="true"></div>
+          </div>
+        </div>
         <div class="map-footer">
           <span><i class="legend-swatch low"></i>Lower flood share</span>
           <span><i class="legend-swatch mid"></i>Moderate</span>
           <span><i class="legend-swatch high"></i>Higher</span>
           <span><i class="legend-swatch none"></i>No estimate</span>
-          <span class="map-hint">Select a state or city marker to explore its data</span>
+          <span><i class="legend-swatch projected"></i>Dashed outline = projected</span>
+          <span><i class="legend-line"></i>Open-sea coastline</span>
+          <span class="map-hint">Hover for a summary · click for full details</span>
         </div>
       </div>
 
@@ -81,7 +98,7 @@
 
         <div class="metric-grid">
           <article class="metric">
-            <span>Latest flood extent</span>
+            <span>Flood extent in <b id="metric-flood-label">2026</b></span>
             <strong id="metric-flood">—</strong>
             <small id="metric-flood-year">—</small>
           </article>
@@ -100,12 +117,17 @@
             <strong id="metric-built">—</strong>
             <small id="metric-built-years">2016–2026</small>
           </article>
+          <article class="metric metric-wide">
+            <span>Flood trend 2016–2026 &amp; outlook</span>
+            <strong id="metric-trend">—</strong>
+            <small id="metric-trend-note">—</small>
+          </article>
         </div>
 
         <div class="chart-stack" id="trends">
           <article class="chart-card">
             <div class="chart-heading">
-              <div><h3>Annual flood extent</h3><p>Flooded area · July–November</p></div>
+              <div><h3>Annual flood extent &amp; projection</h3><p>Flooded area · July–November · dashed line projects the 2016–2026 trend</p></div>
               <span class="chart-unit">km²</span>
             </div>
             <div class="chart-wrap"><canvas id="flood-chart" aria-label="Annual flood extent chart"></canvas></div>
@@ -146,6 +168,7 @@
         <article><span class="method-number">01</span><h3>Flood extent</h3><p>Annual July–November estimates prioritize Sentinel-1 radar from 2015 onward, with Landsat and MODIS for earlier years. Harmonization and coverage gaps are shown in the source-quality note.</p></article>
         <article><span class="method-number">02</span><h3>Coastal water</h3><p>Sentinel-2 estimates the water area inside a 3 km coastal strip. This is not a direct shoreline-position measurement or a surveyed erosion rate.</p></article>
         <article><span class="method-number">03</span><h3>Land cover & exposure</h3><p>Dynamic World provides annual dominant land-cover classes. Flood exposure shows the mapped class composition intersecting the radar-derived flood mask; it is not a count of people or damage.</p></article>
+        <article><span class="method-number">04</span><h3>Projections</h3><p>2030, 2035 and 2040 values extend a robust Theil–Sen trend fitted to the 2016–2026 Sentinel-1 years only, so the 2015 sensor switch is not mistaken for change. Shaded ranges are 80% bootstrap intervals; a trend is called rising or falling only if a Mann–Kendall test gives p &lt; 0.10. Projections assume recent conditions continue and do not model climate, sea-level or land-use scenarios.</p></article>
       </div>
       <p class="source-line">Sources: FAO GAUL 2025, Sentinel-1, Sentinel-2, JRC Global Surface Water, MODIS, and Google Dynamic World. Map tiles © OpenStreetMap contributors.</p>
     </section>
